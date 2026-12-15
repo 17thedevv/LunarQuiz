@@ -24,7 +24,7 @@ Paths below are relative to the repository root unless linked.
 | G0-14 | AGENTS.md: persistent product, code, evidence, cost and review rules | VERIFIED |
 | G0-15 | No production credentials or paid activation; artifact pattern scan and manual diff review before push | VERIFIED within executed actions; scan not exhaustive |
 | G0-16 | This index and FINAL_REPORT.md with raw evidence and explicit limits | VERIFIED artifacts |
-| G0-17 | Atomic local commits exist; remote submission must be confirmed in FINAL_REPORT.md | NOT RUN at initial report preparation |
+| G0-17 | Atomic commits pushed; PR https://github.com/17thedevv/LunarQuiz/pull/1 open against main, not merged; PUBLICATION.md | VERIFIED |
 
 ## Evidence files and reproduction
 
@@ -42,6 +42,7 @@ Paths below are relative to the repository root unless linked.
 | [Pre-sequence run](realtime-pre-sequence-load.json) and [console](realtime-pre-sequence-console.txt) | Earlier 12 functional trials before added broadcast ordering assertion/fix |
 | [Process snapshot](process-snapshot.json) and [final runtime snapshot](process-final-snapshot.json) | OS process-level observations, not per-isolate CPU/memory or billing |
 | [Install](install-verification.txt), [typecheck](typecheck.txt), [unit tests](unit-tests.txt) | Actual verification output; final command status recorded in verification report |
+| [VERIFICATION.md](VERIFICATION.md), [PUBLICATION.md](PUBLICATION.md) | Local command review and observed push/PR/CI evidence |
 
 Exact commands and limitations are in BASELINE.md, docs/TEST_STRATEGY.md, the experiment README and REALTIME_FEASIBILITY.md. Official URLs, access dates and evidence quality are in each research document. Source retrieval failures and unknown competitor/payment details are marked explicitly rather than replaced with invented facts. The full diff and public artifact checks are reviewed before push.
 

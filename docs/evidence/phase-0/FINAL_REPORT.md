@@ -1,6 +1,6 @@
 # LunarQuiz Phase 0 final report
 
-Date: 2026-12-15, Asia/Bangkok. Target: v0.1.0. Current status: local deliverables and validation ready for submission; remote publication still to be verified below. No production application, cloud deployment, real payment or next-phase implementation was performed.
+Date: 2026-12-15, Asia/Bangkok. Target: v0.1.0. **Phase 0 is complete and submitted for owner review.** All 17 acceptance gates are met at their documented evidence scope; unresolved later cloud/commercial checks remain explicit. No production application, cloud deployment, real payment or next-phase implementation was performed.
 
 ## Repository and review boundary
 
@@ -26,7 +26,7 @@ Earlier failures are preserved: stale-ACK harness matching, a 200-player 1.5-sec
 
 ## Gates, risks and recommendation
 
-EVIDENCE_INDEX.md records G0-01 through G0-17 separately. The documentation/local-experiment gates are satisfied; G0-03/G0-08 remain qualified by explicitly documented unknowns, as permitted by the specification. G0-17 requires observed commit, push and PR creation before overall completion. Dependency audit returned zero known advisories at this point in time; no claim of vulnerability absence is made. Pattern scanning and manual review supplement each other.
+EVIDENCE_INDEX.md records G0-01 through G0-17 separately. The documentation/local-experiment gates are satisfied; G0-03/G0-08 remain qualified by explicitly documented unknowns, as permitted by the specification. G0-17 is satisfied by the observed push and open PR #1. Dependency audit returned zero known advisories at this point in time; no claim of vulnerability absence is made. Pattern scanning and manual review supplement each other.
 
 Key unresolved issues: production cloud/WAN/recovery performance; complete frontend/D1/Drizzle/OIDC integration; actual customer demand; Vietnamese legal/privacy/online-game classification and seller obligations; owner bank/KYC and payment tariff; domain/trademark clearance; accessibility and moderation operation. These block relevant later releases, not the creation of honest Phase 0 specifications.
 
@@ -34,4 +34,4 @@ Recommendation: **CONDITIONAL GO for Phase 1 local foundation after owner review
 
 ## Publication record
 
-Push and PR: NOT RUN at report preparation; update with observed results before declaring Phase 0 complete. Resolve final review HEAD through `git rev-parse HEAD` or PR metadata. A file cannot embed its own commit SHA without changing that SHA; the final owner response will provide the exact published HEAD. CI configuration alone is not a successful CI execution.
+Push succeeded with `git push --set-upstream origin phase-0/project-specification`. Open review PR: **https://github.com/17thedevv/LunarQuiz/pull/1**, targeting main, not merged. Submission snapshot: **7ab29d2c9420bc5506fac096253bd540313c0eb7**. GitHub reported the actual push workflow completed successfully: [Phase 0 validation run 1](https://github.com/17thedevv/LunarQuiz/actions/runs/49511697042). A later documentation-only publication commit records this observed result; its final HEAD is supplied in the owner response and PR metadata. A file cannot embed its own commit SHA without changing that SHA. See PUBLICATION.md for remote evidence and VERIFICATION.md for local commands. Owner review remains pending; no merge or Phase 1 work was performed.
