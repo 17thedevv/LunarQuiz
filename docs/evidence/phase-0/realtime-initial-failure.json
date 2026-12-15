@@ -1,0 +1,46 @@
+{
+  "accessDate": "2026-12-15",
+  "environment": {
+    "os": "Windows_NT",
+    "release": "10.0.26200",
+    "arch": "x64",
+    "node": "v24.20.0",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "logicalCpus": 12,
+    "totalMemoryBytes": 16782389248
+  },
+  "limitations": [
+    "Loopback on one Windows host",
+    "Single room at a time, one question, no WAN impairment",
+    "Client harness CPU/RSS are not Worker CPU/memory",
+    "No cloud deployment or forced hibernation"
+  ],
+  "results": [
+    {
+      "players": 10,
+      "trial": 1,
+      "status": "FAILED",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'OK' !== 'ID_REUSE'\n",
+      "http": 11,
+      "wsSent": 15,
+      "wsReceived": 56,
+      "connectionFailures": 0,
+      "latencies": [
+        23.827800000000025,
+        14.60310000000004,
+        7.215400000000045,
+        9.802899999999909,
+        16.798400000000015,
+        22.45990000000006,
+        23.812000000000012,
+        28.76979999999992,
+        31.09609999999998,
+        33.040899999999965,
+        34.3424,
+        9.431500000000028,
+        0.16480000000001382,
+        0.16790000000003147
+      ]
+    }
+  ]
+}

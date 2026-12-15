@@ -1,0 +1,18 @@
+[
+  {
+    "ProcessName": "workerd",
+    "ProcessId": 26616,
+    "ParentProcessId": 18080,
+    "CpuSeconds": 85.9375,
+    "WorkingSetBytes": 216547328,
+    "PeakWorkingSetBytes": 261443584
+  },
+  {
+    "ProcessName": "workerd",
+    "ProcessId": 5080,
+    "ParentProcessId": 18080,
+    "CpuSeconds": 13.484375,
+    "WorkingSetBytes": 325771264,
+    "PeakWorkingSetBytes": 401293312
+  }
+]

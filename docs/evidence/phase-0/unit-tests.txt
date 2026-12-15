@@ -1,0 +1,10 @@
+$ pnpm --filter @lunarquiz/realtime-poc test
+$ vitest run
+
+ RUN  v5.1.2 D:/Project-17/LunarQuiz/experiments/realtime-poc
+
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  16:43:18
+   Duration  1.61s (tests 48%, worker 18%, transform 18%, import 16%)

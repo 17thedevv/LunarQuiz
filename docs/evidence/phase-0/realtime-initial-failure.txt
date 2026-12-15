@@ -1,0 +1,20 @@
+$ node experiments/realtime-poc/load.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'OK' !== 'ID_REUSE'
+
+    at file:///D:/Project-17/LunarQuiz/experiments/realtime-poc/load.mjs:49:12 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'OK',
+  expected: 'ID_REUSE',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+[ELIFECYCLE] Command failed with exit code 1.

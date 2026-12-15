@@ -1,0 +1,26 @@
+name: Phase 0 validation
+on:
+  pull_request:
+  push:
+    branches: [phase-0/project-specification]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        # actions/checkout v4, resolved from official remote on 2026-12-15
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        # actions/setup-node v4, resolved from official remote on 2026-12-15
+        with:
+          node-version: 24.20.0
+      - run: npm install --global pnpm@11.24.0
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm check:docs
+      - run: pnpm costs
