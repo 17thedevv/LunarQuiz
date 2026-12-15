@@ -1,0 +1,183 @@
+{
+  "accessDate": "2026-12-15",
+  "packages": [
+    {
+      "name": "typescript",
+      "version": "7.0.2",
+      "license": "Apache-2.0",
+      "engines": {
+        "node": ">=16.20.0"
+      },
+      "repository": {
+        "url": "git+https://github.com/microsoft/TypeScript.git",
+        "type": "git"
+      },
+      "published": "2026-07-08T15:55:18.431Z",
+      "source": "https://registry.npmjs.org/typescript"
+    },
+    {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "license": "MIT",
+      "engines": {
+        "node": ">=18"
+      },
+      "repository": {
+        "url": "https://github.com/pnpm/pnpm",
+        "type": "git",
+        "directory": "pnpm/npm/pnpm"
+      },
+      "published": "2026-12-10T00:47:55.497Z",
+      "source": "https://registry.npmjs.org/pnpm"
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "engines": {
+        "node": ">=0.10.0"
+      },
+      "repository": {
+        "url": "git+https://github.com/react/react.git",
+        "type": "git",
+        "directory": "packages/react"
+      },
+      "published": "2026-10-14T16:47:15.290Z",
+      "source": "https://registry.npmjs.org/react"
+    },
+    {
+      "name": "vite",
+      "version": "8.4.3",
+      "license": "MIT",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "repository": {
+        "url": "git+https://github.com/vitejs/vite.git",
+        "type": "git",
+        "directory": "packages/vite"
+      },
+      "published": "2026-12-14T09:25:51.959Z",
+      "source": "https://registry.npmjs.org/vite"
+    },
+    {
+      "name": "tailwindcss",
+      "version": "4.3.5",
+      "license": "MIT",
+      "engines": {},
+      "repository": {
+        "url": "https://github.com/tailwindlabs/tailwindcss.git",
+        "type": "git",
+        "directory": "packages/tailwindcss"
+      },
+      "published": "2026-11-06T15:16:02.164Z",
+      "source": "https://registry.npmjs.org/tailwindcss"
+    },
+    {
+      "name": "motion",
+      "version": "15.0.2",
+      "license": "MIT",
+      "engines": {},
+      "repository": {
+        "url": "git+https://github.com/motiondivision/motion.git",
+        "type": "git"
+      },
+      "published": "2026-12-08T10:15:52.514Z",
+      "source": "https://registry.npmjs.org/motion"
+    },
+    {
+      "name": "wrangler",
+      "version": "4.173.1",
+      "license": "MIT OR Apache-2.0",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "repository": {
+        "url": "git+https://github.com/cloudflare/workers-sdk.git",
+        "type": "git",
+        "directory": "packages/wrangler"
+      },
+      "published": "2026-12-10T18:44:37.758Z",
+      "source": "https://registry.npmjs.org/wrangler"
+    },
+    {
+      "name": "hono",
+      "version": "5.0.3",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.12.0"
+      },
+      "repository": {
+        "url": "git+https://github.com/honojs/hono.git",
+        "type": "git"
+      },
+      "published": "2026-12-14T08:29:42.985Z",
+      "source": "https://registry.npmjs.org/hono"
+    },
+    {
+      "name": "drizzle-orm",
+      "version": "0.45.4",
+      "license": "Apache-2.0",
+      "engines": {},
+      "repository": {
+        "url": "git+https://github.com/drizzle-team/drizzle-orm.git",
+        "type": "git"
+      },
+      "published": "2026-10-08T10:50:41.953Z",
+      "source": "https://registry.npmjs.org/drizzle-orm"
+    },
+    {
+      "name": "zod",
+      "version": "4.6.7",
+      "license": "MIT",
+      "engines": {},
+      "repository": {
+        "url": "git+https://github.com/colinhacks/zod.git",
+        "type": "git"
+      },
+      "published": "2026-10-12T16:29:37.778Z",
+      "source": "https://registry.npmjs.org/zod"
+    },
+    {
+      "name": "vitest",
+      "version": "5.1.2",
+      "license": "MIT",
+      "engines": {
+        "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+      },
+      "repository": {
+        "url": "git+https://github.com/vitest-dev/vitest.git",
+        "type": "git",
+        "directory": "packages/vitest"
+      },
+      "published": "2026-11-25T11:52:10.118Z",
+      "source": "https://registry.npmjs.org/vitest"
+    },
+    {
+      "name": "@playwright/test",
+      "version": "1.66.0",
+      "license": "Apache-2.0",
+      "engines": {
+        "node": ">=20"
+      },
+      "repository": {
+        "url": "git+https://github.com/microsoft/playwright.git",
+        "type": "git"
+      },
+      "published": "2026-12-10T19:55:20.615Z",
+      "source": "https://registry.npmjs.org/%40playwright%2Ftest"
+    },
+    {
+      "name": "@cloudflare/workers-types",
+      "version": "5.20261214.1",
+      "license": "MIT OR Apache-2.0",
+      "engines": {},
+      "repository": {
+        "url": "git+https://github.com/cloudflare/workerd.git",
+        "type": "git"
+      },
+      "published": "2026-12-15T07:26:26.285Z",
+      "source": "https://registry.npmjs.org/%40cloudflare%2Fworkers-types"
+    }
+  ]
+}
