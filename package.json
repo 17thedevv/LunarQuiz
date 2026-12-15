@@ -1,0 +1,16 @@
+{
+  "name": "lunarquiz-phase-0",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.24.0",
+  "engines": { "node": ">=24.20.0 <25" },
+  "scripts": {
+    "typecheck": "pnpm --filter @lunarquiz/realtime-poc typecheck",
+    "test": "pnpm --filter @lunarquiz/realtime-poc test",
+    "poc:dev": "pnpm --filter @lunarquiz/realtime-poc dev",
+    "poc:verify": "node experiments/realtime-poc/load.mjs",
+    "costs": "node scripts/cost-model.mjs",
+    "check:docs": "node scripts/check-docs.mjs",
+    "stack:verify": "node scripts/validate-stack.mjs"
+  }
+}

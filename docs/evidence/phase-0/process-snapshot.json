@@ -1,0 +1,72 @@
+[
+  {
+    "ProcessName": "node",
+    "Id": 9276,
+    "CPU": 1.40625,
+    "WorkingSet64": 44261376,
+    "PeakWorkingSet64": 118337536
+  },
+  {
+    "ProcessName": "node",
+    "Id": 17856,
+    "CPU": 2.078125,
+    "WorkingSet64": 98861056,
+    "PeakWorkingSet64": 101998592
+  },
+  {
+    "ProcessName": "node",
+    "Id": 18080,
+    "CPU": 4.578125,
+    "WorkingSet64": 125571072,
+    "PeakWorkingSet64": 254627840
+  },
+  {
+    "ProcessName": "node",
+    "Id": 25684,
+    "CPU": 0.09375,
+    "WorkingSet64": 36352000,
+    "PeakWorkingSet64": 48799744
+  },
+  {
+    "ProcessName": "node",
+    "Id": 27784,
+    "CPU": 0.78125,
+    "WorkingSet64": 55898112,
+    "PeakWorkingSet64": 128905216
+  },
+  {
+    "ProcessName": "node",
+    "Id": 28064,
+    "CPU": 0.203125,
+    "WorkingSet64": 26705920,
+    "PeakWorkingSet64": 61411328
+  },
+  {
+    "ProcessName": "node",
+    "Id": 28932,
+    "CPU": 1.0,
+    "WorkingSet64": 122675200,
+    "PeakWorkingSet64": 140115968
+  },
+  {
+    "ProcessName": "node",
+    "Id": 30504,
+    "CPU": 0.96875,
+    "WorkingSet64": 58908672,
+    "PeakWorkingSet64": 130928640
+  },
+  {
+    "ProcessName": "workerd",
+    "Id": 2780,
+    "CPU": 5.296875,
+    "WorkingSet64": 175263744,
+    "PeakWorkingSet64": 188968960
+  },
+  {
+    "ProcessName": "workerd",
+    "Id": 26616,
+    "CPU": 7.6875,
+    "WorkingSet64": 132153344,
+    "PeakWorkingSet64": 132153344
+  }
+]

@@ -1,0 +1,2 @@
+$ pnpm --filter @lunarquiz/realtime-poc typecheck
+$ tsc --noEmit
