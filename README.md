@@ -2,4 +2,36 @@
 
 Play. Create. Connect.
 
-A social quiz gaming platform. Phase 0: project specification and technical validation for v0.1.0.
+A Vietnamese-first social quiz gaming platform. Host and Create lead the commercial scope; guests join without accounts. Target: v0.1.0.
+
+This repository contains **Phase 0 specifications and a disposable local realtime experiment**. It is not a deployable production application. Review [the final report](docs/evidence/phase-0/FINAL_REPORT.md) and [acceptance evidence](docs/evidence/phase-0/EVIDENCE_INDEX.md) before authorizing Phase 1.
+
+## Start here
+
+- [Product requirements](docs/PRD.md), [business model](docs/BUSINESS_MODEL.md), [roadmap](docs/ROADMAP.md).
+- [Architecture](docs/ARCHITECTURE.md), [decisions](docs/DECISIONS.md), [security](docs/SECURITY.md).
+- [Quiz engine](docs/specifications/QUIZ_ENGINE.md), [realtime protocol](docs/specifications/REALTIME_PROTOCOL.md), [database](docs/specifications/DATABASE.md).
+- [Market research](docs/research/MARKET_VALIDATION.md), [cost validation](docs/research/INFRASTRUCTURE_COST.md), [realtime feasibility](docs/research/REALTIME_FEASIBILITY.md).
+- [Design system](docs/DESIGN_SYSTEM.md), [UX wireframes](docs/specifications/USER_EXPERIENCE.md), [test strategy](docs/TEST_STRATEGY.md), [risks](docs/RISK_REGISTER.md).
+
+## Reproduce Phase 0
+
+Node 24.20.0, pnpm 11.24.0. No Cloudflare login is required for local emulation.
+
+```powershell
+pnpm install --frozen-lockfile --ignore-scripts
+pnpm typecheck
+pnpm test
+pnpm check:docs
+pnpm costs
+$env:WRANGLER_SEND_METRICS='false'
+pnpm poc:dev
+# In a second terminal at the repository root:
+pnpm poc:verify
+```
+
+The load harness only permits localhost, creates synthetic short-lived rooms and rewrites measurements under docs/evidence/phase-0. Stop Wrangler with Ctrl+C. See the experiment README for limits. Registry refresh (`pnpm stack:verify`) is an optional network operation that changes its dated evidence file; it is not needed for repeatable tests.
+
+## Boundaries
+
+Infrastructure budget is **0 VND**. No paid services, domains, cloud deployment or payments were activated. The 500,000 VND contingency requires explicit owner approval. Do not merge the Phase 0 PR or begin the next phase automatically. Agent requirements are in [AGENTS.md](AGENTS.md). No project-wide open-source license has been selected by the owner; public visibility alone grants no additional license. Dependency licenses are recorded separately.
