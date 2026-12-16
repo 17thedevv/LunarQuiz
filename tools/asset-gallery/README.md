@@ -1,0 +1,9 @@
+# Local asset review gallery
+
+Run `pnpm assets:gallery` from the repository root and open http://127.0.0.1:4175/. No build, sign-in or cloud account is needed. The server serves only assets, this review tool and Phase 0.5 evidence/explorations; it is localhost-only. Stop with Ctrl+C. This is not the LunarQuiz production frontend.
+
+Navigation exposes brand identity, all mascot poses, categories, modes, avatars, gameplay/effects, rewards, environments, interface states, audio and marketing. Search matches IDs/paths/descriptions. Change global page theme and preview surface separately. Select 32/64/160 px image sizes. PNG derivatives are hidden initially to avoid duplicated cards; enable PNG exports to inspect them. Metadata shows intrinsic dimensions, measured bytes, phase availability, accessible description and exact source path. Click the path to open the physical file.
+
+Art directions shows three real original moodboards. Compositions opens five static responsive scenes, with fictional names, scores and PIN, explicitly marked design preview. Query examples: `?composition=1&view=home&theme=light`, with view home/lobby/question/leaderboard/results. They have no gameplay event handlers, authentication, database integration or WebSocket connections. Audio is muted initially, preload=none, never autoplay. Use the unmute control and native playback only when reviewing sounds. Effects buttons only replay finite CSS and respect reduced-motion settings.
+
+With the gallery running, `pnpm assets:gallery:test` uses local Chrome/Edge headless, captures 15 real desktop/mobile/light compositions and tests resource loading, search, export toggle, themes, sizes, audio mute/decode and reduced motion. Output is docs/evidence/phase-0.5/gallery-test.json. These tests do not establish real-player usability or full WCAG compliance. Static contact sheets are separately produced by `pnpm assets:sheets`; authoring details are in docs/ASSET_GUIDELINES.md.
