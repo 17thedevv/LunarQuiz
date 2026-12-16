@@ -1,0 +1,50 @@
+{
+  "status": "VERIFIED",
+  "date": "2026-12-16",
+  "assetCount": 206,
+  "counts": {
+    "audio": 10,
+    "avatars": 16,
+    "backgrounds": 6,
+    "brand": 22,
+    "categories": 48,
+    "gameplay": 33,
+    "marketing": 12,
+    "mascot": 25,
+    "modes": 10,
+    "rewards": 13,
+    "states": 11
+  },
+  "totalProductionBytes": 1392218,
+  "largestAsset": "mascot.nomi-reference-sheet",
+  "largestBytes": 188160,
+  "exampleAboveFoldImageBytes": 12433,
+  "aboveFoldBudgetBytes": 500000,
+  "intentionalGeometryReuse": [
+    [
+      "modes.ranking",
+      "rewards.three-position-podium"
+    ]
+  ],
+  "nearDuplicateCheck": {
+    "status": "VERIFIED",
+    "method": "256-bit grayscale dHash, all 120 avatar pairs",
+    "closestHammingDistance": 46,
+    "closestPair": [
+      "avatars.alien",
+      "avatars.moon"
+    ],
+    "limitation": "Heuristic, not semantic uniqueness or IP clearance"
+  },
+  "checks": [
+    "manifest fields, unique IDs/paths, complete inventory",
+    "file existence, extension, byte size and SHA256",
+    "strict parsed SVG allowlist; no script, external resource, text/font or executable attribute",
+    "PNG CRC, pixel inflate/unfilter, dimensions and actual alpha",
+    "OGG headers, packet/page shape and measured duration/levels",
+    "size budgets, original provenance and license notice",
+    "nine-scene dark/light background mapping",
+    "gallery static refs and rendered contact/composition presence"
+  ],
+  "errors": []
+}

@@ -1,0 +1,26 @@
+/* LunarQuiz original, opt-in feedback. Never communicates state without text. */
+.lq-feedback { --lq-accent: #8b5cf6; }
+.lq-feedback--correct { --lq-accent: #0e7490; animation: lq-ring 180ms ease-out 1; }
+.lq-feedback--incorrect { --lq-accent: #9f1239; animation: lq-ring 180ms ease-out 1; }
+.lq-score-increase { animation: lq-rise 220ms ease-out 1; }
+.lq-combo-activation { animation: lq-ring 220ms ease-out 1; }
+.lq-countdown { font-variant-numeric: tabular-nums; }
+.lq-countdown[data-warning="true"] { outline: 2px solid #fbbf24; outline-offset: 3px; }
+.lq-question-transition { animation: lq-enter 160ms ease-out 1; }
+.lq-confetti, .lq-victory { position: relative; }
+.lq-confetti::after, .lq-victory::after {
+  content: ""; position: absolute; pointer-events: none;
+  width: 6px; height: 6px; border-radius: 2px; left: 50%; top: 10%;
+  background: #fbbf24;
+  box-shadow: -28px 12px #22d3ee, 31px -8px #c4b5fd, -44px -5px #fbbf24, 44px 22px #22d3ee;
+  animation: lq-confetti 280ms ease-out 1 both;
+}
+@keyframes lq-ring { from { box-shadow: 0 0 0 0 var(--lq-accent); } to { box-shadow: 0 0 0 5px transparent; } }
+@keyframes lq-rise { from { opacity: .3; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes lq-enter { from { opacity: .4; } to { opacity: 1; } }
+@keyframes lq-confetti { from { opacity: 0; transform: translateY(3px) scale(.9); } 30% { opacity: 1; } to { opacity: 0; transform: translateY(10px) scale(1.1); } }
+@media (prefers-reduced-motion: reduce) {
+  .lq-feedback--correct, .lq-feedback--incorrect, .lq-score-increase,
+  .lq-combo-activation, .lq-question-transition { animation: none; }
+  .lq-confetti::after, .lq-victory::after { display: none; animation: none; }
+}

@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-16",
+  "status": "VERIFIED",
+  "assetCount": 206,
+  "changedAssetHashes": [],
+  "scope": "Repeat build on this Windows environment with pinned Node renderer, committed font masters and recorded Python/ffmpeg versions; not a cross-platform bitwise guarantee"
+}

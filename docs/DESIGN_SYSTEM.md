@@ -1,23 +1,23 @@
-# LunarQuiz design system proposal
+# LunarQuiz design system — Phase 0.5
 
-Date: 2026-12-15. Status: ASSUMPTION/design specification; accessibility and usability verification NOT RUN on a product UI. Brand: LunarQuiz. Tagline: Play. Create. Connect.
+Updated: 2026-12-16. Status: actual asset system and local visual previews VERIFIED; identity choice remains provisional pending owner review. Full production usability/accessibility NOT RUN. Brand: LunarQuiz. Tagline: Play. Create. Connect. Art direction: Lunar Minimal / Orbit & Spark. Mascot: Nomi, the lunar scout. See ART_DIRECTION.md, ASSET_GUIDELINES.md and assets/manifest.json.
 
 ## Identity and tokens
 
-Use a simple crescent/quiz orbit motif drawn from original vector geometry when implementation begins. No competitor assets or copied layouts. Typography: system UI stack including Segoe UI, Arial and sans-serif; no purchased fonts or remote font dependency. Vietnamese diacritics must remain legible at all weights.
+The original identity is an open lunar Q with a discovery spark. Production logos and illustrations are SVG; wordmarks/marketing lettering are outlined with no external font dependency. Be Vietnam Pro 600/400 is the typography recommendation, with official OFL sources retained for authoring/review. A system UI fallback remains valid for the future application. Vietnamese glyphs were rendered in actual previews. No competitor artwork or purchased font is used.
 
 | Token | Dark | Light | Use |
 | --- | --- | --- | --- |
-| canvas | #0B1020 | #F8FAFC | Page |
-| surface | #172033 | #FFFFFF | Cards/panels |
-| text | #F8FAFC | #0F172A | Body/title |
-| muted | #CBD5E1 | #475569 | Secondary text |
+| canvas | #121322 | #F8F7FC | Page |
+| surface | #1B1B2D | #FFFFFF | Cards/panels |
+| text | #F8FAFC | #252238 | Body/title |
+| muted | #BBB5CE | #625A76 | Secondary text |
 | primary | #C4B5FD | #6D28D9 | Brand buttons with dark/light label respectively |
-| focus | #FDE047 | #1D4ED8 | 3 px outline, 2 px offset |
+| focus | #22D3EE | #1D4ED8 | 3 px outline, 2 px offset |
 | success | #86EFAC | #166534 | Icon + text for correct |
 | danger | #FDA4AF | #9F1239 | Icon + text for errors |
 
-Tokens are proposals; contrast must be measured against actual backgrounds before release (4.5:1 normal text, 3:1 large text and control boundaries). Do not assume every cross-token combination works. Question options have A/B/C/D text and shape labels, optional distinct fills; correctness adds explicit text. Never depend on a red/green distinction alone.
+Brand-art accents are Lunar Purple #8B5CF6, Nova Cyan #22D3EE and Starlight Gold #FBBF24; they are not interchangeable with accessible body-text colors. Ten designated UI/glyph pairs were measured in docs/evidence/phase-0.5/contrast.json. Recheck actual placements before release; this is not a full WCAG audit. Keep 4.5:1 normal text and 3:1 applicable large-text/non-text targets. Question options use A/B/C/D labels, not color alone. Explicit -dark icon files use pale plates to retain dark internal detail. Place dark-outlined mascots/rewards on a pale disc/card in dark themes.
 
 Spacing scale: 4, 8, 12, 16, 24, 32, 48 px. Radius 8 px for inputs, 12 px for cards. Body 16 px/1.5; headings 24/32/40 px with fluid wrap. Numeric PIN uses tabular digits and letter spacing without splitting screen-reader reading. Content max-width 1120 px; play column max-width 720 px. Forms have persistent labels; helper/error text linked through aria-describedby. One primary action per view.
 

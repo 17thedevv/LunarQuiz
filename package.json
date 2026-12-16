@@ -3,7 +3,9 @@
   "private": true,
   "version": "0.1.0",
   "packageManager": "pnpm@11.24.0",
-  "engines": { "node": ">=24.20.0 <25" },
+  "engines": {
+    "node": ">=24.20.0 <25"
+  },
   "scripts": {
     "typecheck": "pnpm --filter @lunarquiz/realtime-poc typecheck",
     "test": "pnpm --filter @lunarquiz/realtime-poc test",
@@ -11,6 +13,18 @@
     "poc:verify": "node experiments/realtime-poc/load.mjs",
     "costs": "node scripts/cost-model.mjs",
     "check:docs": "node scripts/check-docs.mjs",
-    "stack:verify": "node scripts/validate-stack.mjs"
+    "stack:verify": "node scripts/validate-stack.mjs",
+    "assets:generate": "node scripts/assets/build.mjs",
+    "assets:optimize": "python scripts/assets/optimize.py",
+    "assets:validate": "python scripts/assets/validate.py",
+    "assets:validate:visual": "python scripts/assets/validate.py --visual",
+    "assets:test": "python scripts/assets/test_validate.py",
+    "assets:sheets": "node scripts/assets/sheets.mjs",
+    "assets:gallery": "node scripts/assets/serve.mjs",
+    "assets:gallery:test": "node scripts/assets/gallery-test.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@resvg/resvg-js": "2.6.2"
   }
 }

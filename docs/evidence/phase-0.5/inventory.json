@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-16",
+  "productionFiles": 206,
+  "totalProductionBytes": 1392218,
+  "byCategory": {
+    "audio": {
+      "files": 10,
+      "bytes": 43448
+    },
+    "avatars": {
+      "files": 16,
+      "bytes": 17428
+    },
+    "backgrounds": {
+      "files": 6,
+      "bytes": 7970
+    },
+    "brand": {
+      "files": 22,
+      "bytes": 117377
+    },
+    "categories": {
+      "files": 48,
+      "bytes": 67796
+    },
+    "gameplay": {
+      "files": 33,
+      "bytes": 20872
+    },
+    "marketing": {
+      "files": 12,
+      "bytes": 591521
+    },
+    "mascot": {
+      "files": 25,
+      "bytes": 494190
+    },
+    "modes": {
+      "files": 10,
+      "bytes": 11209
+    },
+    "rewards": {
+      "files": 13,
+      "bytes": 11936
+    },
+    "states": {
+      "files": 11,
+      "bytes": 8471
+    }
+  },
+  "fonts": [
+    {
+      "path": "assets/source/fonts/BeVietnamPro-Regular.ttf",
+      "bytes": 132948,
+      "sha256": "cd1ef6e9d7db28ad5cdb88a65ccbe693870e60d340b791f349d248342b4fe4c3"
+    },
+    {
+      "path": "assets/source/fonts/BeVietnamPro-SemiBold.ttf",
+      "bytes": 136736,
+      "sha256": "bd8e27eb02720b9d91e59e4f10a90878643219f25ce6a8d9a4f06a8a88d3bb71"
+    },
+    {
+      "path": "assets/source/fonts/OFL.txt",
+      "bytes": 4397,
+      "sha256": "6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85"
+    }
+  ],
+  "previewPngBytes": 4231702
+}

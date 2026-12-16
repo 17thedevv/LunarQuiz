@@ -12,3 +12,7 @@ test-results/
 *.tsbuildinfo
 .DS_Store
 Thumbs.db
+tools/asset-gallery/.screenshots/
+assets/.render-cache/
+__pycache__/
+*.pyc
