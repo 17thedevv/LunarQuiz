@@ -18,18 +18,19 @@ Date: 2026-12-16. VERIFIED = observed file/command/render; PARTIALLY VERIFIED = 
 | A05-10 | Six canonical dark/light backgrounds cover nine scenes via manifest map; eleven state illustrations | VERIFIED |
 | A05-11 | Six marketing designs, each SVG + PNG, including 1200×630 OG; development labeling | VERIFIED |
 | A05-12 | assets/manifest.json; every production file has metadata, measured bytes, hash, provenance/license/readiness | VERIFIED |
-| A05-13 | asset-validation.json and asset-validation-visual.json; eight negative/safe SVG tests; contrast.json | VERIFIED local; CI recorded after submission |
+| A05-13 | asset-validation.json and asset-validation-visual.json; eight negative/safe SVG tests; contrast.json; successful actual CI in PUBLICATION.md | VERIFIED local and CI |
 | A05-14 | 16 actual contact-sheet PNGs, 15 browser composition PNGs, gallery desktop/mobile, local gallery | VERIFIED |
 | A05-15 | VISUAL_REVIEW.md and RESOLVED_ISSUES.md; actual images viewed and defects corrected | VERIFIED inspection; subjective/audience limits explicit |
 | A05-16 | Ten original synthesized OGGs; decode/level/browser checks; lobby loop explicitly deferred | VERIFIED technical audio; independent listening NOT RUN |
 | A05-17 | Original geometry/signal, official OFL font source/notice; no paid activation/purchase/cloud deployment | VERIFIED within executed actions; trademark clearance NOT RUN |
-| A05-18 | Commits/push/stacked review PR required; remote publication recorded in FINAL_REPORT.md | NOT RUN at initial report preparation |
+| A05-18 | Six meaningful implementation commits pushed; open stacked PR #2; observed CI and exact snapshot in PUBLICATION.md | VERIFIED |
 
 ## Evidence and reproduction
 
 | Evidence | Purpose |
 | --- | --- |
 | [BASELINE.md](BASELINE.md) | Git baseline, Phase 0 merge status, selected tools and no-spend boundary |
+| [PUBLICATION.md](PUBLICATION.md) | Observed remote branch, stacked PR, published snapshot and three successful GitHub Actions runs |
 | [inventory.json](inventory.json) | Counts/bytes by category, source font hashes and review PNG size |
 | [asset-validation.json](asset-validation.json), [visual validation](asset-validation-visual.json) | Inventory, parser/security, real PNG alpha, OGG and reference checks; optional avatar heuristic |
 | [gallery-test.json](gallery-test.json) | Actual Chrome version, fifteen captures and interactive review-tool checks |

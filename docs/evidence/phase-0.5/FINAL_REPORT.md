@@ -1,6 +1,6 @@
 # LunarQuiz Phase 0.5 final report
 
-Review date: 2026-12-16. Status: all feasible local visual deliverables produced, rendered, corrected and validated; remote submission is the remaining gate at this report preparation. Identity and audio remain subject to owner review, not automatic Phase 1 approval.
+Review date: 2026-12-16. Status: Phase 0.5 deliverables produced, rendered, corrected, validated, committed, pushed and submitted in open PR #2. All eighteen acceptance gates are VERIFIED at their documented evidence scope. Identity and audio remain subject to owner review, not automatic Phase 1 approval.
 
 ## Baseline and selected identity
 
@@ -37,9 +37,9 @@ Primary logo: assets/brand/logo-horizontal.svg and PNG export. Mascot: assets/ma
 
 Mandatory and optional local validators pass: complete unique manifest, source/license files, actual bytes/SHA, parsed SVG allowlist, no executable/external/font-dependent SVG content, PNG CRC/decode/dimensions/alpha, audio headers/duration/levels, file budgets, nine-scene mapping and preview references. Eight safe/hostile SVG boundary tests pass. All 120 avatar pairs were compared; closest grayscale dHash distance is 46/256, a heuristic only. Ten designated contrast pairs pass their specified thresholds. Chrome 158.0.8127.108 browser tests capture five scenes in dark desktop/dark mobile/light desktop and check resources, overflow, image proportions, search, theme/size/export controls, muted non-autoplay audio playback and reduced motion. No external requests or resource/page errors were observed.
 
-Existing Phase 0 typecheck, two Vitest scoring tests, docs/secret-pattern and cost checks pass; realtime implementation is unchanged, so its load experiment was not rerun. Dependency advisory scan reports no known advisories at this point in time. The complete diff and generated inventory are reviewed before submission. CI execution is recorded after actual publication; a workflow file alone is not a pass.
+Existing Phase 0 typecheck, two Vitest scoring tests, docs/secret-pattern and cost checks pass; realtime implementation is unchanged, so its load experiment was not rerun. Dependency advisory scan reports no known advisories at this point in time. The complete diff and generated inventory were reviewed before submission. Actual GitHub Actions completed successfully for the published snapshot: visual validation on push and both visual/Phase 0 workflows on PR. See [PUBLICATION.md](PUBLICATION.md) for exact snapshot and run links; a workflow file alone is not a pass.
 
-Actual render inspection found and corrected moodboard overflow, pose anatomy, brow expression, destructive dark recoloring, contact alpha artifacts, dense labels, redundant backgrounds, dark outline placement and stretched mobile images. See VISUAL_REVIEW.md and RESOLVED_ISSUES.md. All mandatory physical asset gates A05-01…17 are met at their documented scope; A05-18 still requires observed commit/push/PR at preparation time.
+Actual render inspection found and corrected moodboard overflow, pose anatomy, brow expression, destructive dark recoloring, contact alpha artifacts, dense labels, redundant backgrounds, dark outline placement and stretched mobile images. See VISUAL_REVIEW.md and RESOLVED_ISSUES.md. A05-01…18 are met at their documented scope, including observed remote commit/push/PR submission. Owner preference and unexecuted tests remain explicit limitations.
 
 ## Provenance, costs and limits
 
@@ -49,4 +49,4 @@ No known blocking visual defect remains. Owner identity preference, independent 
 
 ## Publication
 
-Pending at preparation. Record observed stacked PR URL, published snapshot and actual CI result here after push; final exact HEAD is supplied in the owner response/PR metadata to avoid self-referential commit hashes.
+Submitted [PR #2 — Phase 0.5 — LunarQuiz Visual Identity and Asset Production](https://github.com/17thedevv/LunarQuiz/pull/2), targeting **phase-0/project-specification** because Phase 0 PR #1 was rechecked open/unmerged. Published implementation/evidence snapshot: **6b1fd2a328f76e6c9f8fb18d7a3a6f02c0d9a1ac**. Visual push CI and both PR workflows passed on that snapshot. This publication note is a subsequent documentation-only commit; the final exact HEAD and its latest CI are supplied in the owner response/PR metadata to avoid self-referential commit hashes. No PR was merged and no Phase 1 work began.
