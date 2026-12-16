@@ -1,0 +1,23 @@
+LunarQuiz original visual assets — project-owner use
+
+Copyright 2026 LunarQuiz project owner. All rights reserved.
+
+The original geometry, character designs, illustrations, generated image exports,
+effect designs and original synthesized sounds in this asset collection were
+created specifically for the LunarQuiz repository owner's use, including future
+commercial products and distribution by that owner. Public repository visibility
+does not grant unrelated third parties a public reuse license.
+
+Manifest identifier: LicenseRef-LunarQuiz-Original. This notice does not select a
+project-wide software license or claim trademark clearance. Owner approval of the
+provisional identity and any legal brand clearance remain separate.
+
+Be Vietnam Pro font files under assets/source/fonts are third-party material,
+Copyright 2021 The Be Vietnam Pro Project Authors, under SIL Open Font License 1.1.
+Their original copyright and full license are retained in that directory. The OFL
+does not apply to documents created using the fonts. Typography in exported SVGs
+is outlined and has no external font dependency. Do not relicense bundled font
+software under this artwork notice.
+
+Development tool dependencies retain their own upstream licenses. No downloaded
+franchise character, sports logo, stock illustration or commercial music is used.
