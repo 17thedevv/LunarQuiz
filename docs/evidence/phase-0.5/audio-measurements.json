@@ -1,0 +1,86 @@
+{
+  "method": "Decoded OGG measurements, RMS (not LUFS), original synthesis",
+  "ffmpegVersion": "7.1-essentials_build-www.gyan.dev",
+  "cues": [
+    {
+      "id": "audio.button-interaction",
+      "durationSeconds": 0.1171,
+      "peakDbFS": -12.76,
+      "rmsDbFS": -22.81,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.player-joining",
+      "durationSeconds": 0.2921,
+      "peakDbFS": -13.05,
+      "rmsDbFS": -22.91,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.countdown",
+      "durationSeconds": 0.1821,
+      "peakDbFS": -13.24,
+      "rmsDbFS": -22.86,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.correct-answer",
+      "durationSeconds": 0.4078,
+      "peakDbFS": -13.15,
+      "rmsDbFS": -23.2,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.incorrect-answer",
+      "durationSeconds": 0.3381,
+      "peakDbFS": -13.05,
+      "rmsDbFS": -23.23,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.time-warning",
+      "durationSeconds": 0.3021,
+      "peakDbFS": -12.89,
+      "rmsDbFS": -22.91,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.question-transition",
+      "durationSeconds": 0.2421,
+      "peakDbFS": -12.56,
+      "rmsDbFS": -22.91,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.combo",
+      "durationSeconds": 0.3721,
+      "peakDbFS": -13.53,
+      "rmsDbFS": -22.93,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.leaderboard-reveal",
+      "durationSeconds": 0.4921,
+      "peakDbFS": -12.97,
+      "rmsDbFS": -22.94,
+      "sampleRate": 44100,
+      "channels": 1
+    },
+    {
+      "id": "audio.victory",
+      "durationSeconds": 0.7521,
+      "peakDbFS": -13.44,
+      "rmsDbFS": -22.96,
+      "sampleRate": 44100,
+      "channels": 1
+    }
+  ]
+}

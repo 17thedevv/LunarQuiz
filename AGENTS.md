@@ -6,11 +6,15 @@ LunarQuiz is a Vietnamese-first social quiz game. Pillars: Play, Host, Create, D
 ## Structure and architecture
 Phase 0 contains docs/, scripts/, and disposable experiments/realtime-poc/. Future applications: apps/web and apps/api; shared packages only when used: quiz-engine, protocol, database. Defer packages/ui until duplication warrants it. One API Worker and one SQLite Durable Object per room; D1 holds business records. Never make D1 a per-event realtime log. Pure deterministic engine; immutable quiz versions; server owns time, scoring, identity and host permissions.
 
+Phase 0.5 adds assets/, original generators in scripts/assets/, rejected concepts in design/explorations/, and a review-only tools/asset-gallery/. Read ART_DIRECTION.md and ASSET_GUIDELINES.md before changing artwork. Generated exports must be changed through their source, rebuilt, visually inspected and validated; all production files need manifest/provenance/license entries. No external SVG resources, scripts or font-dependent text. Do not implement deferred modes or production frontend behavior in the gallery.
+
 ## Code and dependencies
 Use English identifiers and technical documentation; TypeScript strict mode, pnpm workspace, exact direct dependency versions and committed lockfile. Validate untrusted boundaries with schemas, bound inputs, use parameterized SQL. Prefer simple modules over frameworks or speculative generalization. Verify official compatibility, license and security evidence before adding dependencies. Do not silently update the toolchain or execute unreviewed install scripts.
 
 ## Git workflow
 Preserve unrelated changes and existing history. Phase 0 branch: phase-0/project-specification, target main. Small meaningful commits; review full diff, secrets, tests and status before pushing. Do not force-push shared work. Open a PR for review; never merge your own PR. Do not start Phase 1 automatically. Local commits and remote submission are separately evidenced.
+
+Phase 0.5 branch: phase-0.5/visual-assets. If Phase 0 remains unmerged, use reviewed HEAD 3dfff4c3c63c963e5d36f80c06df3f38920c8f64 and target phase-0/project-specification in a stacked PR; otherwise branch from updated main. Recheck merge status before submission. Asset checks: pnpm assets:test, pnpm assets:validate, optional local pnpm assets:validate:visual after sheets, and gallery browser checks after gallery changes. Keep heavy intermediate files in ignored assets/.render-cache and preserve actual review PNGs under docs/evidence/phase-0.5.
 
 ## Tests and evidence
 Run pnpm typecheck, pnpm test, pnpm check:docs and pnpm costs for changes affecting their inputs. Run pnpm poc:verify with local Wrangler for realtime changes. Test unauthorized commands, duplicate/late answers, replay, reconnection, expiry and recovery. Record exact commands, versions, output and limitations under docs/evidence/phase-0. Never claim a command passed unless executed. Local load simulation is not production capacity evidence. Document intended behavior and measured behavior separately.

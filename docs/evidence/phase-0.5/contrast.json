@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-16",
+  "status": "VERIFIED",
+  "method": "WCAG relative luminance sRGB formula; no threshold rounding before comparison",
+  "pairs": [
+    {
+      "role": "dark body",
+      "foreground": "#F8FAFC",
+      "background": "#121322",
+      "ratio": 17.576,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "role": "dark muted",
+      "foreground": "#BBB5CE",
+      "background": "#1B1B2D",
+      "ratio": 8.551,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "role": "dark primary label",
+      "foreground": "#252238",
+      "background": "#C4B5FD",
+      "ratio": 8.336,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "role": "light body",
+      "foreground": "#252238",
+      "background": "#F8F7FC",
+      "ratio": 14.438,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "role": "light muted",
+      "foreground": "#625A76",
+      "background": "#FFFFFF",
+      "ratio": 6.475,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "role": "light primary label",
+      "foreground": "#FFFFFF",
+      "background": "#6D28D9",
+      "ratio": 7.105,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "role": "correct glyph",
+      "foreground": "#252238",
+      "background": "#86EFAC",
+      "ratio": 10.96,
+      "minimum": 3,
+      "passed": true
+    },
+    {
+      "role": "incorrect glyph",
+      "foreground": "#252238",
+      "background": "#FB8A96",
+      "ratio": 6.726,
+      "minimum": 3,
+      "passed": true
+    },
+    {
+      "role": "dark focus",
+      "foreground": "#22D3EE",
+      "background": "#121322",
+      "ratio": 10.176,
+      "minimum": 3,
+      "passed": true
+    },
+    {
+      "role": "light focus",
+      "foreground": "#1D4ED8",
+      "background": "#FFFFFF",
+      "ratio": 6.702,
+      "minimum": 3,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Not a full accessibility audit",
+    "Bright cyan/gold are decorative accents, not body text on white",
+    "Logo and art contrast depends on placement; dark icon plates preserve internal detail"
+  ]
+}

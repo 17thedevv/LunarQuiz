@@ -1,0 +1,14 @@
+$ node scripts/assets/sheets.mjs
+Rendered all SVG masters for contact sheets without system-font dependencies.
+brand 11 (1224, 1046)
+mascot 12 (1224, 1046)
+modes 10 (1514, 746)
+avatars 16 (1224, 1346)
+rewards 13 (1514, 1046)
+states 11 (1224, 1046)
+marketing 6 (1224, 746)
+category-squares 12 (1224, 1046)
+category-wide 12 (1204, 1266)
+category-icons 24 (1224, 1526)
+gameplay 32 (1224, 1986)
+backgrounds 6 (1216, 650)

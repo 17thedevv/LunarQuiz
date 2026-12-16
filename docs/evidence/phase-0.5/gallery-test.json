@@ -1,0 +1,42 @@
+{
+  "status": "VERIFIED",
+  "date": "2026-12-16",
+  "browserVersion": "158.0.8127.108",
+  "viewportWidths": [
+    390,
+    1440
+  ],
+  "captures": [
+    "docs/evidence/phase-0.5/compositions/home-desktop.png",
+    "docs/evidence/phase-0.5/compositions/lobby-desktop.png",
+    "docs/evidence/phase-0.5/compositions/question-desktop.png",
+    "docs/evidence/phase-0.5/compositions/leaderboard-desktop.png",
+    "docs/evidence/phase-0.5/compositions/results-desktop.png",
+    "docs/evidence/phase-0.5/compositions/home-mobile.png",
+    "docs/evidence/phase-0.5/compositions/lobby-mobile.png",
+    "docs/evidence/phase-0.5/compositions/question-mobile.png",
+    "docs/evidence/phase-0.5/compositions/leaderboard-mobile.png",
+    "docs/evidence/phase-0.5/compositions/results-mobile.png",
+    "docs/evidence/phase-0.5/compositions/home-light.png",
+    "docs/evidence/phase-0.5/compositions/lobby-light.png",
+    "docs/evidence/phase-0.5/compositions/question-light.png",
+    "docs/evidence/phase-0.5/compositions/leaderboard-light.png",
+    "docs/evidence/phase-0.5/compositions/results-light.png"
+  ],
+  "checks": [
+    "five static scenes in dark desktop, dark mobile and light desktop",
+    "no horizontal overflow",
+    "no external network requests",
+    "no browser errors or failed resource responses",
+    "16 avatars and ID/path search",
+    "PNG export toggle",
+    "theme and surface toggles",
+    "32px control",
+    "10 muted, non-autoplay audio cues and browser playback decode",
+    "reduced-motion CSS disables effect",
+    "five composition links and three art direction boards"
+  ],
+  "errors": [],
+  "badResponses": [],
+  "outside": []
+}

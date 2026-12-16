@@ -6,6 +6,18 @@ A Vietnamese-first social quiz gaming platform. Host and Create lead the commerc
 
 This repository contains **Phase 0 specifications and a disposable local realtime experiment**. It is not a deployable production application. Review [the final report](docs/evidence/phase-0/FINAL_REPORT.md) and [acceptance evidence](docs/evidence/phase-0/EVIDENCE_INDEX.md) before authorizing Phase 1.
 
+Phase 0.5 adds the original **Orbit & Spark** visual identity, Nomi mascot and reusable asset collection. See [visual report](docs/evidence/phase-0.5/FINAL_REPORT.md), [asset guidelines](docs/ASSET_GUIDELINES.md) and [manifest](assets/manifest.json). Owner visual approval remains separate from technical validation.
+
+## Review the actual assets
+
+```powershell
+pnpm install --frozen-lockfile --ignore-scripts
+pnpm assets:validate
+pnpm assets:gallery
+```
+
+Open http://127.0.0.1:4175/. The gallery supports theme/surface/size previews, search, audio and five static desktop/mobile compositions. It is a development review tool with no real gameplay, auth or database. [Rendered contact sheets](docs/evidence/phase-0.5/contact-sheets/brand.png) and [composition overview](docs/evidence/phase-0.5/contact-sheets/compositions.png) can be inspected without running it. Original generation/optimization/contact-sheet commands are documented in the guidelines. No paid infrastructure or Phase 1 implementation is included.
+
 ## Start here
 
 - [Product requirements](docs/PRD.md), [business model](docs/BUSINESS_MODEL.md), [roadmap](docs/ROADMAP.md).

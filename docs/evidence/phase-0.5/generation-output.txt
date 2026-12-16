@@ -1,0 +1,8 @@
+$ node scripts/assets/build.mjs
+Generated 166 SVG masters and 29 planned raster derivatives; three original art directions.
+Created and decoded 10 original OGG cues; no clipping, levels measured.
+{
+  "assets": 206,
+  "productionBytes": 1420091
+}
+Lossless optimization: 1,420,091 -> 1,392,218 production bytes.
