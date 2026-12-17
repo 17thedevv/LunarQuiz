@@ -1,0 +1,128 @@
+[
+  {
+    "theme": "dark",
+    "foreground": "ink",
+    "background": "canvas",
+    "minimum": 4.5,
+    "ratio": 16.627513048638615
+  },
+  {
+    "theme": "dark",
+    "foreground": "ink",
+    "background": "surface",
+    "minimum": 4.5,
+    "ratio": 14.501769620792022
+  },
+  {
+    "theme": "dark",
+    "foreground": "muted",
+    "background": "canvas",
+    "minimum": 4.5,
+    "ratio": 9.438047865896475
+  },
+  {
+    "theme": "dark",
+    "foreground": "muted",
+    "background": "surface",
+    "minimum": 4.5,
+    "ratio": 8.231441191528319
+  },
+  {
+    "theme": "dark",
+    "foreground": "brand",
+    "background": "canvas",
+    "minimum": 4.5,
+    "ratio": 8.115469326924064
+  },
+  {
+    "theme": "dark",
+    "foreground": "action",
+    "background": "on-action",
+    "minimum": 4.5,
+    "ratio": 12.297177702043806
+  },
+  {
+    "theme": "dark",
+    "foreground": "error",
+    "background": "surface",
+    "minimum": 4.5,
+    "ratio": 7.099281555776207
+  },
+  {
+    "theme": "dark",
+    "foreground": "line",
+    "background": "surface",
+    "minimum": 3,
+    "ratio": 3.4387707183865883
+  },
+  {
+    "theme": "dark",
+    "foreground": "focus",
+    "background": "canvas",
+    "minimum": 3,
+    "ratio": 13.584033728557035
+  },
+  {
+    "theme": "light",
+    "foreground": "ink",
+    "background": "canvas",
+    "minimum": 4.5,
+    "ratio": 14.742314647311034
+  },
+  {
+    "theme": "light",
+    "foreground": "ink",
+    "background": "surface",
+    "minimum": 4.5,
+    "ratio": 15.441851308325711
+  },
+  {
+    "theme": "light",
+    "foreground": "muted",
+    "background": "canvas",
+    "minimum": 4.5,
+    "ratio": 6.368450385868265
+  },
+  {
+    "theme": "light",
+    "foreground": "muted",
+    "background": "surface",
+    "minimum": 4.5,
+    "ratio": 6.670639331454263
+  },
+  {
+    "theme": "light",
+    "foreground": "brand",
+    "background": "canvas",
+    "minimum": 4.5,
+    "ratio": 6.706508282111424
+  },
+  {
+    "theme": "light",
+    "foreground": "action",
+    "background": "on-action",
+    "minimum": 4.5,
+    "ratio": 9.26015548557169
+  },
+  {
+    "theme": "light",
+    "foreground": "error",
+    "background": "surface",
+    "minimum": 4.5,
+    "ratio": 5.921214908266898
+  },
+  {
+    "theme": "light",
+    "foreground": "line",
+    "background": "surface",
+    "minimum": 3,
+    "ratio": 3.7552819674287456
+  },
+  {
+    "theme": "light",
+    "foreground": "focus",
+    "background": "canvas",
+    "minimum": 3,
+    "ratio": 6.706508282111424
+  }
+]

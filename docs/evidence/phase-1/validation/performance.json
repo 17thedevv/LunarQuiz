@@ -1,0 +1,171 @@
+{
+  "browser": "160.0.8195.19",
+  "width": 1280,
+  "scope": "Actual loopback resource timing and Vite build output. Gzip calculated separately, no WAN traffic measured.",
+  "resources": [
+    {
+      "file": "/assets/index-6aem-22J.js",
+      "initiator": "script",
+      "bodyBytes": 332163,
+      "encodedBytes": 104196
+    },
+    {
+      "file": "/assets/index-DWnJbTKc.css",
+      "initiator": "link",
+      "bodyBytes": 12075,
+      "encodedBytes": 3847
+    },
+    {
+      "file": "/assets/v2-cosmic-dark-Dh2JZRVx.svg",
+      "initiator": "css",
+      "bodyBytes": 1203,
+      "encodedBytes": 536
+    },
+    {
+      "file": "/assets/v2-logo-dark-DDxaYHl7.svg",
+      "initiator": "img",
+      "bodyBytes": 6103,
+      "encodedBytes": 2067
+    },
+    {
+      "file": "/assets/nomi-v2-happy-26LkJTQH.webp",
+      "initiator": "img",
+      "bodyBytes": 24224,
+      "encodedBytes": 24224
+    },
+    {
+      "file": "/assets/BeVietnamPro-SemiBold-DEWu8_st.ttf",
+      "initiator": "css",
+      "bodyBytes": 136736,
+      "encodedBytes": 54980
+    },
+    {
+      "file": "/assets/BeVietnamPro-Regular-DxE1rDs9.ttf",
+      "initiator": "css",
+      "bodyBytes": 132948,
+      "encodedBytes": 52141
+    },
+    {
+      "file": "/assets/v2-science-DxuvniT8.svg",
+      "initiator": "img",
+      "bodyBytes": 1724,
+      "encodedBytes": 752
+    },
+    {
+      "file": "/assets/v2-food-CKc6bHkY.svg",
+      "initiator": "img",
+      "bodyBytes": 1866,
+      "encodedBytes": 750
+    },
+    {
+      "file": "/assets/v2-gaming-DOBduD7u.svg",
+      "initiator": "img",
+      "bodyBytes": 1798,
+      "encodedBytes": 740
+    }
+  ],
+  "lazy": [
+    "/assets/pages-BaLXT2zy.js"
+  ],
+  "account": [
+    "/assets/account-BqvfRmrp.js"
+  ],
+  "output": [
+    {
+      "file": "apps/web/dist/index.html",
+      "bytes": 617,
+      "gzipBytes": 384
+    },
+    {
+      "file": "apps/web/dist/assets/account-BqvfRmrp.js",
+      "bytes": 88450,
+      "gzipBytes": 25300
+    },
+    {
+      "file": "apps/web/dist/assets/BeVietnamPro-Regular-DxE1rDs9.ttf",
+      "bytes": 132948,
+      "gzipBytes": 52141
+    },
+    {
+      "file": "apps/web/dist/assets/BeVietnamPro-SemiBold-DEWu8_st.ttf",
+      "bytes": 136736,
+      "gzipBytes": 54980
+    },
+    {
+      "file": "apps/web/dist/assets/index-6aem-22J.js",
+      "bytes": 332163,
+      "gzipBytes": 104196
+    },
+    {
+      "file": "apps/web/dist/assets/index-DWnJbTKc.css",
+      "bytes": 12075,
+      "gzipBytes": 3847
+    },
+    {
+      "file": "apps/web/dist/assets/nomi-v2-happy-26LkJTQH.webp",
+      "bytes": 24224,
+      "gzipBytes": 24157
+    },
+    {
+      "file": "apps/web/dist/assets/nomi-v2-waiting-BOoP440X.webp",
+      "bytes": 25378,
+      "gzipBytes": 25327
+    },
+    {
+      "file": "apps/web/dist/assets/pages-BaLXT2zy.js",
+      "bytes": 2238,
+      "gzipBytes": 779
+    },
+    {
+      "file": "apps/web/dist/assets/v2-cosmic-dark-Dh2JZRVx.svg",
+      "bytes": 1203,
+      "gzipBytes": 536
+    },
+    {
+      "file": "apps/web/dist/assets/v2-cosmic-light-DqMfzqtx.svg",
+      "bytes": 1205,
+      "gzipBytes": 537
+    },
+    {
+      "file": "apps/web/dist/assets/v2-favicon-32-qPbXAtRA.png",
+      "bytes": 865,
+      "gzipBytes": 888
+    },
+    {
+      "file": "apps/web/dist/assets/v2-food-CKc6bHkY.svg",
+      "bytes": 1866,
+      "gzipBytes": 750
+    },
+    {
+      "file": "apps/web/dist/assets/v2-gaming-DOBduD7u.svg",
+      "bytes": 1798,
+      "gzipBytes": 740
+    },
+    {
+      "file": "apps/web/dist/assets/v2-logo-dark-DDxaYHl7.svg",
+      "bytes": 6103,
+      "gzipBytes": 2067
+    },
+    {
+      "file": "apps/web/dist/assets/v2-logo-light-BR__nsl3.svg",
+      "bytes": 6105,
+      "gzipBytes": 2064
+    },
+    {
+      "file": "apps/web/dist/assets/v2-science-DxuvniT8.svg",
+      "bytes": 1724,
+      "gzipBytes": 752
+    },
+    {
+      "file": "apps/web/dist/assets/v2-space-cat-B7fHPCMh.svg",
+      "bytes": 1684,
+      "gzipBytes": 658
+    },
+    {
+      "file": "apps/web/dist/.vite/manifest.json",
+      "bytes": 3264,
+      "gzipBytes": 687
+    }
+  ],
+  "totalBuildBytes": 780646
+}

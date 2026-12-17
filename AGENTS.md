@@ -19,6 +19,8 @@ Preserve unrelated changes and existing history. Phase 0 branch: phase-0/project
 Phase 0.5 branch: phase-0.5/visual-assets. If Phase 0 remains unmerged, use reviewed HEAD 3dfff4c3c63c963e5d36f80c06df3f38920c8f64 and target phase-0/project-specification in a stacked PR; otherwise branch from updated main. Recheck merge status before submission. Asset checks: pnpm assets:test, pnpm assets:validate, optional local pnpm assets:validate:visual after sheets, and gallery browser checks after gallery changes. Keep heavy intermediate files in ignored assets/.render-cache and preserve actual review PNGs under docs/evidence/phase-0.5.
 
 ## Tests and evidence
+Phase 1 application code lives in apps/web and apps/api. Keep the localhost identity provider in scripts/phase-1 and use apps/api/wrangler.local.jsonc for HTTP development. The production entry uses Google OIDC and HTTPS configuration. Version D1 migrations under packages/database/migrations. Run pnpm build, pnpm lint, pnpm typecheck, pnpm test, pnpm test:integration and pnpm test:e2e for foundation changes. Integration tests own ports 8788, 8791 and 8792 during execution. Keep new evidence in docs/evidence/phase-1.
+
 Run pnpm typecheck, pnpm test, pnpm check:docs and pnpm costs for changes affecting their inputs. Run pnpm poc:verify with local Wrangler for realtime changes. Test unauthorized commands, duplicate/late answers, replay, reconnection, expiry and recovery. Record exact commands, versions, output and limitations under docs/evidence/phase-0. Never claim a command passed unless executed. Local load simulation is not production capacity evidence. Document intended behavior and measured behavior separately.
 
 ## Security and privacy

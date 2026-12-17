@@ -1,0 +1,76 @@
+{
+  "platform": "Windows, Node 24.20.0, pnpm 11.24.0",
+  "normalization": "ANSI color and workspace path removed from recorded output",
+  "checks": [
+    {
+      "name": "frozen",
+      "command": "pnpm install --frozen-lockfile --ignore-scripts",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "Scope: all 5 workspace projects\nAlready up to date\nDone in 751ms using pnpm v11.24.0"
+    },
+    {
+      "name": "audit",
+      "command": "pnpm audit --json",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "{\n  \"advisories\": {},\n  \"metadata\": {\n    \"vulnerabilities\": {\n      \"info\": 0,\n      \"low\": 0,\n      \"moderate\": 0,\n      \"high\": 0,\n      \"critical\": 0\n    },\n    \"dependencies\": 16,\n    \"devDependencies\": 275,\n    \"optionalDependencies\": 151,\n    \"totalDependencies\": 291\n  }\n}"
+    },
+    {
+      "name": "typecheck",
+      "command": "pnpm typecheck",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "$ pnpm -r typecheck\nScope: 4 of 5 workspace projects\nexperiments/realtime-poc typecheck$ tsc --noEmit\nexperiments/realtime-poc typecheck: Done\napps/web typecheck$ tsc --noEmit\napps/api typecheck$ tsc --noEmit\napps/web typecheck: Done\napps/api typecheck: Done"
+    },
+    {
+      "name": "lint",
+      "command": "pnpm lint",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "$ oxlint apps packages"
+    },
+    {
+      "name": "test",
+      "command": "pnpm test",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "$ pnpm -r test\nScope: 4 of 5 workspace projects\nexperiments/realtime-poc test$ vitest run\nexperiments/realtime-poc test:  RUN  v5.1.2 <repository>/experiments/realtime-poc\nexperiments/realtime-poc test:  Test Files  1 passed (1)\nexperiments/realtime-poc test:       Tests  2 passed (2)\nexperiments/realtime-poc test:    Start at  04:51:04\nexperiments/realtime-poc test:    Duration  233ms (import 38%, tests 31%, worker 15%, transform 15%)\nexperiments/realtime-poc test: Done\napps/api test$ vitest run\napps/web test$ vitest run\napps/api test:  RUN  v5.1.2 <repository>/apps/api\napps/web test:  RUN  v5.1.2 <repository>/apps/web\napps/web test:  Test Files  1 passed (1)\napps/web test:       Tests  2 passed (2)\napps/web test:    Start at  04:51:04\napps/web test:    Duration  198ms (tests 43%, import 27%, transform 17%, worker 12%)\napps/web test: Done\napps/api test:  Test Files  1 passed (1)\napps/api test:       Tests  4 passed (4)\napps/api test:    Start at  04:51:04\napps/api test:    Duration  700ms (import 86%, tests 8%, transform 6%, worker 1%)\napps/api test: Done"
+    },
+    {
+      "name": "build",
+      "command": "pnpm build",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "$ pnpm --filter @lunarquiz/web build && pnpm --filter @lunarquiz/api build\n$ vite build\nvite v8.4.3 building client environment for production...\ntransforming...\n✓ 206 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                   0.61 kB │ gzip:   0.38 kB\ndist/assets/v2-favicon-32-qPbXAtRA.png            0.86 kB\ndist/assets/v2-cosmic-dark-Dh2JZRVx.svg           1.20 kB │ gzip:   0.54 kB\ndist/assets/v2-cosmic-light-DqMfzqtx.svg          1.20 kB │ gzip:   0.54 kB\ndist/assets/v2-space-cat-B7fHPCMh.svg             1.68 kB │ gzip:   0.66 kB\ndist/assets/v2-science-DxuvniT8.svg               1.72 kB │ gzip:   0.75 kB\ndist/assets/v2-gaming-DOBduD7u.svg                1.79 kB │ gzip:   0.74 kB\ndist/assets/v2-food-CKc6bHkY.svg                  1.86 kB │ gzip:   0.75 kB\ndist/.vite/manifest.json                          3.26 kB │ gzip:   0.68 kB\ndist/assets/v2-logo-dark-DDxaYHl7.svg             6.10 kB │ gzip:   2.09 kB\ndist/assets/v2-logo-light-BR__nsl3.svg            6.10 kB │ gzip:   2.08 kB\ndist/assets/nomi-v2-happy-26LkJTQH.webp          24.22 kB\ndist/assets/nomi-v2-waiting-BOoP440X.webp        25.37 kB\ndist/assets/BeVietnamPro-Regular-DxE1rDs9.ttf   132.94 kB\ndist/assets/BeVietnamPro-SemiBold-DEWu8_st.ttf  136.73 kB\ndist/assets/index-DWnJbTKc.css                   12.07 kB │ gzip:   3.85 kB\ndist/assets/pages-BaLXT2zy.js                     2.23 kB │ gzip:   0.78 kB\ndist/assets/account-BqvfRmrp.js                  88.45 kB │ gzip:  25.51 kB\ndist/assets/index-6aem-22J.js                   332.16 kB │ gzip: 105.34 kB\n\n[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive \"use client\" in \"../../node_modules/.pnpm/react-router@8.5.5_@types+r_27f8e7cf0d40ebf1b79f454f9e7670f7/node_modules/react-router/dist/production/index.js\" may not be preserved when bundling.\n    ╭─[ ../../node_modules/.pnpm/react-router@8.5.5_@types+r_27f8e7cf0d40ebf1b79f454f9e7670f7/node_modules/react-router/dist/production/index.js:11:1 ]\n    │\n 11 │ \"use client\";\n    │ ──────┬──────\n    │       ╰──────── module level directive may not be preserved\n    │\n    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives\n────╯\n\n✓ built in 262ms\n$ wrangler deploy --dry-run --outdir dist --config wrangler.jsonc\n\n ⛅️ wrangler 4.173.1 (update available 4.176.0)\n───────────────────────────────────────────────\n▲ [WARNING] USE `cf`, THE CLOUDFLARE CLI\n\n  `cf` 1.0 is now Cloudflare's recommended default CLI.\n  Use it alongside Wrangler for account and platform resource tasks, and find commands in plain language.\n  For Workers, `cf` offers typed configuration and reusable builds.\n\n  Global install (`npm install -g cf@latest`) or read-only migration preview (`npx cf migrate --dry-run`).\n  Each option requires explicit user approval before running or installing `cf` or changing the project.\n  Read the docs at https://developers.cloudflare.com/cf/\n  Set WRANGLER_HIDE_BANNER=true to hide the Wrangler banner.\n\n\n✨ Read 21 files from the assets directory <repository>\\apps\\web\\dist\nTotal Upload: 1082.90 KiB / gzip: 185.61 KiB\nYour Worker has access to the following bindings:\nBinding                        Resource\nenv.DB (lunarquiz)             D1 Database\nenv.ASSETS                     Assets\nenv.OIDC_MODE (\"google\")       Environment Variable\n\n--dry-run: exiting now."
+    },
+    {
+      "name": "assets",
+      "command": "assets/.render-cache/validation-env/Scripts/python.exe scripts/assets/validate.py",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "{\n  \"status\": \"VERIFIED\",\n  \"date\": \"2026-12-17\",\n  \"assetCount\": 290,\n  \"counts\": {\n    \"audio\": 10,\n    \"avatars\": 32,\n    \"backgrounds\": 14,\n    \"brand\": 33,\n    \"categories\": 60,\n    \"gameplay\": 43,\n    \"marketing\": 12,\n    \"mascot\": 38,\n    \"modes\": 10,\n    \"rewards\": 19,\n    \"states\": 19\n  },\n  \"totalProductionBytes\": 2044018,\n  \"largestAsset\": \"mascot.nomi-reference-sheet\",\n  \"largestBytes\": 188160,\n  \"exampleAboveFoldImageBytes\": 12433,\n  \"aboveFoldBudgetBytes\": 500000,\n  \"intentionalGeometryReuse\": [\n    [\n      \"modes.ranking\",\n      \"rewards.three-position-podium\"\n    ]\n  ],\n  \"nearDuplicateCheck\": {\n    \"status\": \"NOT RUN\",\n    \"scope\": \"Optional local rendered-avatar similarity check\"\n  },\n  \"checks\": [\n    \"manifest fields, unique IDs/paths, complete inventory\",\n    \"file existence, extension, byte size and SHA256\",\n    \"strict parsed SVG allowlist; no script, external resource, text/font or executable attribute\",\n    \"PNG CRC, pixel inflate/unfilter, dimensions and actual alpha\",\n    \"OGG headers, packet/page shape and measured duration/levels\",\n    \"size budgets, original provenance and license notice\",\n    \"nine-scene dark/light background mapping\",\n    \"gallery static refs and rendered contact/composition presence\"\n  ],\n  \"errors\": []\n}"
+    },
+    {
+      "name": "inherited-design",
+      "command": "assets/.render-cache/validation-env/Scripts/python.exe scripts/assets/experience-validate.py",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "{\n  \"status\": \"PASS\",\n  \"checks\": [\n    \"18 contrast role pairs from actual CSS tokens\",\n    \"finite CSS and reduced-motion override\",\n    \"public active fixture excludes correctness/explanation/points\",\n    \"50 required dark-width core captures plus optional light captures decode\",\n    \"nine required contact sheets\",\n    \"eight design documents\",\n    \"actual browser report\",\n    \"AI generation prompt/source hash provenance\"\n  ],\n  \"contrast\": [\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"ink\",\n      \"background\": \"canvas\",\n      \"ratio\": 16.628,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"ink\",\n      \"background\": \"surface\",\n      \"ratio\": 14.502,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"muted\",\n      \"background\": \"canvas\",\n      \"ratio\": 9.438,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"muted\",\n      \"background\": \"surface\",\n      \"ratio\": 8.231,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"brand\",\n      \"background\": \"canvas\",\n      \"ratio\": 8.115,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"action\",\n      \"background\": \"on-action\",\n      \"ratio\": 12.297,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"coral\",\n      \"background\": \"canvas\",\n      \"ratio\": 8.14,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"line\",\n      \"background\": \"surface\",\n      \"ratio\": 3.439,\n      \"threshold\": 3,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"dark\",\n      \"foreground\": \"focus\",\n      \"background\": \"canvas\",\n      \"ratio\": 13.584,\n      \"threshold\": 3,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"ink\",\n      \"background\": \"canvas\",\n      \"ratio\": 14.742,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"ink\",\n      \"background\": \"surface\",\n      \"ratio\": 15.442,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"muted\",\n      \"background\": \"canvas\",\n      \"ratio\": 6.368,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"muted\",\n      \"background\": \"surface\",\n      \"ratio\": 6.671,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"brand\",\n      \"background\": \"canvas\",\n      \"ratio\": 6.707,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"action\",\n      \"background\": \"on-action\",\n      \"ratio\": 9.26,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"coral\",\n      \"background\": \"canvas\",\n      \"ratio\": 5.653,\n      \"threshold\": 4.5,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"line\",\n      \"background\": \"surface\",\n      \"ratio\": 3.755,\n      \"threshold\": 3,\n      \"status\": \"PASS\"\n    },\n    {\n      \"theme\": \"light\",\n      \"foreground\": \"focus\",\n      \"background\": \"canvas\",\n      \"ratio\": 6.707,\n      \"threshold\": 3,\n      \"status\": \"PASS\"\n    }\n  ],\n  \"currentAssetFiles\": 84,\n  \"currentAssetBytes\": 651800,\n  \"legacyAssetFiles\": 206,\n  \"reviewCaptureCount\": 76,\n  \"errors\": [],\n  \"limitations\": [\n    \"Role-pair contrast is not a full WCAG audit; manual screen-reader/color-vision/user testing remains NOT RUN\",\n    \"Original AI outputs require owner preference and rights review, not independent quality certification\"\n  ]\n}"
+    },
+    {
+      "name": "cost",
+      "command": "pnpm costs",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "$ node scripts/cost-model.mjs\n┌─────────┬──────────┬─────────┬───────┬────────┬────────────┬──────────┬──────────┬────────┬───────────┬────────────┐\n│ (index) │ sessions │ players │ rooms │ worker │ doRequests │ doWrites │ d1Writes │ hibGBs │ pinnedGBs │ exceeds    │\n├─────────┼──────────┼─────────┼───────┼────────┼────────────┼──────────┼──────────┼────────┼───────────┼────────────┤\n│ 0       │ 100      │ 10      │ 10    │ 460    │ 516        │ 2920     │ 600      │ 1      │ 768       │ 'none'     │\n│ 1       │ 100      │ 30      │ 4     │ 512    │ 503        │ 3088     │ 560      │ 1      │ 307.2     │ 'none'     │\n│ 2       │ 100      │ 100     │ 1     │ 415    │ 385        │ 2452     │ 420      │ 0.8    │ 76.8      │ 'none'     │\n│ 3       │ 100      │ 200     │ 1     │ 825    │ 755        │ 4852     │ 820      │ 1.6    │ 76.8      │ 'none'     │\n│ 4       │ 1000     │ 10      │ 100   │ 4600   │ 5160       │ 29200    │ 6000     │ 10.4   │ 7680      │ 'none'     │\n│ 5       │ 1000     │ 30      │ 34    │ 4352   │ 4271       │ 26248    │ 4760     │ 8.8    │ 2611.2    │ 'none'     │\n│ 6       │ 1000     │ 100     │ 10    │ 4150   │ 3846       │ 24520    │ 4200     │ 8      │ 768       │ 'none'     │\n│ 7       │ 1000     │ 200     │ 5     │ 4125   │ 3773       │ 24260    │ 4100     │ 7.8    │ 384       │ 'none'     │\n│ 8       │ 10000    │ 10      │ 1000  │ 46000  │ 51600      │ 292000   │ 60000    │ 104.3  │ 76800     │ 'doWrites' │\n│ 9       │ 10000    │ 30      │ 334   │ 42752  │ 41951      │ 257848   │ 46760    │ 86.1   │ 25651.2   │ 'doWrites' │\n│ 10      │ 10000    │ 100     │ 100   │ 41500  │ 38460      │ 245200   │ 42000    │ 79.6   │ 7680      │ 'doWrites' │\n│ 11      │ 10000    │ 200     │ 50    │ 41250  │ 37730      │ 242600   │ 41000    │ 78.2   │ 3840      │ 'doWrites' │\n└─────────┴──────────┴─────────┴───────┴────────┴────────────┴──────────┴──────────┴────────┴───────────┴────────────┘"
+    },
+    {
+      "name": "assets-test",
+      "command": "pnpm assets:test",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "$ python scripts/assets/test_validate.py\n........\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nOK"
+    }
+  ]
+}

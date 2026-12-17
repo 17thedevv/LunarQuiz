@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "command": "$env:LQ_CAPTURE='1'; $env:LQ_FIREFOX='1'; pnpm test:e2e",
+  "browserVersions": {
+    "chromium": "160.0.8195.19",
+    "firefox": "162.0"
+  },
+  "durationMs": 20445.013,
+  "tests": [
+    {
+      "name": "production homepage assets, Vietnamese text and responsive navigation at five widths",
+      "project": "chromium",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 2458
+        }
+      ]
+    },
+    {
+      "name": "production homepage assets, Vietnamese text and responsive navigation at five widths",
+      "project": "firefox",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 3901
+        }
+      ]
+    },
+    {
+      "name": "keyboard join validation and truthful deferred routes",
+      "project": "chromium",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 783
+        }
+      ]
+    },
+    {
+      "name": "keyboard join validation and truthful deferred routes",
+      "project": "firefox",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1448
+        }
+      ]
+    },
+    {
+      "name": "locale and theme persist through a reload and offline state has an accessible status",
+      "project": "chromium",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 588
+        }
+      ]
+    },
+    {
+      "name": "locale and theme persist through a reload and offline state has an accessible status",
+      "project": "firefox",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 907
+        }
+      ]
+    },
+    {
+      "name": "real OIDC round trip, protected profile, Escape focus return and logout",
+      "project": "chromium",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 787
+        }
+      ]
+    },
+    {
+      "name": "real OIDC round trip, protected profile, Escape focus return and logout",
+      "project": "firefox",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 1997
+        }
+      ]
+    },
+    {
+      "name": "route loading, service failure and not-found produce recoverable UI",
+      "project": "chromium",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 560
+        }
+      ]
+    },
+    {
+      "name": "route loading, service failure and not-found produce recoverable UI",
+      "project": "firefox",
+      "outcome": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "durationMs": 787
+        }
+      ]
+    }
+  ],
+  "failedAttempts": [
+    {
+      "result": "6 passed/4 failed",
+      "causes": [
+        "form Origin was suppressed by IdP referrer policy",
+        "exact label locator failed despite correct combobox accessibility name"
+      ]
+    },
+    {
+      "result": "8 passed/2 failed",
+      "causes": [
+        "contrast helper could not interpret minifier shorthand hex"
+      ]
+    }
+  ],
+  "limitations": [
+    "Local loopback",
+    "Viewport simulation",
+    "Screen readers and physical devices NOT RUN"
+  ]
+}
