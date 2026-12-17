@@ -1,11 +1,12 @@
 # Phase 0.6 — review delivery
 
-Date: 2026-12-17. Status: **ready for owner visual review, subject to the acceptance checklist and publication record**. Art preference and production approval are not inferred from passing checks. No Phase 1 work or merge is authorized by this report.
+Date: 2026-12-17. Status: **20/20 scoped delivery gates PASS; ready for owner visual review**. Art preference and production approval are not inferred from passing checks. No Phase 1 work or merge is authorized by this report.
 
 ## Baseline and submission
 
 - Reviewed Phase 0.5 baseline: `07dd389c02697c865f795a39fd31807384de6897`; Phase 0 reviewed ancestor: `3dfff4c3c63c963e5d36f80c06df3f38920c8f64`.
 - Branch: `phase-0.6/art-direction-refinement`. Parent remains `phase-0.5/visual-assets` while PR #2 is open/unmerged. Rechecked through GitHub before submission.
+- Draft review PR: [#3](https://github.com/17thedevv/LunarQuiz/pull/3), open and unmerged. Immutable remote-validated submission HEAD: `e7132d93c7dc053420851ff778712d80669024a7`. Subsequent handoff changes record CI evidence and review status only.
 - PR URL and immutable tested submission SHA: see [publication record](validation/publication.json). Final branch HEAD is also reported in the handoff message and on the live PR; documentation-only evidence commits may follow the tested source commit. This file does not pretend to contain its own future commit hash.
 
 ## Proposal and actual outputs
@@ -43,6 +44,8 @@ Ten normal feedback effects and all ten reduced-motion overrides were exercised.
 Applicable checks and exact outputs are in [local-checks.json](validation/local-checks.json). Repeated asset build produced 290 unchanged exported hashes on the recorded Windows generation environment. Legacy gallery checks cover all five original compositions, themes, 16 avatars and 10 audio decodes. PoC websocket load verification was not rerun: no realtime inputs changed; previous measured evidence remains historical. Actual remote CI results are recorded separately from local commands in the publication record.
 
 The final LF-stable repeat build completed at 2026-12-17T11:06:17.936Z. All 290 actual committed blobs match their manifest at artifact commit `b7096ad26cd6f1fee91f57f4babec50338e35d48`. Chrome was rerun afterwards: 62 of 70 core PNGs were byte-identical to the previously inspected set; the eight changed core captures and one changed incorrect-reveal capture were individually viewed again with no new clipping or missing art observed. This is authored regression inspection, not a promise of cross-run bitwise browser rendering.
+
+Remote CI actually passed: [push asset validation](https://github.com/17thedevv/LunarQuiz/actions/runs/50040398473), [PR asset validation](https://github.com/17thedevv/LunarQuiz/actions/runs/50040407962) and [Phase 0 validation](https://github.com/17thedevv/LunarQuiz/actions/runs/50040408117). Full job/step conclusions and the earlier resolved workflow failure are preserved in publication.json and ci-initial-failure.json.
 
 ## Costs, limitations and review decisions
 

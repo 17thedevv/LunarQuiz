@@ -21,7 +21,7 @@ Date: 2026-12-17. PASS means the scoped artifact or check was produced/observed 
 | A06-15 Accessibility limits documented | PASS | DESIGN_SYSTEM.md, MOTION_GUIDELINES.md, FINAL_REPORT.md; unrun assistive/device work explicit |
 | A06-16 Asset validation | PASS | asset-validation.json, patched Pillow validation, eight validator tests, repeat-build hashes |
 | A06-17 Before/after screenshots | PASS | Eight matched-width pairs, sixteen PNGs and compact comparison sheet |
-| A06-18 Applicable Phase 0/0.5 checks | PASS | local-checks.json; typecheck, tests, docs, costs, assets and legacy gallery. Realtime load harness NOT RUN because inputs unchanged |
+| A06-18 Applicable Phase 0/0.5 checks | PASS | local-checks.json and actual successful remote Phase 0 + asset workflow jobs in publication.json; typecheck, tests, docs, costs, assets and legacy gallery. Local realtime load harness NOT RUN because inputs unchanged |
 | A06-19 No unauthorized paid service | PASS | Zero purchases/activations; integrated image tool only, no API key/cloud/billing change; no provider billing receipt claimed |
 | A06-20 Reviewable PR created | PASS | Draft PR #3: https://github.com/17thedevv/LunarQuiz/pull/3; stacked on open/unmerged PR #2 |
 
