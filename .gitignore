@@ -16,3 +16,5 @@ tools/asset-gallery/.screenshots/
 assets/.render-cache/
 __pycache__/
 *.pyc
+playwright-report/
+test-results/

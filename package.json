@@ -7,8 +7,14 @@
     "node": ">=24.20.0 <25"
   },
   "scripts": {
-    "typecheck": "pnpm --filter @lunarquiz/realtime-poc typecheck",
-    "test": "pnpm --filter @lunarquiz/realtime-poc test",
+    "dev": "node scripts/phase-1/local.mjs",
+    "build": "pnpm --filter @lunarquiz/web build && pnpm --filter @lunarquiz/api build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "oxlint apps packages",
+    "test": "pnpm -r test",
+    "test:integration": "node scripts/phase-1/integration.mjs",
+    "test:e2e": "playwright test --config scripts/phase-1/playwright.config.mjs",
+    "db:migrate": "pnpm --filter @lunarquiz/api db:migrate",
     "poc:dev": "pnpm --filter @lunarquiz/realtime-poc dev",
     "poc:verify": "node experiments/realtime-poc/load.mjs",
     "costs": "node scripts/cost-model.mjs",
@@ -29,6 +35,8 @@
   },
   "devDependencies": {
     "@playwright/test": "1.66.0",
-    "@resvg/resvg-js": "2.6.2"
+    "@resvg/resvg-js": "2.6.2",
+    "jose": "6.3.1",
+    "oxlint": "1.98.0"
   }
 }

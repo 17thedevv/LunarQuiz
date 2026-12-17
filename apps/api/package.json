@@ -1,0 +1,25 @@
+{
+  "name": "@lunarquiz/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "wrangler deploy --dry-run --outdir dist --config wrangler.jsonc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:migrate": "wrangler d1 migrations apply lunarquiz-local --local --config wrangler.local.jsonc"
+  },
+  "dependencies": {
+    "@lunarquiz/contracts": "workspace:*",
+    "drizzle-orm": "0.45.4",
+    "hono": "5.0.3",
+    "openid-client": "6.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261214.1",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.173.1"
+  }
+}
