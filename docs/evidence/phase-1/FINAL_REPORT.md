@@ -1,10 +1,10 @@
 # LunarQuiz Phase 1 review
 
-The application runs locally at http://127.0.0.1:8788. It serves the production React build from a Hono Worker and stores accounts and sessions in local D1. The Phase 0.6 direction carries into the app through the existing logo, Nomi, Be Vietnam Pro, responsive layouts, category illustrations, avatar and background variants. Vietnamese is the default, with English available in settings.
+The application runs locally at http://127.0.0.1:8788 with **24/24 scoped delivery gates passed**. It serves the production React build from a Hono Worker and stores accounts and sessions in local D1. The Phase 0.6 direction carries into the app through the existing logo, Nomi, Be Vietnam Pro, responsive layouts, category illustrations, avatar and background variants. Vietnamese is the default, with English available in settings.
 
 ## Baseline and scope
 
-Verified parent commit **652e875e2f7daad8e058e2ca689f16c506f9f3ac** on phase-0.6/art-direction-refinement. GitHub showed PRs #1, #2 and #3 open and unmerged. Phase 1 is on **phase-1/application-foundation**, targeting the Phase 0.6 parent. Publication status and immutable CI source SHA are recorded in [publication evidence](validation/publication.json).
+Verified parent commit **652e875e2f7daad8e058e2ca689f16c506f9f3ac** on phase-0.6/art-direction-refinement. GitHub showed PRs #1, #2 and #3 open and unmerged. Phase 1 is on **phase-1/application-foundation**, targeting the Phase 0.6 parent in [draft PR #4](https://github.com/17thedevv/LunarQuiz/pull/4). [Publication evidence](validation/publication.json) records job steps at **090431b2c6fdb1dac8cd5649d8a7ae1f14023a63**, with the final handoff HEAD and subsequent CI linked in the PR.
 
 Available routes are /, /join, /play, /host, /create, /discover, /login, /profile and /settings. The join form validates a room code locally and presents accurate availability. Host, play, create and discover have branded availability screens. Account work includes sign-in, profile access, logout and persistent settings. The Worker exposes liveness, D1 readiness and the authenticated account API.
 
@@ -17,6 +17,8 @@ Vitest ran **8 tests**, including 2 inherited PoC tests. The Node integration su
 The Vite build total is **780,646 bytes** including its manifest. Cold 1280 px Chromium requested **332,163 bytes of initial JavaScript**, **12,075 bytes of CSS**, **269,684 bytes of fonts**, and **36,918 bytes of images/background** in observed resource timing. The favicon is present in the build and outside that timing total. Account and settings route chunks loaded on navigation. Worker dry run measured **1,082.90 KiB upload**, **185.61 KiB gzipped**. These figures describe the build and local load. [Performance evidence](validation/performance.json) · [Browser evidence](validation/browser.json).
 
 Local inherited checks covered Phase 0 unit and cost checks, the 290 production files, eight asset safety tests and Phase 0.6 evidence validation. The Phase 0.5 gallery regenerated 15 regression compositions and passed audio, theme, search and size checks. The Phase 0.6 browser regression passed with 82 captures. Both harness runs wrote to ignored output directories, preserving historical evidence. The Phase 0 realtime load harness was outside this phase because no realtime behavior changed. [Local command outputs](validation/local-checks.json) · [Inherited browser regression](validation/inherited-browser.json).
+
+GitHub Actions completed Phase 1 foundation on both push and PR, and inherited Phase 0 validation and Visual asset validation on the PR. Fresh runner installation used the locked dependency graph with install scripts disabled. [Phase 1 CI](https://github.com/17thedevv/LunarQuiz/actions/runs/50166560445) · [Phase 0 CI](https://github.com/17thedevv/LunarQuiz/actions/runs/50166560384) · [Asset CI](https://github.com/17thedevv/LunarQuiz/actions/runs/50166560431).
 
 ## Review boundary
 

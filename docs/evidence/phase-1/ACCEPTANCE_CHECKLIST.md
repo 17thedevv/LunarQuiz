@@ -24,9 +24,9 @@ PASS refers to the stated delivery scope. Production Google sign-in and remote p
 | P1-18 Build and performance | PASS | Local build and cold resource timing with lazy route chunks |
 | P1-19 Inherited regressions | PASS | Phase 0 unit and cost checks, asset checks, two inherited gallery browser reruns |
 | P1-20 Deploy and rollback | PASS | Deployment readiness runbook and actual Worker dry run |
-| P1-21 Remote CI | NOT RUN | Record workflow conclusions for submitted SHA after execution |
+| P1-21 Remote CI | PASS | Phase 1 push and PR runs plus Phase 0 and visual asset PR runs completed successfully. Publication record contains exact tested SHA and steps |
 | P1-22 Spend and deployment | PASS | 0 VND project expenditure and local execution only |
 | P1-23 Evidence and docs | PASS | Evidence index, tests, migration, screenshots, security and runbook |
-| P1-24 Commit, push, PR | NOT RUN | Await review submission |
+| P1-24 Commit, push, PR | PASS | Pushed Phase 1 branch and open draft PR #4 stacked on PR #3 |
 
 External Google verification, hosted load tests, and external deployment remain NOT RUN. Owner authorization is required for provisioning and live configuration.

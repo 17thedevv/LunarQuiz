@@ -1,8 +1,396 @@
 {
-  "status": "NOT RUN",
+  "status": "VERIFIED",
   "branch": "phase-1/application-foundation",
   "base": "phase-0.6/art-direction-refinement",
   "baseline": "652e875e2f7daad8e058e2ca689f16c506f9f3ac",
-  "priorPrs": [1, 2, 3],
-  "priorPrState": "All open and unmerged at baseline verification"
+  "implementationCommit": "a9a23a4b7916bbba81d29649767aa284c8809bf4",
+  "validatedSubmissionHead": "090431b2c6fdb1dac8cd5649d8a7ae1f14023a63",
+  "pullRequest": {
+    "number": 4,
+    "url": "https://github.com/17thedevv/LunarQuiz/pull/4",
+    "draft": true,
+    "state": "open",
+    "merged": false
+  },
+  "priorPrState": "PRs #1, #2 and #3 observed open and unmerged. #3 verified again before submission.",
+  "ci": [
+    {
+      "id": 50166516271,
+      "name": "Phase 1 foundation",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/17thedevv/LunarQuiz/actions/runs/50166516271",
+      "jobs": [
+        {
+          "id": 154703055471,
+          "name": "foundation",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm install --global pnpm@11.24.0",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm install --frozen-lockfile --ignore-scripts",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm typecheck",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm lint",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm build",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test:integration",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm exec playwright install --with-deps chromium firefox",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test:e2e",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm check:docs",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50166560445,
+      "name": "Phase 1 foundation",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/17thedevv/LunarQuiz/actions/runs/50166560445",
+      "jobs": [
+        {
+          "id": 154703206880,
+          "name": "foundation",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm install --global pnpm@11.24.0",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm install --frozen-lockfile --ignore-scripts",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm typecheck",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm lint",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm build",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test:integration",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm exec playwright install --with-deps chromium firefox",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test:e2e",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm check:docs",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50166560384,
+      "name": "Phase 0 validation",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/17thedevv/LunarQuiz/actions/runs/50166560384",
+      "jobs": [
+        {
+          "id": 154703206920,
+          "name": "validate",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm install --global pnpm@11.24.0",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm install --frozen-lockfile --ignore-scripts",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm typecheck",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm check:docs",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm costs",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50166560431,
+      "name": "Visual asset validation",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/17thedevv/LunarQuiz/actions/runs/50166560431",
+      "jobs": [
+        {
+          "id": 154703207034,
+          "name": "assets",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run npm install --global pnpm@11.24.0",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm install --frozen-lockfile --ignore-scripts",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python -m pip install --only-binary=:all: --no-deps Pillow==13.0.0",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm assets:test",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm assets:validate",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python scripts/assets/contrast.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run python scripts/assets/experience-validate.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm check:docs",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm typecheck",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm costs",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expenditureVnd": 0,
+  "ownerReview": "Pending",
+  "externalProvider": "NOT RUN",
+  "remoteDeployment": "NOT RUN",
+  "finalHeadPolicy": "Source and evidence were tested at validatedSubmissionHead. This CI-record commit changes only documentation and will have its own checks at the exact final HEAD, linked from the PR and final handoff."
 }
