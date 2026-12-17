@@ -24,7 +24,9 @@ def save():
 save()
 for name,command in checks:
     result=subprocess.run(command,shell=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
-    text=result.stdout.decode('utf8',errors='replace');(out/f'commands/{name}.txt').write_text(text,encoding='utf8')
+    text=result.stdout.decode('utf8',errors='replace').replace('\r\n','\n')
+    text='\n'.join(line.rstrip(' \t\r')for line in text.split('\n')).rstrip()+'\n'
+    (out/f'commands/{name}.txt').write_text(text,encoding='utf8',newline='\n')
     report['commands']=[c for c in report['commands']if c['output']!=f'commands/{name}.txt']
     report['commands'].append(dict(command=command,status='PASS'if result.returncode==0 else'FAIL',exitCode=result.returncode,output=f'commands/{name}.txt'))
     save();print(name+': '+str(result.returncode),flush=True)

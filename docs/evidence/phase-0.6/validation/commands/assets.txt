@@ -1,45 +1,45 @@
 $ python scripts/assets/validate.py
-{
-  "status": "VERIFIED",
-  "date": "2026-12-17",
-  "assetCount": 290,
-  "counts": {
-    "audio": 10,
-    "avatars": 32,
-    "backgrounds": 14,
-    "brand": 33,
-    "categories": 60,
-    "gameplay": 43,
-    "marketing": 12,
-    "mascot": 38,
-    "modes": 10,
-    "rewards": 19,
-    "states": 19
-  },
-  "totalProductionBytes": 2044018,
-  "largestAsset": "mascot.nomi-reference-sheet",
-  "largestBytes": 188160,
-  "exampleAboveFoldImageBytes": 12433,
-  "aboveFoldBudgetBytes": 500000,
-  "intentionalGeometryReuse": [
-    [
-      "modes.ranking",
-      "rewards.three-position-podium"
-    ]
-  ],
-  "nearDuplicateCheck": {
-    "status": "NOT RUN",
-    "scope": "Optional local rendered-avatar similarity check"
-  },
-  "checks": [
-    "manifest fields, unique IDs/paths, complete inventory",
-    "file existence, extension, byte size and SHA256",
-    "strict parsed SVG allowlist; no script, external resource, text/font or executable attribute",
-    "PNG CRC, pixel inflate/unfilter, dimensions and actual alpha",
-    "OGG headers, packet/page shape and measured duration/levels",
-    "size budgets, original provenance and license notice",
-    "nine-scene dark/light background mapping",
-    "gallery static refs and rendered contact/composition presence"
-  ],
-  "errors": []
-}
+{
+  "status": "VERIFIED",
+  "date": "2026-12-17",
+  "assetCount": 290,
+  "counts": {
+    "audio": 10,
+    "avatars": 32,
+    "backgrounds": 14,
+    "brand": 33,
+    "categories": 60,
+    "gameplay": 43,
+    "marketing": 12,
+    "mascot": 38,
+    "modes": 10,
+    "rewards": 19,
+    "states": 19
+  },
+  "totalProductionBytes": 2044018,
+  "largestAsset": "mascot.nomi-reference-sheet",
+  "largestBytes": 188160,
+  "exampleAboveFoldImageBytes": 12433,
+  "aboveFoldBudgetBytes": 500000,
+  "intentionalGeometryReuse": [
+    [
+      "modes.ranking",
+      "rewards.three-position-podium"
+    ]
+  ],
+  "nearDuplicateCheck": {
+    "status": "NOT RUN",
+    "scope": "Optional local rendered-avatar similarity check"
+  },
+  "checks": [
+    "manifest fields, unique IDs/paths, complete inventory",
+    "file existence, extension, byte size and SHA256",
+    "strict parsed SVG allowlist; no script, external resource, text/font or executable attribute",
+    "PNG CRC, pixel inflate/unfilter, dimensions and actual alpha",
+    "OGG headers, packet/page shape and measured duration/levels",
+    "size budgets, original provenance and license notice",
+    "nine-scene dark/light background mapping",
+    "gallery static refs and rendered contact/composition presence"
+  ],
+  "errors": []
+}
