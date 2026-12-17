@@ -10,5 +10,6 @@ for(const [name,sourceId,width,opaque]of [['favicon-16','brand.v2-symbol',16,fal
  manifest.assets=manifest.assets.filter(x=>x.id!==a.id);manifest.assets.push(a);
 }
 manifest.assetCount=manifest.assets.length;manifest.totalProductionBytes=manifest.assets.reduce((n,a)=>n+a.fileSizeBytes,0);
+manifest.artDirection='Cozy Cosmic Arcade — Phase 0.6 provisional; Phase 0.5 legacy retained';manifest.mascot='Nomi v2 — crescent companion';manifest.assetLicense='Per-file licenseStatus governs; authored-vector notice and AI owner-review provenance in assets/LICENSE.txt';manifest.generatedBy='scripts/assets/build.mjs; original generators and preserved image_gen sources';
 await writeFile('assets/manifest.json',JSON.stringify(manifest,null,2)+'\n');await writeFile('assets/source/phase-0.6/catalog.json',JSON.stringify(manifest.assets.filter(a=>a.edition==='phase-0.6'),null,2)+'\n');
 console.log('Refined compatibility exports and manifest finalized.');

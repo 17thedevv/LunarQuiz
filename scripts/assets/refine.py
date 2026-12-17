@@ -14,7 +14,7 @@ def record(name,category,rel,w,h,description,source,method,alpha=True,phase='P0'
     entries.append(a)
 def vector(name,category,body,w=256,h=256,description='',alpha=True,phase='P0',subtype='illustration'):
     name='v2-'+name; rel=f'assets/{category}/{name}.svg';Path(rel).parent.mkdir(parents=True,exist_ok=True)
-    Path(rel).write_text(svg(body,w,h,name,description),encoding='utf8')
+    Path(rel).write_text(svg(body,w,h,name,description),encoding='utf8',newline='\n')
     record(name,category,rel,w,h,description or name,'scripts/assets/refine.py','Original authored SVG scene using project-owned geometry; lettering outlined from Be Vietnam Pro when present',alpha,phase,subtype)
     return rel
 def mark(color=LILAC,accent=MINT):

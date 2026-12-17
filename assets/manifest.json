@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "artDirection": "Lunar Minimal / Orbit & Spark",
-  "mascot": "Nomi — lunar scout",
-  "assetLicense": "LicenseRef-LunarQuiz-Original",
-  "generatedBy": "scripts/assets/generate.py + render.mjs",
+  "artDirection": "Cozy Cosmic Arcade — Phase 0.6 provisional; Phase 0.5 legacy retained",
+  "mascot": "Nomi v2 — crescent companion",
+  "assetLicense": "Per-file licenseStatus governs; authored-vector notice and AI owner-review provenance in assets/LICENSE.txt",
+  "generatedBy": "scripts/assets/build.mjs; original generators and preserved image_gen sources",
   "backgroundSceneMap": {
     "homepage": {
       "dark": "backgrounds.orbital-dark",
@@ -5637,8 +5637,8 @@
       "transparentBackground": true,
       "subtype": "outlined-logo",
       "edition": "phase-0.6",
-      "fileSizeBytes": 6104,
-      "sha256": "536c07c5262306c49ea66a52fd405af36ab1ca77d45b7484edcf71d1e62177d6",
+      "fileSizeBytes": 6103,
+      "sha256": "81e40cdbf930b52d9a2c5e7e8a4e5803a7fa058aeca0546848131e5e9fab2231",
       "fontSource": [
         "assets/source/fonts/BeVietnamPro-SemiBold.ttf"
       ],
@@ -5666,8 +5666,8 @@
       "transparentBackground": true,
       "subtype": "outlined-logo",
       "edition": "phase-0.6",
-      "fileSizeBytes": 6106,
-      "sha256": "22114394dff07473131a94fb360dd07e707094fa2dc6580ff4ded2cf144f8988",
+      "fileSizeBytes": 6105,
+      "sha256": "4f0c4fac5f02c98742fb0cf4010bb802be9bcfedee826c7a69e9bdc917b60dc7",
       "fontSource": [
         "assets/source/fonts/BeVietnamPro-SemiBold.ttf"
       ],
@@ -5695,8 +5695,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 674,
-      "sha256": "8bbce61293ad63bb035e52276dea8138bbff31fc77b6bac6f746b9e45945bbf8",
+      "fileSizeBytes": 673,
+      "sha256": "1f7226455478a804b3a736ab92707e5faf3d7dfdbe2cb570cf7cf32875463d10",
       "fontSource": [
         "assets/source/fonts/BeVietnamPro-SemiBold.ttf"
       ],
@@ -5724,8 +5724,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 660,
-      "sha256": "295e1beabe32137f9a8a0df43d6657c55fbd99acc2c9ace0d1d5fd5f5860e001",
+      "fileSizeBytes": 659,
+      "sha256": "d54855455cfad23c19a76066db055ffdcc44f30b92ac545c3f2e381efeac9d33",
       "fontSource": [
         "assets/source/fonts/BeVietnamPro-SemiBold.ttf"
       ],
@@ -5753,8 +5753,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 664,
-      "sha256": "5bd8def6c8f2f05685989ac74cac857577d0df29d1ac03636f5058edb7b8b33a",
+      "fileSizeBytes": 663,
+      "sha256": "aa6943ff2f24f6364f84043640bee7223696058d932f7b173bc6a352a3e7a481",
       "fontSource": [
         "assets/source/fonts/BeVietnamPro-SemiBold.ttf"
       ],
@@ -5782,8 +5782,8 @@
       "transparentBackground": true,
       "subtype": "outlined-logo",
       "edition": "phase-0.6",
-      "fileSizeBytes": 6245,
-      "sha256": "0814325d34f6181259c393f03936a961637b54532c80a418165b8c3790f15be0",
+      "fileSizeBytes": 6244,
+      "sha256": "d41d95866e7b7baa1d13ad6017e24e225cbe15786ed9821b24d26503443420ff",
       "fontSource": [
         "assets/source/fonts/BeVietnamPro-SemiBold.ttf"
       ],
@@ -5811,8 +5811,8 @@
       "transparentBackground": false,
       "subtype": "outlined-marketing",
       "edition": "phase-0.6",
-      "fileSizeBytes": 54745,
-      "sha256": "f778bd068a886a8f0ec44babebc0bdc61a43b1e39d647651424fc9d1b474a0df",
+      "fileSizeBytes": 54744,
+      "sha256": "cf398ed820d768f2f3b6905b149ad48cc8b96ad5026713052b7a0343390d6813",
       "fontSource": [
         "assets/source/fonts/BeVietnamPro-SemiBold.ttf"
       ],
@@ -5840,8 +5840,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1638,
-      "sha256": "8104b89c97bb40c82912fd2520a904049522d66eed17902b26208c88d9afab8c"
+      "fileSizeBytes": 1637,
+      "sha256": "7d1abcc7b805abf8c7dbbcf1f24de5387565586884d5c6b9ca39623948dab46a"
     },
     {
       "id": "categories.v2-gaming",
@@ -5865,8 +5865,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1799,
-      "sha256": "c082b6d04d3eee795db028ee040b4f5e89c6a54c570263ece3f1f52f69b1b8e5"
+      "fileSizeBytes": 1798,
+      "sha256": "468557972a94d11be658752c1a133b3789b2e9e4d912037bdcb77e29805bdc83"
     },
     {
       "id": "categories.v2-movies",
@@ -5890,8 +5890,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1485,
-      "sha256": "a3a59b1d8af81a796a4afc4864b51aec9199f6f74484aa23e248ced1531b99d5"
+      "fileSizeBytes": 1484,
+      "sha256": "a73a8c6d0c75545f5fbb6b02d85c8e018a7db50db57da032e54507cb341a25ea"
     },
     {
       "id": "categories.v2-anime-manga",
@@ -5915,8 +5915,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1868,
-      "sha256": "eda442c58afe7d4e69b5d0e96e726f29e6341b4ab07aa5a9411fd4019a582007"
+      "fileSizeBytes": 1867,
+      "sha256": "95411f42c57eb28e0b465a253c2436d203a5fad0208fdf45441ba62b3bfb7cff"
     },
     {
       "id": "categories.v2-music",
@@ -5940,8 +5940,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1394,
-      "sha256": "b3e4e1b8901e0138d423fe079c9261afebaae5468c73aff35e52fceb16a02687"
+      "fileSizeBytes": 1393,
+      "sha256": "bd13b1407ac7738c79d20de849601f45b4bf7881835dab665860216152234455"
     },
     {
       "id": "categories.v2-sports",
@@ -5965,8 +5965,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1530,
-      "sha256": "394bec4ef784702fbda8890235ede5a3a7253811c51445574ec6b337bd141308"
+      "fileSizeBytes": 1529,
+      "sha256": "d2f2267dfa5728900e15dcb2e855cc11aff16d0044638518110d949c7e8a45fa"
     },
     {
       "id": "categories.v2-science",
@@ -5990,8 +5990,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1725,
-      "sha256": "ed3ca653f6211ceed0226c08a28b01a2b5d526c8a61bd46ffd1a63ef399ccbc8"
+      "fileSizeBytes": 1724,
+      "sha256": "b14d65a3cff991ebaef1ba055c7692daf45d23b521a32d174466ffc2012ecbd9"
     },
     {
       "id": "categories.v2-geography",
@@ -6015,8 +6015,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1634,
-      "sha256": "2fb58e805c5d3c6357d3b08823ad5cd8cb9f7a3111c7063620997800e73e1ed1"
+      "fileSizeBytes": 1633,
+      "sha256": "81134923fe8ce7c249b7219fd77f425106db32a3108da0c4cbfb8fbd23c3b6cb"
     },
     {
       "id": "categories.v2-history",
@@ -6040,8 +6040,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 2171,
-      "sha256": "c1170e1eab7b8781452a3274bfc68bc172199244fb31ac5d3b81a5fd16515f99"
+      "fileSizeBytes": 2170,
+      "sha256": "29e6c4fb0f57fbbdc0e3ddfd637db99bbc16a5314ad53d93ed2ae5ec75e74160"
     },
     {
       "id": "categories.v2-technology",
@@ -6065,8 +6065,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 2894,
-      "sha256": "8868f6ae2f9d2d402c50f735d4b21d4827ff244ff0ce8257179923b8aaa48609"
+      "fileSizeBytes": 2893,
+      "sha256": "08bd9000512b7661bf55a5621bc89a4f53d79e9cd5664ff6a4a7999bf8fa37fe"
     },
     {
       "id": "categories.v2-food",
@@ -6090,8 +6090,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1867,
-      "sha256": "38ed879794441262e92a6036a1be63e3aff3a0765007eefafa21a5b0c8763cb5"
+      "fileSizeBytes": 1866,
+      "sha256": "0442e3506087cadd4b3fdcb3fc5eb654533799bf71f478194eb3196f5ebb0f61"
     },
     {
       "id": "categories.v2-entertainment",
@@ -6115,8 +6115,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1816,
-      "sha256": "89de63472d8e5ac917d3502d3e2f406d946e9110d4d6e5cc9b12ed9d2965a518"
+      "fileSizeBytes": 1815,
+      "sha256": "729f0fe8b3cd020ad68e7aee6296bff97bb576ff0f0bf4698824ec09277942e4"
     },
     {
       "id": "avatars.v2-moon",
@@ -6140,8 +6140,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1106,
-      "sha256": "8ce766e1e0c8f461016eebfdbf03e95e7394106e2647f39c1192cae8a499423a"
+      "fileSizeBytes": 1105,
+      "sha256": "24fea333d12b2ab48dc5479044ebb923e4ca8d59f01ec78a15cb7c8cf03d0bb0"
     },
     {
       "id": "avatars.v2-sun",
@@ -6165,8 +6165,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1868,
-      "sha256": "ef111e1cda754d244b5350b831863e6a85d50d3ff1eaa4ec7dc8116100ff5e58"
+      "fileSizeBytes": 1867,
+      "sha256": "065a9e61e83badaaae10889a1dee04dbd5ffdc4cc77e942f13253b8bf9d3af22"
     },
     {
       "id": "avatars.v2-planet",
@@ -6190,8 +6190,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1106,
-      "sha256": "1b5743862e0d009ffdc33cc84f18d34c5982e1c834d88da6a120c80a62d924b8"
+      "fileSizeBytes": 1105,
+      "sha256": "6778a4fec6f4582a17d1a04ca8e4fb03afeb89fbaf85816caa2e52e7e8eac136"
     },
     {
       "id": "avatars.v2-comet",
@@ -6215,8 +6215,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1171,
-      "sha256": "7f15367b149c349e0a8a5519d5efed3d8c09bdacfd3264ddd06b1e5c19721480"
+      "fileSizeBytes": 1170,
+      "sha256": "e5948fd0e9790fe11443355285f1c617c829ec93e629b9bae570932d6966280e"
     },
     {
       "id": "avatars.v2-astronaut",
@@ -6240,8 +6240,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1258,
-      "sha256": "78647e5d87bcbcae12d92661c9c54a52f9c33dc3f555bd36bbaffdec616873e0"
+      "fileSizeBytes": 1257,
+      "sha256": "9c5c9f3de68356695a27e1735fc8c112e153cc76a0e103c43d6b4ee91e5e112f"
     },
     {
       "id": "avatars.v2-robot",
@@ -6265,8 +6265,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1447,
-      "sha256": "edcb5c79ef482bc6b720c6edd6bd8208fc417ffb92a751a65b8e5f1a7813aecc"
+      "fileSizeBytes": 1446,
+      "sha256": "345a5c4b895b2de529cde8340899adebb3800513bc9f474faa636b33686f0836"
     },
     {
       "id": "avatars.v2-alien",
@@ -6290,8 +6290,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1142,
-      "sha256": "efc454b43d1b249cdb8439a0ef84c5675f483ff7395f9748188b3292788449ee"
+      "fileSizeBytes": 1141,
+      "sha256": "6b2aea059974c0f118b1073d6fa56078870e10dc0f24657a5c5827b7fe3b2a70"
     },
     {
       "id": "avatars.v2-space-cat",
@@ -6315,8 +6315,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1685,
-      "sha256": "dada3ff50b927d17f95ef8de211d99c42c97868ae13dad5135201ea5ee3ac40f"
+      "fileSizeBytes": 1684,
+      "sha256": "008f805f37ffb63f06a52a0ba0da2b9771e17904d17a6ba621f894a7a29ee1cc"
     },
     {
       "id": "avatars.v2-satellite",
@@ -6340,8 +6340,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1771,
-      "sha256": "aeab90516675ee73c9f404de0b3a576d2be241cad66981a69b5e5db6a91dccc3"
+      "fileSizeBytes": 1770,
+      "sha256": "595ab0441aaebc6e272a244aa685f20dfa4aef71d1e75892abb7488124c0980b"
     },
     {
       "id": "avatars.v2-star",
@@ -6365,8 +6365,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1123,
-      "sha256": "23123245af6360bab4d109b10bb2aed6fa0fe884681ec4af14166e71740c865e"
+      "fileSizeBytes": 1122,
+      "sha256": "ff1e4bf3b9cb88260b693b93d684d7bddf0718b0eba59afb63f57c78c9d6647e"
     },
     {
       "id": "avatars.v2-meteor",
@@ -6390,8 +6390,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1183,
-      "sha256": "f65e2816c317bbccc8d8e423b8f7188fe858e36d96a2508f62071961513881d1"
+      "fileSizeBytes": 1182,
+      "sha256": "f8b671918a829e697d604b8f17c3e575960bf4deed13cd1a42caa038860bb704"
     },
     {
       "id": "avatars.v2-nebula",
@@ -6415,8 +6415,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1323,
-      "sha256": "a8c95d79ade7b4a8985235b3f8fe13ab9903fc94c8ce901bf1c811d28d46cfa9"
+      "fileSizeBytes": 1322,
+      "sha256": "4abb5e72b1679f163f20c34b528402b10becd21820e08ab2d37abb9043c69bcc"
     },
     {
       "id": "avatars.v2-rocket",
@@ -6440,8 +6440,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1779,
-      "sha256": "1cbea9ca759a9ec3f826502a048c4dc261c3579507ba300e3b8453abc14e0fe5"
+      "fileSizeBytes": 1778,
+      "sha256": "02e50399436b5038edee45fd17966ac2d9c0e54b473b9b9cd0d01cedb8e3c837"
     },
     {
       "id": "avatars.v2-space-explorer",
@@ -6465,8 +6465,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1349,
-      "sha256": "ab281fe9ca6838e70b132bed2789cb64a644c93f4705118f6513fddc9eaa58ae"
+      "fileSizeBytes": 1348,
+      "sha256": "ac514df9bbc6ce6297837a14bb9c6b499737a4e74e7e0738cf519876b7643460"
     },
     {
       "id": "avatars.v2-lunar-creature",
@@ -6490,8 +6490,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 2551,
-      "sha256": "e6de5aa4c3d0003fe969a3379097f46fe89aab08b97263cdd8e569ea59489f6c"
+      "fileSizeBytes": 2550,
+      "sha256": "d0579199667023e72936af6ca27052f5f28d34d862784218e6025f2e7d99acfe"
     },
     {
       "id": "avatars.v2-cosmic-guardian",
@@ -6515,8 +6515,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1214,
-      "sha256": "a98088e3fd6471b87b077fcd61a34d1a811fb2f5643cda61325834c7d4e9057f"
+      "fileSizeBytes": 1213,
+      "sha256": "d0a7a3df674ef96bc9f50f9e7fc6af45d071a65c50eb90378183d45ccda6ef52"
     },
     {
       "id": "gameplay.v2-correct",
@@ -6540,8 +6540,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 988,
-      "sha256": "a4bda3ff1377360e02d6486d17c447f398d49610686c7f4c3f42b3fdfb0ebf2b"
+      "fileSizeBytes": 987,
+      "sha256": "ff10c8afca0e9af99314df5d579d62057769c29697e26d4759ca45e986767cb8"
     },
     {
       "id": "gameplay.v2-incorrect",
@@ -6565,8 +6565,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 998,
-      "sha256": "cd4d6514da68e76580495095e46ba25133bac6d9ab9d25475b84b9d4a0364492"
+      "fileSizeBytes": 997,
+      "sha256": "670846d5d6098deb4188fb5fba47e1920bb8d67f4c1d13b944430bdb802fc657"
     },
     {
       "id": "gameplay.v2-streak",
@@ -6590,8 +6590,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1326,
-      "sha256": "e49666d8179206cf64d5ad6f398546a0d2ecd525e05e5723f9eaf82308a20cea"
+      "fileSizeBytes": 1325,
+      "sha256": "b55f2e2c531ddc7bad5ce24e2e3e4ce93ee3a746c2ef52d64c9f94ac0ac2301b"
     },
     {
       "id": "gameplay.v2-countdown",
@@ -6615,8 +6615,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1253,
-      "sha256": "c1ef05ca66c925c97e65e7e4cd43383cfeac17f5ae75dda571c2fc726abbbadc"
+      "fileSizeBytes": 1252,
+      "sha256": "3ba3d5430e9d55e7c8594e73ee957e3d9978d89990fbea54c0f4942ff5679da2"
     },
     {
       "id": "gameplay.v2-time-expired",
@@ -6640,8 +6640,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1066,
-      "sha256": "0e80605a7108e6c09f5be6f16f8c9181fd8a777fba0dd586162c85ea31b97a57"
+      "fileSizeBytes": 1065,
+      "sha256": "0a106b7821f006a193fbda33d0e492c82c90f05adfc32b49d9021ccc778c97c7"
     },
     {
       "id": "gameplay.v2-personal-record",
@@ -6665,8 +6665,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1120,
-      "sha256": "a11249583d00c02578e720fda1179dd429ef494af42ce0f5e004a11c476d71c9"
+      "fileSizeBytes": 1119,
+      "sha256": "29d3f2c2834018f567055919c519895c3c686754219b49027e06ef19a46a1819"
     },
     {
       "id": "gameplay.v2-level-up",
@@ -6690,8 +6690,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1068,
-      "sha256": "5e2ec7d61156361d2b72667ef3478cd7808dffb9426bb7a00ed7babae8ae3164"
+      "fileSizeBytes": 1067,
+      "sha256": "0ca1ed09280643215264e5557826c71a92cc789f9b50f0487b6e6968c2dd7ec5"
     },
     {
       "id": "gameplay.v2-victory",
@@ -6715,8 +6715,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1578,
-      "sha256": "37517f245ec55c1200ef95533c413abfab4b46abcc5479bcf5e9f7ab36434302"
+      "fileSizeBytes": 1577,
+      "sha256": "9a9acb5a0c214e0ccbd1b162918588e1320c9dbeb6e56b526f9beb7294a1ffca"
     },
     {
       "id": "gameplay.v2-elimination",
@@ -6740,8 +6740,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1095,
-      "sha256": "6ad43639865d31eb822fb878e8a02c334a605ede3d47d724d01f01d33a2eec60"
+      "fileSizeBytes": 1094,
+      "sha256": "5fe0ea481183ea21a83835fd3b5224a8c96752b749867708d5b149467964daa7"
     },
     {
       "id": "gameplay.v2-match-complete",
@@ -6765,8 +6765,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1062,
-      "sha256": "3364e2168a4b32943e732b81726f19e241ec960a6cf8435d05bda0b87a4c6e29"
+      "fileSizeBytes": 1061,
+      "sha256": "f31dabfe6de62852bf7b2a82b59f22dea2162539a9b3f5024b0c31b18821518a"
     },
     {
       "id": "rewards.v2-trophy",
@@ -6790,8 +6790,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1588,
-      "sha256": "2e9deedd9472f607b19d2e22df74c0961ef24434884e4da0dcee3a4f7b56e722"
+      "fileSizeBytes": 1587,
+      "sha256": "ba0310c58b55a985a97f36c9099a1af51219cb7e258099b91cc4832c71713b16"
     },
     {
       "id": "rewards.v2-gold",
@@ -6815,8 +6815,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1313,
-      "sha256": "709700b59aa2681e1309b48bd15e262462cc0371c2b15355318d0f7c54875ca4"
+      "fileSizeBytes": 1312,
+      "sha256": "d0fb28c1d4fa8e81cd031fa406e6a4b2750bb7cf1e74e0cd7a1b706538c8eb49"
     },
     {
       "id": "rewards.v2-silver",
@@ -6840,8 +6840,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1329,
-      "sha256": "4abc5f46c4fad1c3587eb13b489dae5349b2e66e9ca357d503192c0cabc8b909"
+      "fileSizeBytes": 1328,
+      "sha256": "83ff4e8cc6878bc66addc2dc27b96bc3356b3aca9cc7e1025c75424445712dce"
     },
     {
       "id": "rewards.v2-bronze",
@@ -6865,8 +6865,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1337,
-      "sha256": "a4bccfc2540ca7bea36282db23ffcab36935a2ecc122a72e7cbfd6ef8593a820"
+      "fileSizeBytes": 1336,
+      "sha256": "662e1d6476cca59c534f5b552efd6597dd358065135ec3fd007c87989f8c2ce1"
     },
     {
       "id": "rewards.v2-achievement",
@@ -6890,8 +6890,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1204,
-      "sha256": "959d06178b41a8928d1d30ed447318191b8850f37bd9b762501bf131ba80525c"
+      "fileSizeBytes": 1203,
+      "sha256": "4ad38778d1d6287c032f3d7d15c3a290bc232c4ba3d4bc08dcd17f03d3add17f"
     },
     {
       "id": "rewards.v2-streak",
@@ -6915,8 +6915,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1186,
-      "sha256": "7a7accb5854433e46684b58f318bc6917560938a51968bbb3dde93882f440c40"
+      "fileSizeBytes": 1185,
+      "sha256": "28c8e1917706eb147c7e3755577980de348a4c9722c15adbc188631208219b01"
     },
     {
       "id": "states.v2-empty-library",
@@ -6940,8 +6940,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1654,
-      "sha256": "6321d5ceeb49a866a9162e5c3deb97e32fe03e760835e2ab695a0216387f4d6c"
+      "fileSizeBytes": 1653,
+      "sha256": "83d8a2f403d35d3ec29b897c40ca4beeda50c1acee79f6944b10353f4aca9dc0"
     },
     {
       "id": "states.v2-no-results",
@@ -6965,8 +6965,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1219,
-      "sha256": "2a08ecb0cadbd632509a183f2058677a415ed2098e4eb088de3cee3a4c95403f"
+      "fileSizeBytes": 1218,
+      "sha256": "cb378e086a9e10237fd2ac73b771b4ecb607271e3cfaf6fdc3838755c9efdcf6"
     },
     {
       "id": "states.v2-room-not-found",
@@ -6990,8 +6990,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1215,
-      "sha256": "edb580304229064280214bdd6febf8dbaf4fd2da26fa5470ec16cb1d25ca3c99"
+      "fileSizeBytes": 1214,
+      "sha256": "c36549e5b9d7d709b611a173dd0c6bd9f408380debaa8da9de7a8b47edb007c8"
     },
     {
       "id": "states.v2-waiting",
@@ -7015,8 +7015,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1663,
-      "sha256": "6980707733a37988a58636ea40e000268eb2ddf503b1c56fa106e74fd697e799"
+      "fileSizeBytes": 1662,
+      "sha256": "fd41313ef493881e4444e586e01644af18f027fd903e5d523ac39f5e1c12a227"
     },
     {
       "id": "states.v2-disconnected",
@@ -7040,8 +7040,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1260,
-      "sha256": "6918f5d728f0c2456d9f70844610b537e1210cf7aa6c80add9181e7d1620fe86"
+      "fileSizeBytes": 1259,
+      "sha256": "343808a152e4af3263c7dca1d325c75f5cd9bb1cfadbfe317725842b15de7133"
     },
     {
       "id": "states.v2-loading",
@@ -7065,8 +7065,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1063,
-      "sha256": "dda3866da84bba9aaba5c06edb106d8ea83d761fb875fc1e5f0869303064b8c2"
+      "fileSizeBytes": 1062,
+      "sha256": "f4ce37234d47308f69069973e273804bdb0848054a433496944cad6886bb17f0"
     },
     {
       "id": "states.v2-error",
@@ -7090,8 +7090,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1164,
-      "sha256": "de98016612e10897d1f5eb446ffba6158e2234e78f2b59f60e8a296502dd5945"
+      "fileSizeBytes": 1163,
+      "sha256": "5f6aefb8b07f2409c71182d27d85390867be6cc793c80df7d98fa8f94abfc40d"
     },
     {
       "id": "states.v2-created",
@@ -7115,8 +7115,8 @@
       "transparentBackground": true,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1237,
-      "sha256": "3570309394e6bc823bc4d33d8c3a1cd870cb76a87990fcd84c723fd41c73cd2d"
+      "fileSizeBytes": 1236,
+      "sha256": "33a25c8aa4abea8950f351883a7b378afec3bfb97fd965ebe0aa652328441ff5"
     },
     {
       "id": "backgrounds.v2-cosmic-dark",
@@ -7140,8 +7140,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1204,
-      "sha256": "39041afd7d5a3e81c21f520de66d41e0dd5cabb82b8cdd9d02424b0d4654f065"
+      "fileSizeBytes": 1203,
+      "sha256": "a541b93405f50e586916415a62125c2903227b7cf6a1a9c3fb8bbfeeca64f1ad"
     },
     {
       "id": "backgrounds.v2-cosmic-light",
@@ -7165,8 +7165,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1206,
-      "sha256": "cb0df809c0a380cd0270df2e0279110d8eecf4fcfaf96591a4de43f24706c98d"
+      "fileSizeBytes": 1205,
+      "sha256": "43019fbd5eaa1f4e45dcc646b13f023cc2593c6e2b60c9b326db91f92a2852ec"
     },
     {
       "id": "backgrounds.v2-lobby-dark",
@@ -7190,8 +7190,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1202,
-      "sha256": "de8fd654106106b15462a5fb86ecc6dab5968af44a228298ae6ec758e7f1c105"
+      "fileSizeBytes": 1201,
+      "sha256": "1da413355ebaae3a234cdd95ff63910c44bc8e103fded80358cacd623cf3ed45"
     },
     {
       "id": "backgrounds.v2-lobby-light",
@@ -7215,8 +7215,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1204,
-      "sha256": "f3ae82aae00fa96d049dddb17f38b55e36854a988875629ac15139d0c0e77ab8"
+      "fileSizeBytes": 1203,
+      "sha256": "851aab6b7c4039e90dff21a2daf8bdd624563580974303357ec7ef99af8ade66"
     },
     {
       "id": "backgrounds.v2-gameplay-dark",
@@ -7240,8 +7240,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1208,
-      "sha256": "11f6bf8120806a9f8f55d97dbdcb21765d30a56e93c60ce78f5505cd07017f3a"
+      "fileSizeBytes": 1207,
+      "sha256": "ef86cecede823f9b27dd352ac82ec0840637c09a603649f6bdac617fd4d26a59"
     },
     {
       "id": "backgrounds.v2-gameplay-light",
@@ -7265,8 +7265,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1210,
-      "sha256": "e8c94d9b0121eea81a97e6d891217124142ad3c243c4eae61af17bf8dbefdf0a"
+      "fileSizeBytes": 1209,
+      "sha256": "22a6457ea6e5a63cf2c4ed09de604baeff1a4c5c0259ed55435f3c1e57dabbb4"
     },
     {
       "id": "backgrounds.v2-victory-dark",
@@ -7290,8 +7290,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1206,
-      "sha256": "d149ad81a72176996d3154e888c8fda0bc7ab9b494706fc91977b2dcb7f85235"
+      "fileSizeBytes": 1205,
+      "sha256": "15dfa5bbfe1185bad2878bdef207febab61fc94028a621c7e13040589dd1d1b0"
     },
     {
       "id": "backgrounds.v2-victory-light",
@@ -7315,8 +7315,8 @@
       "transparentBackground": false,
       "subtype": "illustration",
       "edition": "phase-0.6",
-      "fileSizeBytes": 1208,
-      "sha256": "bc19f9ed49237799a7b4492cbd0e77a52a16124cbdfa9515904b162b06051f4f"
+      "fileSizeBytes": 1207,
+      "sha256": "f33b2d81f86690e1ca65c9346fe5b6d4e66dba60174c943c4694119bdc1ec134"
     },
     {
       "id": "mascot.nomi-v2-neutral",
@@ -7765,7 +7765,7 @@
     }
   ],
   "assetCount": 290,
-  "totalProductionBytes": 2044085,
+  "totalProductionBytes": 2044018,
   "provenanceDate": "2026-12-15",
   "selectedEdition": "phase-0.6",
   "legacyAssetCount": 206
