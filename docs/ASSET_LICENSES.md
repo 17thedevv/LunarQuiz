@@ -1,5 +1,7 @@
 # Asset licenses and provenance
 
+The original-artwork inventory below records the Phase 0.5 snapshot. Phase 0.6 adds built-in image_gen raster illustration: its exact prompts, reference paths, output hashes and rejected iteration are in assets/source/phase-0.6/prompts.json. The manifest distinguishes AI-generated-project-artwork-owner-review from authored SVG geometry. See docs/design/phase-0.6/ASSET_CATALOG.md for the current selected pack. Original vectors/fonts keep their notices; AI output provenance does not establish exclusive rights or trademark clearance. No paid API/CLI fallback or stock-image purchase was used.
+
 Created 2026-12-15; verified through 2026-12-16. This records provenance and intended project-owner commercial use; it is not trademark registration, a guarantee of exclusive copyright protection in every jurisdiction or a project-wide software license.
 
 ## Original project artwork

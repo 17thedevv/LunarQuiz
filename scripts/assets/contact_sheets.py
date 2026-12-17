@@ -2,7 +2,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageChops
 from pathlib import Path
 import json,math,shutil
 
-M=json.loads(Path('assets/manifest.json').read_text(encoding='utf8'))['assets']
+M=[a for a in json.loads(Path('assets/manifest.json').read_text(encoding='utf8'))['assets'] if a.get('edition')!='phase-0.6']
 OUT=Path('docs/evidence/phase-0.5/contact-sheets');OUT.mkdir(parents=True,exist_ok=True)
 F='assets/source/fonts/BeVietnamPro-Regular.ttf';B='assets/source/fonts/BeVietnamPro-SemiBold.ttf'
 def font(size,bold=False):return ImageFont.truetype(B if bold else F,size)

@@ -4,3 +4,7 @@ run('python',['scripts/assets/generate.py']);
 run('python',['scripts/assets/audio.py']);
 run(process.execPath,['scripts/assets/render.mjs']);
 run('python',['scripts/assets/optimize.py']);
+run('python',['scripts/assets/refine.py']);
+run('python',['scripts/assets/concepts.py']);
+run(process.execPath,['scripts/assets/refine-raster.mjs']);
+run('python',['scripts/assets/optimize.py','--refined']);

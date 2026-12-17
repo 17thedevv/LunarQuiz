@@ -1,0 +1,38 @@
+{
+  "cozy": {
+    "name": "Cozy Cosmic Arcade",
+    "palette": [
+      "#17162B",
+      "#B7A2FF",
+      "#B8F28B",
+      "#FF927C",
+      "#FFF7E8"
+    ],
+    "type": "Be Vietnam Pro 600; sentence case, generous rounded headline",
+    "character": "assets/source/phase-0.6/nomi-reference.png"
+  },
+  "pop": {
+    "name": "Lunar Pop",
+    "palette": [
+      "#15151A",
+      "#F7B3D2",
+      "#E2FC6D",
+      "#FF927C",
+      "#FFF7E8"
+    ],
+    "type": "Be Vietnam Pro 600; tight uppercase display, angular mark",
+    "character": "design/explorations/phase-0.6/pop-star.png"
+  },
+  "club": {
+    "name": "Celestial Club",
+    "palette": [
+      "#12262B",
+      "#E7C99B",
+      "#B7DFCD",
+      "#28474B",
+      "#FFF7E8"
+    ],
+    "type": "Be Vietnam Pro 400/600; restrained display spacing and seal",
+    "character": "design/explorations/phase-0.6/finalist-moon-seed.png"
+  }
+}
