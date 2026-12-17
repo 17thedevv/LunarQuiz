@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-17",
+  "reviewer": "Implementing assistant; authored visual judgment",
+  "independentlyVerified": false,
+  "scope": "Initial fifty dark core screenshots individually viewed; twenty light screenshots and relevant corrected layouts subsequently viewed. Captures were refreshed after corrections; initial capture set is not fully retained.",
+  "passes": [
+    {
+      "name": "Initial dark inspection before final polish",
+      "entries": [
+        {
+          "file": "screenshots/home-360-dark.png",
+          "finding": "Join action, illustration, content cards and Vietnamese type visible; no clipping observed."
+        },
+        {
+          "file": "screenshots/home-390-dark.png",
+          "finding": "Join action, illustration, content cards and Vietnamese type visible; no clipping observed."
+        },
+        {
+          "file": "screenshots/home-768-dark.png",
+          "finding": "Readable hierarchy and content; play-label wrapping identified for refinement."
+        },
+        {
+          "file": "screenshots/home-1280-dark.png",
+          "finding": "Join action, illustration, content cards and Vietnamese type visible; no clipping observed."
+        },
+        {
+          "file": "screenshots/home-1920-dark.png",
+          "finding": "Join action, illustration, content cards and Vietnamese type visible; no clipping observed."
+        },
+        {
+          "file": "screenshots/discover-360-dark.png",
+          "finding": "Fictional content labeling, creator metadata and category controls visible; no clipping observed."
+        },
+        {
+          "file": "screenshots/discover-390-dark.png",
+          "finding": "Fictional content labeling, creator metadata and category controls visible; no clipping observed."
+        },
+        {
+          "file": "screenshots/discover-768-dark.png",
+          "finding": "Search/filter and six cards readable; same play-label wrapping identified for refinement."
+        },
+        {
+          "file": "screenshots/discover-1280-dark.png",
+          "finding": "Fictional content labeling, creator metadata and category controls visible; no clipping observed."
+        },
+        {
+          "file": "screenshots/discover-1920-dark.png",
+          "finding": "Fictional content labeling, creator metadata and category controls visible; no clipping observed."
+        },
+        {
+          "file": "screenshots/host-lobby-360-dark.png",
+          "finding": "30-player roster and controls readable; improve PIN panel alignment on wider layouts."
+        },
+        {
+          "file": "screenshots/host-lobby-390-dark.png",
+          "finding": "30-player roster and controls readable; improve PIN panel alignment on wider layouts."
+        },
+        {
+          "file": "screenshots/host-lobby-768-dark.png",
+          "finding": "30-player roster fits, but stretched PIN panel creates excessive blank space and delays PIN visibility; fix required."
+        },
+        {
+          "file": "screenshots/host-lobby-1280-dark.png",
+          "finding": "30-player roster and controls readable; improve PIN panel alignment on wider layouts."
+        },
+        {
+          "file": "screenshots/host-lobby-1920-dark.png",
+          "finding": "Readable roster and large code; decorative planet intersects transparent status pill; opaque surface fix required."
+        },
+        {
+          "file": "screenshots/player-lobby-360-dark.png",
+          "finding": "Self identity, avatar choices, waiting text and roster are legible; centered narrow desktop layout is intentional for the player role."
+        },
+        {
+          "file": "screenshots/player-lobby-390-dark.png",
+          "finding": "Self identity, avatar choices, waiting text and roster are legible; centered narrow desktop layout is intentional for the player role."
+        },
+        {
+          "file": "screenshots/player-lobby-768-dark.png",
+          "finding": "Self identity, avatar choices, waiting text and roster are legible; centered narrow desktop layout is intentional for the player role."
+        },
+        {
+          "file": "screenshots/player-lobby-1280-dark.png",
+          "finding": "Self identity, avatar choices, waiting text and roster are legible; centered narrow desktop layout is intentional for the player role."
+        },
+        {
+          "file": "screenshots/player-lobby-1920-dark.png",
+          "finding": "Self identity, avatar choices, waiting text and roster are legible; centered narrow desktop layout is intentional for the player role."
+        },
+        {
+          "file": "screenshots/host-question-360-dark.png",
+          "finding": "Question text, labeled choices, count and close action readable; active state contains no correctness projection."
+        },
+        {
+          "file": "screenshots/host-question-390-dark.png",
+          "finding": "Question text, labeled choices, count and close action readable; active state contains no correctness projection."
+        },
+        {
+          "file": "screenshots/host-question-768-dark.png",
+          "finding": "Question text, labeled choices, count and close action readable; active state contains no correctness projection."
+        },
+        {
+          "file": "screenshots/host-question-1280-dark.png",
+          "finding": "Question text, labeled choices, count and close action readable; active state contains no correctness projection."
+        },
+        {
+          "file": "screenshots/host-question-1920-dark.png",
+          "finding": "Large question/options fit presentation role; decorative orbit crosses transparent timer, opaque timer surface required."
+        },
+        {
+          "file": "screenshots/player-question-360-dark.png",
+          "finding": "Question and letter-labeled targets readable; selection/receipt copy is explicit. Player layout intentionally has a reading-width maximum on desktop."
+        },
+        {
+          "file": "screenshots/player-question-390-dark.png",
+          "finding": "Question and letter-labeled targets readable; selection/receipt copy is explicit. Player layout intentionally has a reading-width maximum on desktop."
+        },
+        {
+          "file": "screenshots/player-question-768-dark.png",
+          "finding": "Question and letter-labeled targets readable; selection/receipt copy is explicit. Player layout intentionally has a reading-width maximum on desktop."
+        },
+        {
+          "file": "screenshots/player-question-1280-dark.png",
+          "finding": "Question and letter-labeled targets readable; selection/receipt copy is explicit. Player layout intentionally has a reading-width maximum on desktop."
+        },
+        {
+          "file": "screenshots/player-question-1920-dark.png",
+          "finding": "Question and letter-labeled targets readable; selection/receipt copy is explicit. Player layout intentionally has a reading-width maximum on desktop."
+        },
+        {
+          "file": "screenshots/reveal-360-dark.png",
+          "finding": "Nomi encouragement, explicit correctness, +900 sample points, explanation and labeled distribution are readable; progress pill will inherit the opaque-surface fix."
+        },
+        {
+          "file": "screenshots/reveal-390-dark.png",
+          "finding": "Nomi encouragement, explicit correctness, +900 sample points, explanation and labeled distribution are readable; progress pill will inherit the opaque-surface fix."
+        },
+        {
+          "file": "screenshots/reveal-768-dark.png",
+          "finding": "Nomi encouragement, explicit correctness, +900 sample points, explanation and labeled distribution are readable; progress pill will inherit the opaque-surface fix."
+        },
+        {
+          "file": "screenshots/reveal-1280-dark.png",
+          "finding": "Nomi encouragement, explicit correctness, +900 sample points, explanation and labeled distribution are readable; progress pill will inherit the opaque-surface fix."
+        },
+        {
+          "file": "screenshots/reveal-1920-dark.png",
+          "finding": "Nomi encouragement, explicit correctness, +900 sample points, explanation and labeled distribution are readable; progress pill will inherit the opaque-surface fix."
+        },
+        {
+          "file": "screenshots/leaderboard-360-dark.png",
+          "finding": "Competition ranks, self highlight, scores and deltas readable; preserve rank fraction as one unit on narrow phones."
+        },
+        {
+          "file": "screenshots/leaderboard-390-dark.png",
+          "finding": "Competition ranks, self highlight, scores and deltas readable; preserve rank fraction as one unit on narrow phones."
+        },
+        {
+          "file": "screenshots/leaderboard-768-dark.png",
+          "finding": "Competition ranks, self highlight, scores and deltas readable; preserve rank fraction as one unit on narrow phones."
+        },
+        {
+          "file": "screenshots/leaderboard-1280-dark.png",
+          "finding": "Competition ranks, self highlight, scores and deltas readable; preserve rank fraction as one unit on narrow phones."
+        },
+        {
+          "file": "screenshots/leaderboard-1920-dark.png",
+          "finding": "Ranks/ties/self row visible; enlarge presentation row text and reduce the overly wide score/name separation."
+        },
+        {
+          "file": "screenshots/results-360-dark.png",
+          "finding": "Podium and actions readable; final rank fraction wraps awkwardly, compact typography/caption fix required."
+        },
+        {
+          "file": "screenshots/results-390-dark.png",
+          "finding": "Podium and actions readable; final rank fraction wraps awkwardly, compact typography/caption fix required."
+        },
+        {
+          "file": "screenshots/results-768-dark.png",
+          "finding": "Podium, accuracy, points and share actions legible; no overlap observed."
+        },
+        {
+          "file": "screenshots/results-1280-dark.png",
+          "finding": "Podium, accuracy, points and share actions legible; no overlap observed."
+        },
+        {
+          "file": "screenshots/results-1920-dark.png",
+          "finding": "Complete result hierarchy visible; enlarge presentation podium/avatar labels for better use of display."
+        },
+        {
+          "file": "screenshots/creator-360-dark.png",
+          "finding": "Single-column editor, accented Vietnamese labels and four answer radios readable; three-question rail above form; long deliberate authoring scroll, no clipping."
+        },
+        {
+          "file": "screenshots/creator-390-dark.png",
+          "finding": "Single-column editor, accented Vietnamese labels and four answer radios readable; three-question rail above form; long deliberate authoring scroll, no clipping."
+        },
+        {
+          "file": "screenshots/creator-768-dark.png",
+          "finding": "Question rail and editable form retain hierarchy; tablet actions wrap without overlap; wide two-column answers legible. Correct-answer controls confined to authoring."
+        },
+        {
+          "file": "screenshots/creator-1280-dark.png",
+          "finding": "Question rail and editable form retain hierarchy; tablet actions wrap without overlap; wide two-column answers legible. Correct-answer controls confined to authoring."
+        },
+        {
+          "file": "screenshots/creator-1920-dark.png",
+          "finding": "Question rail and editable form retain hierarchy; tablet actions wrap without overlap; wide two-column answers legible. Correct-answer controls confined to authoring."
+        }
+      ]
+    },
+    {
+      "name": "Light and relevant regression inspection",
+      "entries": [
+        {
+          "file": "screenshots/home-390-light.png",
+          "finding": "Cream canvas, readable Vietnamese hero and form, Nomi silhouette intact, cards and creator call to action wrap cleanly."
+        },
+        {
+          "file": "screenshots/home-1280-light.png",
+          "finding": "Cream canvas, readable Vietnamese hero and form, Nomi silhouette intact, cards and creator call to action wrap cleanly."
+        },
+        {
+          "file": "screenshots/discover-390-light.png",
+          "finding": "Search, P1 label and all six cards readable; soft artwork colors retain dark labels."
+        },
+        {
+          "file": "screenshots/discover-1280-light.png",
+          "finding": "Search, P1 label and all six cards readable; soft artwork colors retain dark labels."
+        },
+        {
+          "file": "screenshots/host-lobby-390-light.png",
+          "finding": "Thirty-player names and all avatars intact; PIN above fold, controls bounded, cream/white separation clear."
+        },
+        {
+          "file": "screenshots/host-lobby-1280-light.png",
+          "finding": "Thirty-player names and all avatars intact; PIN above fold, controls bounded, cream/white separation clear."
+        },
+        {
+          "file": "screenshots/player-lobby-390-light.png",
+          "finding": "Avatar selection ring, waiting Nomi and eight-player roster readable; bounded player reading width intentional."
+        },
+        {
+          "file": "screenshots/player-lobby-1280-light.png",
+          "finding": "Avatar selection ring, waiting Nomi and eight-player roster readable; bounded player reading width intentional."
+        },
+        {
+          "file": "screenshots/host-question-390-light.png",
+          "finding": "Four neutral options labelled A\u2013D; no answer key visible. Timer, connection surface and submitted count readable."
+        },
+        {
+          "file": "screenshots/host-question-1280-light.png",
+          "finding": "Four neutral options labelled A\u2013D; no answer key visible. Timer, connection surface and submitted count readable."
+        },
+        {
+          "file": "screenshots/player-question-390-light.png",
+          "finding": "Four large choices and separate disabled submit, receipt help below; selected/accepted semantics visible; no clipping."
+        },
+        {
+          "file": "screenshots/player-question-1280-light.png",
+          "finding": "Four large choices and separate disabled submit, receipt help below; selected/accepted semantics visible; no clipping."
+        },
+        {
+          "file": "screenshots/reveal-390-light.png",
+          "finding": "Nomi correct pose intact; score, explanation and counts readable after close; letter B and text reinforce color."
+        },
+        {
+          "file": "screenshots/reveal-1280-light.png",
+          "finding": "Nomi correct pose intact; score, explanation and counts readable after close; letter B and text reinforce color."
+        },
+        {
+          "file": "screenshots/leaderboard-390-light.png",
+          "finding": "Tie ranks, self row, movement arrows and scores readable; rank fraction remains one unit."
+        },
+        {
+          "file": "screenshots/leaderboard-1280-light.png",
+          "finding": "Tie ranks, self row, movement arrows and scores readable; rank fraction remains one unit."
+        },
+        {
+          "file": "screenshots/results-390-light.png",
+          "finding": "Three-person podium fits phone; rank fraction no longer wraps, percent and actions intact."
+        },
+        {
+          "file": "screenshots/results-1280-light.png",
+          "finding": "Three-person podium fits phone; rank fraction no longer wraps, percent and actions intact."
+        },
+        {
+          "file": "screenshots/creator-390-light.png",
+          "finding": "Accented text and native form labels readable; metadata now accurately describes three questions. All four answer fields and radios fit."
+        },
+        {
+          "file": "screenshots/creator-1280-light.png",
+          "finding": "Accented text and native form labels readable; metadata now accurately describes three questions. All four answer fields and radios fit."
+        },
+        {
+          "file": "screenshots/host-lobby-360-dark.png",
+          "finding": "Fixed PIN no longer stretches to roster height; all thirty players visible with intentional scrolling, opaque status prevents decorative orbit crossing text."
+        },
+        {
+          "file": "screenshots/host-lobby-768-dark.png",
+          "finding": "Fixed PIN no longer stretches to roster height; all thirty players visible with intentional scrolling, opaque status prevents decorative orbit crossing text."
+        },
+        {
+          "file": "screenshots/host-lobby-1920-dark.png",
+          "finding": "Fixed PIN no longer stretches to roster height; all thirty players visible with intentional scrolling, opaque status prevents decorative orbit crossing text."
+        },
+        {
+          "file": "screenshots/host-question-1920-dark.png",
+          "finding": "Presentation question and all options dominate the display; timer text protected from orbit by opaque fill."
+        },
+        {
+          "file": "screenshots/leaderboard-1920-dark.png",
+          "finding": "Enlarged rows, avatars, names and scores improve presentation scale; self rank remains unbroken."
+        },
+        {
+          "file": "screenshots/results-1920-dark.png",
+          "finding": "Enlarged podium, avatar and score units use presentation space; rank no longer wraps."
+        },
+        {
+          "file": "screenshots/home-768-dark.png",
+          "finding": "Both quiz-card play and recent replay buttons now remain on one line; tablet three-card layout and Nomi fit."
+        },
+        {
+          "file": "screenshots/discover-768-dark.png",
+          "finding": "All six cards and play labels fit; long titles wrap within cards."
+        },
+        {
+          "file": "screenshots/results-360-dark.png",
+          "finding": "Final rank is an unbroken numeric unit and all three podium positions fit."
+        },
+        {
+          "file": "screenshots/results-768-dark.png",
+          "finding": "Final rank is an unbroken numeric unit and all three podium positions fit."
+        },
+        {
+          "file": "screenshots/player-selected-390-dark.png",
+          "finding": "Selection and accepted receipt are distinct; accepted answers stay locked offline; stable final screenshots retain readable question text."
+        },
+        {
+          "file": "screenshots/player-accepted-390-dark.png",
+          "finding": "Selection and accepted receipt are distinct; accepted answers stay locked offline; stable final screenshots retain readable question text."
+        },
+        {
+          "file": "screenshots/player-offline-390-dark.png",
+          "finding": "Selection and accepted receipt are distinct; accepted answers stay locked offline; stable final screenshots retain readable question text."
+        },
+        {
+          "file": "screenshots/motion-lab-1280-dark.png",
+          "finding": "Ten labelled replay controls visible; frame is a settled composition, actual animation and reduced-motion checks are separate."
+        },
+        {
+          "file": "screenshots/reveal-incorrect-1280-dark.png",
+          "finding": "Incorrect response is reassuring, score +0 and correct B explanation visible only after close."
+        }
+      ]
+    }
+  ],
+  "contactSheetsViewed": [
+    "art-directions",
+    "mascot-concepts",
+    "mascot-finalists",
+    "mascot-expressions",
+    "avatars",
+    "categories",
+    "feedback",
+    "rewards",
+    "states",
+    "backgrounds",
+    "brand",
+    "screens",
+    "before-after"
+  ],
+  "otherViewed": [
+    "all eighteen generated image outputs during production",
+    "selected direct four-view model sheet"
+  ],
+  "finalAssetCapture": "Viewed assets-review-1280-dark.png after eager decoding of all 84 files; offscreen model card now visible with all twelve expressions and source links.",
+  "ownerApproval": "NOT RUN",
+  "limitations": [
+    "Inspection is not independent user or art-jury verification",
+    "Final stills do not prove motion feel, assistive technology behavior or physical projector readability"
+  ],
+  "lfRecheck": {
+    "reviewer": "Implementing assistant, not independent",
+    "filesViewed": [
+      "docs/evidence/phase-0.6/screenshots/host-lobby-360-dark.png",
+      "docs/evidence/phase-0.6/screenshots/host-lobby-390-dark.png",
+      "docs/evidence/phase-0.6/screenshots/discover-768-dark.png",
+      "docs/evidence/phase-0.6/screenshots/player-lobby-1280-dark.png",
+      "docs/evidence/phase-0.6/screenshots/home-1920-dark.png",
+      "docs/evidence/phase-0.6/screenshots/player-lobby-1920-dark.png",
+      "docs/evidence/phase-0.6/screenshots/player-lobby-390-light.png",
+      "docs/evidence/phase-0.6/screenshots/player-lobby-1280-light.png",
+      "docs/evidence/phase-0.6/screenshots/reveal-incorrect-1280-dark.png"
+    ],
+    "finding": "All nine changed files individually viewed after the rerun: readable typography and states, intact images and layout, no new clipping observed. Exact cause of differing PNG bytes is not established; no cross-run bitwise rendering guarantee."
+  }
+}

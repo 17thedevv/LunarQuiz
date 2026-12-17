@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "rawArchiveCommit": "869d45d2712dae766433dc369dd453bc52bf042c",
+  "normalization": "CRCRLF/CRLF to LF; trailing line whitespace and trailing empty lines removed; command strings, exit codes and meaningful output retained",
+  "files": [
+    {
+      "path": "docs/evidence/phase-0.6/validation/reproducibility-output-pre-lf.txt",
+      "originalSha256": "c6ca18355f954a8b12c3013920c66d91651bf059c1089d5e3b73c4feca9bdce2",
+      "normalizedSha256": "a61f3a0cff304c649dbf66e13644a72f842d8df0cddbf1d5379f7fe440ebf2da"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/reproducibility-output.txt",
+      "originalSha256": "b103895cdf85ea728eeab4c97aa12b9db8d88524f269e237153fa997008eb7af",
+      "normalizedSha256": "2a10d8651c9f5df198f95ed7952d2ddf6a8ff4d59e56042dd9a0832bd97b1f13"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/assets-attempt-03.txt",
+      "originalSha256": "c5dcc2cfd1565ae5ac067a434f4d785e8e81725bc3cda4f0469538a8f1b55997",
+      "normalizedSha256": "086acf7ebf5332152895b87d0545c97d481429d99d3ca8ca617fd88866b5d767"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/assets.txt",
+      "originalSha256": "1dd951214b83dd98fe6b7b329b7e25dd0b1fff538c563018d6df7cf684843155",
+      "normalizedSha256": "9da27e5a22207e6d25b9c8cff30cd1ca8eb973779197f996b51d3329317e36f6"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/canonical-evidence.txt",
+      "originalSha256": "098eeed0031f8fba11c017a24a11642d63ee41a15e0c5bbd68d3bcf2d3c39553",
+      "normalizedSha256": "14482a65b79e63b9daad9ab4458cb5b848602ec54199d823e8c3ad73df2cf07e"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/contrast.txt",
+      "originalSha256": "d47d347fae921cd29dfe54b5984a0e05f6ee95cc6c8c91f1677987ee46bfa7f5",
+      "normalizedSha256": "0d9f25d070b55819719439207f78f68681a7351690a0df9e1265a5b9959558d1"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/costs.txt",
+      "originalSha256": "70219895553cf5d87b025a2d667f549e7b5f409daa72fdc43af5f6b9d676c74c",
+      "normalizedSha256": "03261a23231c37012533b9152ac57da9ea57735b208feee15d4c07578e7a0607"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/diff.txt",
+      "originalSha256": "943b010994172389b7e4ddf2587a53a4648dcaff0ea0533ec88ea298b2ba37bf",
+      "normalizedSha256": "675ff6e06d69e0f2c7b3789170140d82cdacb4803a1615a2f653ae7e1e78cf6e"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/docs.txt",
+      "originalSha256": "6a606c410136a23e90932ec77ecf828f6615af9ecbfc2f23ae3720524409e81a",
+      "normalizedSha256": "b557571be7464eae56b2a0a85c8357fcb41d5233bcc0c944c3486875f9560f41"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/legacy-gallery.txt",
+      "originalSha256": "ee055f0a0ba8223646b610a840a9ef3ce7ff74c2c588b8838e1bdf4cc076c945",
+      "normalizedSha256": "3e46d1dbcef03e2ef729ac1948a97a38afc4f147a542f3a93c21ff1d4c86e4be"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/patched-assets-attempt-01.txt",
+      "originalSha256": "f61dc4829316314406277257034b5e20a837a09d18c0bf43ecf3d4d5f596f955",
+      "normalizedSha256": "263e609d6917b82f78f5b0694fc9d083ee7d7f603308f624af03431d9631f1ab"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/patched-assets-attempt-03.txt",
+      "originalSha256": "b0776895cad98d0fae8261ccdc7884aa81ed939f19bf4ec1deec8f585fc90319",
+      "normalizedSha256": "a0e036d46ef6828fc281534e69b665e43889162258157c4364fb62e5d2135792"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/patched-assets.txt",
+      "originalSha256": "f3e580b26721b791bda858375a9ea8eccfa6a854679dad5e312e7d33c92635d5",
+      "normalizedSha256": "2d7d35e53c95e25b95e28422f1937005c621fde3f4f2d02a0179d09e244ea8de"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/patched-experience-attempt-01.txt",
+      "originalSha256": "f61dc4829316314406277257034b5e20a837a09d18c0bf43ecf3d4d5f596f955",
+      "normalizedSha256": "263e609d6917b82f78f5b0694fc9d083ee7d7f603308f624af03431d9631f1ab"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/patched-experience-attempt-02.txt",
+      "originalSha256": "fe88e0998d07c855a4ddf9bd230e39293e1b6bd976990eb3b34f9c9980a24b8d",
+      "normalizedSha256": "5160150817fb4b1982cde739f50943e9441c4e6baf3a2b38a472d7794a3866a7"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/patched-experience-attempt-03.txt",
+      "originalSha256": "703ba258c0803fdddc6743fe2627a45af9576040584bc059d05ad3d4bc9fbd9f",
+      "normalizedSha256": "14482a65b79e63b9daad9ab4458cb5b848602ec54199d823e8c3ad73df2cf07e"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/patched-experience.txt",
+      "originalSha256": "6c32182b26bc291f93b1f711bc8bee52c33bd32e67349cc314ae9157f053d6ce",
+      "normalizedSha256": "e40b87a9286ee52bbe9d8c6efa58b0482d9d2cac753e0b9f01c1b285b9308769"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/typecheck.txt",
+      "originalSha256": "44bb0d470856dfd9b16626003d86b76d71b493b0e95d4a4aa8ced3a4c0174a3b",
+      "normalizedSha256": "3e733af43123ffd38ba1a62a947dc638e0bc9b36b50ed45403f10842fe550e17"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/unit-tests.txt",
+      "originalSha256": "4667a1babc1d9c4b0d791a61e7fb7d371d1f6c2e22b3b295795cacee5b7c1a05",
+      "normalizedSha256": "e28240e84c37758e89f0eca10c77a4964f9c96cfec5cba3ca3fdb9e4360023de"
+    },
+    {
+      "path": "docs/evidence/phase-0.6/validation/commands/validator-tests.txt",
+      "originalSha256": "05a3e5d240d0297d48230082bf86c6a9977939b1eeb3bb3100323e0365f6fdc5",
+      "normalizedSha256": "a06997c119c70d2d3fccc8b545419b2778e535a0eb531199eafc334f80d5b4d8"
+    }
+  ]
+}

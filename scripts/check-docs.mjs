@@ -8,7 +8,7 @@ const files=await walk('.');
 const secrets=[/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/,/gh[pousr]_[A-Za-z0-9]{36,}/,/github_pat_[A-Za-z0-9_]{50,}/,/AKIA[0-9A-Z]{16}/,/\beyJ[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{15,}\b/];
 let markdown=0;
 for(const file of files){
-  if(['.png','.ogg','.ttf','.pyc'].includes(path.extname(file)))continue;
+  if(['.png','.webp','.ogg','.ttf','.pyc'].includes(path.extname(file)))continue;
   const text=await readFile(file,'utf8');
   if(secrets.some(rx=>rx.test(text)))failures.push(`${file}: possible credential pattern`);
   if(file.endsWith('.md')){

@@ -52,7 +52,7 @@ function render(){
   if(byId('audio-mute'))byId('audio-mute').addEventListener('click',event=>{const muted=event.currentTarget.textContent.startsWith('Mute');document.querySelectorAll('audio').forEach(a=>a.muted=muted);event.currentTarget.textContent=muted?'Unmute audio previews':'Mute audio previews';event.currentTarget.setAttribute('aria-pressed',String(!muted));});
 }
 async function start(){
-  manifest=await fetch('/assets/manifest.json').then(r=>{if(!r.ok)throw Error('Manifest unavailable');return r.json();});assets=manifest.assets;
+  manifest=await fetch('/assets/manifest.json').then(r=>{if(!r.ok)throw Error('Manifest unavailable');return r.json();});assets=manifest.assets.filter(a=>a.edition!=='phase-0.6');manifest={...manifest,totalProductionBytes:assets.reduce((sum,a)=>sum+a.fileSizeBytes,0)};
   document.documentElement.dataset.theme=params.get('theme')==='light'?'light':'dark';
   if(params.get('composition')==='1'){
     byId('app').hidden=true;byId('composition-only').hidden=false;byId('composition-only').innerHTML=composition(['home','lobby','question','leaderboard','results'].includes(params.get('view'))?params.get('view'):'home');return;

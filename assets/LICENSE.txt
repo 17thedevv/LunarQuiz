@@ -21,3 +21,15 @@ software under this artwork notice.
 
 Development tool dependencies retain their own upstream licenses. No downloaded
 franchise character, sports logo, stock illustration or commercial music is used.
+
+Phase 0.6 raster character artwork
+The manifest status AI-generated-project-artwork-owner-review identifies raster
+images created using the built-in image_gen tool for this project. Original
+outputs, prompts, reference paths and hashes are retained in
+assets/source/phase-0.6/prompts.json. These records describe creation provenance
+and intended project use; they do not claim exclusive copyright protection,
+trademark clearance, or rights beyond the applicable generation-service terms.
+Owner art/rights review remains required before commercial release. The original
+geometry notice above applies to authored vectors and code, not a blanket
+exclusive-rights claim over AI outputs. No stock pack or third-party character
+was used as an image-generation reference.

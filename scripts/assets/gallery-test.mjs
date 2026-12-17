@@ -11,7 +11,7 @@ const context=await browser.newContext({viewport:{width:1440,height:1000},device
 const page=await context.newPage();const errors=[],badResponses=[],outside=[];
 page.on('pageerror',e=>errors.push(String(e)));page.on('response',r=>{if(r.status()>=400)badResponses.push({url:r.url(),status:r.status()});});
 page.on('request',r=>{if(!r.url().startsWith(base))outside.push(r.url());});
-const output='docs/evidence/phase-0.5';await mkdir(`${output}/compositions`,{recursive:true});
+const output=process.argv.includes('--phase06')?'docs/evidence/phase-0.6/validation/legacy-gallery':'docs/evidence/phase-0.5';await mkdir(`${output}/compositions`,{recursive:true});
 const scenes=['home','lobby','question','leaderboard','results'];const captures=[];
 try{
   for(const [label,width,theme] of [['desktop',1440,'dark'],['mobile',390,'dark'],['light',1440,'light']]){
@@ -51,6 +51,6 @@ try{
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Gallery overflows on mobile');
   assert(await page.locator('.hero .mascot').evaluate(im=>Math.abs(im.getBoundingClientRect().width-im.getBoundingClientRect().height)<1),'Mobile hero mascot was stretched');
   assert.deepEqual(errors,[]);assert.deepEqual(badResponses,[]);assert.deepEqual(outside,[]);
-  const report={status:'VERIFIED',date:'2026-12-16',browserVersion:browser.version(),viewportWidths:[390,1440],captures,checks:['five static scenes in dark desktop, dark mobile and light desktop','no horizontal overflow','no external network requests','no browser errors or failed resource responses','16 avatars and ID/path search','PNG export toggle','theme and surface toggles','32px control','10 muted, non-autoplay audio cues and browser playback decode','reduced-motion CSS disables effect','five composition links and three art direction boards'],errors,badResponses,outside};
+  const report={status:'VERIFIED',date:new Date().toISOString().slice(0,10),browserVersion:browser.version(),viewportWidths:[390,1440],captures,checks:['five static scenes in dark desktop, dark mobile and light desktop','no horizontal overflow','no external network requests','no browser errors or failed resource responses','16 avatars and ID/path search','PNG export toggle','theme and surface toggles','32px control','10 muted, non-autoplay audio cues and browser playback decode','reduced-motion CSS disables effect','five composition links and three art direction boards'],errors,badResponses,outside};
   await writeFile(`${output}/gallery-test.json`,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
 }finally{await browser.close();}

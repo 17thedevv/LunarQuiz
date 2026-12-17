@@ -1,0 +1,179 @@
+[
+  {
+    "id": "mascot-concepts",
+    "prompt": "Use case: stylized-concept. Asset: one original six-character concept comparison sheet for LunarQuiz, a Vietnamese social party quiz game. Create a polished 3-column by 2-row character exploration board, one full-body character per equal cell, cream paper background, comfortable margins. Six genuinely distinct silhouettes: 1 an asymmetric lavender crescent scout with a mint neckerchief and soft mitten paws; 2 a squat moon-seed companion wearing a lavender crescent-shaped hood with two uneven soft tips, cream pear-shaped face, tiny orange star clasp, mint scarf, two mitten hands and two oval feet; 3 a coral comet pup with sweeping tail; 4 a miniature round astronaut with lilac suit and cream visor; 5 a gold living star with one mint orbital belt; 6 a lilac cloud creature with a small moon crest. Cozy cosmic arcade, sophisticated casual-game illustration, hand-painted 2.5D tactile shading, subtle grain, expressive warm friendly faces, confident readable silhouettes, controlled lilac/mint/coral/cream palette, dark warm purple contour accents, no thin stick limbs. Show a different relaxed gesture for each. Characters must be completely original, no franchise or commercial mascot references. Only small numerals 1,2,3,4,5,6 outside art; no words, no logo, no watermark, no UI mockup. This is a comparison contact sheet, not a sprite atlas; each character isolated with no overlap.",
+    "path": "design/explorations/phase-0.6/mascot-concepts.png",
+    "method": "built-in image_gen",
+    "selected": false,
+    "sourceSha256": "48c0ca0f2ac5f7f5c70d086bae2590e51722f333566387bea15d4b781c04f534",
+    "sourceBytes": 2451923
+  },
+  {
+    "id": "finalist-moon-seed",
+    "prompt": "Use case: stylized-concept. Refine concept 2 (top middle) from the reference comparison sheet into one original LunarQuiz mascot finalist, Nomi the moon-seed. Isolate ONE full-body character, front three-quarter view, welcoming small wave, no other characters. Strong asymmetric crescent-hood silhouette: soft lavender moon hood with a single tall curved crescent tip and one short rounded side flap, NO pom-poms, no bells, no wizard hat, no magic wand. Cream pear-shaped plump body and face in hood opening, two dark aubergine oval eyes with single cream highlight each, coral oval blush, small warm smile. One mint scarf tied to character's left and a small orange four-point star clasp. Exactly two lavender mitten paws and two small deep-purple oval feet. No clothing layers, weapons or extra accessories. Tactile hand-painted 2.5D casual party-game style, controlled soft shading, subtle grain, warm dark-purple edge accents, polished readable at 48px. Keep centered with 12 percent safe margins, full silhouette, true TRANSPARENT background with clean alpha, no ground plane, no cast-shadow matte, no text, no watermark. Reference image supplies broad family/style; refine anatomy and remove jester associations, do not reproduce the entire sheet.",
+    "path": "design/explorations/phase-0.6/finalist-moon-seed.png",
+    "method": "built-in image_gen",
+    "selected": false,
+    "sourceSha256": "f08d7956e0b1becc5359c2474e160b6af3c3ed2fdb82df1182bca0cd3e3cb216",
+    "sourceBytes": 1113140
+  },
+  {
+    "id": "finalist-crescent",
+    "prompt": "Use case: stylized-concept. Asset: one refined alternate mascot finalist for LunarQuiz. Use concept 1 at top left in reference sheet as broad idea but redesign away from a wizard. One charming asymmetrical crescent-bodied lunar explorer, full body standing in three-quarter view. The actual body is a lavender crescent moon with cream inner face, one tapered top tip and curved inward lower point, tactile padded 2.5D painted material, two short mitten hands, two small dark violet oval boots, tiny mint triangular explorer scarf with orange four-point spark clasp. Relaxed thoughtful smile, oval dark eyes, coral blush. No hat, no clothes layers, no satchel, no wand, no franchise references. Keep the crescent contour unmistakably open on one side, clearly different from a round hooded creature. Soft warm highlights, polished casual social-party-game illustration, clean silhouette at 48px. One character only, centered, full silhouette with 12 percent margins. Truly transparent background, clean alpha, no text, no watermark, no UI, no ground matte. Match the reference's handcrafted lilac/mint/cream style, not exact character anatomy.",
+    "path": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "454b9ccdff6836609706ee74aef49def564e2ac6e61a7d98d6934e0f3043fdbe",
+    "sourceBytes": 1001601
+  },
+  {
+    "id": "nomi-neutral",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Neutral and welcoming: both mitten hands relaxed at sides, standing balanced, small gentle closed smile, eyes open.",
+    "path": "assets/source/phase-0.6/nomi-neutral.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "a62e620b38f6e4ad9f877f3f5f7bc6f97d99d0179109d85d8ac237a375f7c76e",
+    "sourceBytes": 1009154
+  },
+  {
+    "id": "nomi-happy",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Happy: warm closed-eye smile, hands resting comfortably near scarf, relaxed upright stance, not jumping.",
+    "path": "assets/source/phase-0.6/nomi-happy.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "51983738e75f908a3794b2eeb6a23198cbea59bbd0718552fe32458ee50b3972",
+    "sourceBytes": 955236
+  },
+  {
+    "id": "nomi-excited",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Excited: delighted open-mouth smile, both hands raised in a small celebratory bounce, both feet visible, retain two arms only.",
+    "path": "assets/source/phase-0.6/nomi-excited.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "2ee23e9da7115b1bea83b4df78afadfb8e5078ba21f0839a0499ad53d91eb823",
+    "sourceBytes": 989737
+  },
+  {
+    "id": "nomi-thinking",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Thinking: one mitten gently at chin, the other relaxed, one eyebrow slightly raised, eyes looking upward, small closed mouth, no symbols or extra props.",
+    "path": "assets/source/phase-0.6/nomi-thinking.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "f9d1e607f7b0ee42bcd77c0f166054c436ca98a263eb51436b5ad5851cfb6038",
+    "sourceBytes": 1003740
+  },
+  {
+    "id": "nomi-confused",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Confused: small head/body tilt, one mitten palm up, eyebrows uneven and a small uncertain mouth, keep kind expression, no question marks.",
+    "path": "assets/source/phase-0.6/nomi-confused.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "77280000b2ae9a8867756062390df80c5a63d4fb5a9d484d32960e848a6eaefb",
+    "sourceBytes": 980630
+  },
+  {
+    "id": "nomi-surprised",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Surprised: both eyes wide open, small round O mouth, both hands gently out from sides, heels planted, no exclamation symbols.",
+    "path": "assets/source/phase-0.6/nomi-surprised.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "f2aaffdbe916c57cba5b0ebb1422ccf8961dc1a642215f1c89ca9897b9f3253b",
+    "sourceBytes": 996649
+  },
+  {
+    "id": "nomi-correct",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Correct-answer encouragement: joyful eyes, small confident smile, one mitten raised as an unmistakable friendly thumbs-up (a simple rounded thumb), other hand relaxed. No checkmark graphic or lettering.",
+    "path": "assets/source/phase-0.6/nomi-correct.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "4320b16f0bb0696d2f9e96d2836eb15f8ed02aa7d1a59620f317a76bc33ea633",
+    "sourceBytes": 1041736
+  },
+  {
+    "id": "nomi-incorrect",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Incorrect-answer encouragement: sympathetic closed smile, gentle inward-up eyebrows, one hand over chest and other open encouragingly. Kindly reassuring, not shaming, no tears, no symbols.",
+    "path": "assets/source/phase-0.6/nomi-incorrect.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "29e81edfe77bf556884f6dd1ba81b62f94dc705ef7fa077f367ce8f0ae94d152",
+    "sourceBytes": 988106
+  },
+  {
+    "id": "nomi-victory",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Victory: proud wide closed-eye smile, both hands raised triumphantly, standing tall with both oval feet visible, crescent silhouette unchanged. No trophy or extra props, no text.",
+    "path": "assets/source/phase-0.6/nomi-victory.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "f35781be2da1dbe9fbe1299e5f0562e2d6e6014acff2dc3bb2927431a370b676",
+    "sourceBytes": 976505
+  },
+  {
+    "id": "nomi-defeat",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Defeat, but resilient: head/body slightly bowed, small sad closed mouth, both mitten hands down near belly, eyebrows sympathetic, boots balanced. No tears, humiliation, props or text.",
+    "path": "assets/source/phase-0.6/nomi-defeat.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "caa47aaa4b5edf4ef00b3847c0428d618b37f5e295fdc1059296ef78aa850e41",
+    "sourceBytes": 946329
+  },
+  {
+    "id": "nomi-waiting",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Waiting patiently: relaxed half-closed sleepy-friendly eyes, gentle small smile, both mitten hands folded loosely on belly, feet planted, upright crescent silhouette. No clock or props.",
+    "path": "design/explorations/phase-0.6/nomi-waiting-rejected.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": false,
+    "rejectionReason": "Missing gold star clasp in visible scarf",
+    "sourceSha256": "d3abf543e6a2736b78fa3977028bb7ecf65386bcae5ffbbf89d87dbf978d8573",
+    "sourceBytes": 956305
+  },
+  {
+    "id": "nomi-friends",
+    "prompt": "Use case: identity-preserve. Create ONE production pose of Nomi v2 for LunarQuiz using the attached original character reference as the identity authority. Preserve the SAME plump lavender crescent body with cream inner face, pointed upper/lower tips opening toward viewer-right, two cream crater spots and gold four-point body marking, big dark aubergine oval eyes, coral cheek accents, mint triangular neckerchief with ONE gold four-point star clasp, two short padded lavender/cream mitten arms and two violet oval boots. Same tactile hand-painted 2.5D shading and subtle grain. No hat, ears, outfit changes, extra limbs, altered proportions, text, letters, question marks, logos or watermark. ONE full-body character centered in a square with 12 percent safe padding, clean true TRANSPARENT alpha, no matte, no cast-shadow rectangle. Change only the requested acting pose and expression: Celebrating with friends: main Nomi centered with both hands opened outward in a welcoming inclusive gesture, smiling warmly; exactly TWO SMALL original companion creatures beside the lower feet, one cream star friend and one mint round moon friend, each with tiny simple face and two small feet. Nomi is the only crescent character and remains much larger. No overlaps obscuring Nomi identity, all three full bodies visible with safe margins.",
+    "path": "assets/source/phase-0.6/nomi-friends.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "481b9113a8367b298753450119f521156f7eb7f618f5580a11ac8be9d2bc1aec",
+    "sourceBytes": 1146177
+  },
+  {
+    "id": "nomi-waiting-repaired",
+    "path": "assets/source/phase-0.6/nomi-waiting.png",
+    "prompt": "Edit target Image 1: the waiting-pose Nomi. Image 2 is the identity reference only. Fix ONE inconsistency: restore the small gold four-point STAR CLASP at the front center where the mint triangular scarf meets, exactly like Image 2, clearly visible just above the folded hands. Keep the entire waiting pose, half-closed friendly eyes, expression, crescent silhouette, body proportions, two hands, two feet, cream spots, all colors, painted shading, canvas framing and true transparent background unchanged. Do not add text or other accessories. This is a precise accessory repair, not a redesign.",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen precise edit",
+    "selected": true,
+    "sourceSha256": "3a0bfb2c5b2ad8272f9887f0242c197ebfb45e5ebb5571d4444d99db7b04ad99",
+    "sourceBytes": 925253
+  },
+  {
+    "id": "pop-star",
+    "prompt": "Use case: stylized-concept. One ORIGINAL refined mascot for LunarQuiz visual direction B, Lunar Pop. Reference concept 5, bottom middle of supplied six-character board, as idea only. A bold five-point living golden star with five unequal rounded points, a broad mint orbital belt with one cream circular crescent buckle, joyful asymmetrical eyebrows, dark aubergine oval eyes, small coral cheeks, confident broad friendly smile, two tiny mitten arms formed from star points, no extra dangling limbs. More graphic punch than the cozy painted reference: vibrant golden-yellow/coral/mint colors, crisp cel shading with one broad dark-purple offset edge, subtle screenprint grain, energetic angular pose, polished casual arcade-game illustration. Full silhouette centered with 12 percent safe margins. ONE character only, true transparent background and clean alpha, no rectangle or ground matte. No text, logos, watermarks, franchise or commercial character resemblance. This is exploration, not a recolor of Nomi.",
+    "path": "design/explorations/phase-0.6/pop-star.png",
+    "method": "built-in image_gen",
+    "selected": false,
+    "sourceSha256": "71e90dee77417e6f49d7650834fa98ced385ded0d6518ee19914848fc34e62bb",
+    "sourceBytes": 1440202
+  },
+  {
+    "id": "nomi-model-sheet",
+    "prompt": "Use case: stylized-concept. Asset: one professional character model sheet for the EXACT original Nomi v2 in the supplied reference. Cream neutral paper background. Four equal columns left-to-right FRONT, SIDE, BACK, THREE-QUARTER, every full-body view aligned to the same foot baseline and same character height. Preserve plump asymmetric lavender crescent body, tapered upper/lower tips, cream face/inner crescent, two cream crater spots plus one gold four-point body marking on outside crescent, mint triangular scarf and a single gold four-point FRONT clasp, two short padded arms and two violet oval boots. Front shows two oval eyes; side shows one eye; BACK shows lavender back with scarf wrap, NO FACE, NO EYES and no front clasp duplicated on the back; three-quarter matches reference exactly. No hat, ears, extra limbs or costumes. Same painted 2.5D grain and soft shading as reference, readable silhouettes, generous separation between views. Under each view place only its short English label, exactly 'FRONT', 'SIDE', 'BACK', '3/4'. Along bottom include 6 LARGE color swatches (lavender, deep violet, cream, mint, gold, coral) and a simple gray proportion grid with full-height dimension line; no tiny paragraphs, no invented handwriting, no watermark. This is a reference sheet, not a gameplay raster or sprite atlas. Landscape composition, disciplined compact layout, no wasted empty half-page.",
+    "path": "assets/source/phase-0.6/nomi-model-sheet.png",
+    "reference": "assets/source/phase-0.6/nomi-reference.png",
+    "method": "built-in image_gen",
+    "selected": true,
+    "sourceSha256": "1d8ed097c3cd2a477e0eb174120e8e2c93c5d1c25c6fe1ed4f23968143957128",
+    "sourceBytes": 2380763
+  }
+]

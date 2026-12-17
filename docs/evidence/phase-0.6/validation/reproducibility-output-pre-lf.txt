@@ -1,0 +1,18 @@
+Generated 166 SVG masters and 29 planned raster derivatives; three original art directions.
+Created and decoded 10 original OGG cues; no clipping, levels measured.
+{
+  "assets": 206,
+  "productionBytes": 1420091
+}
+Lossless optimization: 1,420,091 -> 1,392,218 production bytes.
+{"legacyFiles": 206, "refinedFiles": 80, "refinedBytes": 617157, "mascotPoses": 13}
+Refined compatibility exports and manifest finalized.
+Lossless optimization: 655,346 -> 651,867 production bytes.
+{
+  "date": "2026-12-16",
+  "status": "VERIFIED",
+  "assetCount": 290,
+  "changedAssetHashes": [],
+  "scope": "Repeat build on this Windows environment with pinned Node renderer, committed font masters and recorded Python/ffmpeg versions; not a cross-platform bitwise guarantee",
+  "runAtUtc": "2026-12-17T10:26:48.509Z"
+}

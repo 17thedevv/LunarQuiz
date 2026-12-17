@@ -1,5 +1,7 @@
 # LunarQuiz design system — Phase 0.5
 
+Historical Phase 0.5 baseline. The current Phase 0.6 proposal is documented in [the refined design system](design/phase-0.6/DESIGN_SYSTEM.md) and awaits owner visual approval. Preserve this document for comparison.
+
 Updated: 2026-12-16. Status: actual asset system and local visual previews VERIFIED; identity choice remains provisional pending owner review. Full production usability/accessibility NOT RUN. Brand: LunarQuiz. Tagline: Play. Create. Connect. Art direction: Lunar Minimal / Orbit & Spark. Mascot: Nomi, the lunar scout. See ART_DIRECTION.md, ASSET_GUIDELINES.md and assets/manifest.json.
 
 ## Identity and tokens

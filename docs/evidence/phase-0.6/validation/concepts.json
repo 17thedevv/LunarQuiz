@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "browser": "159.0.8154.107",
+  "scope": "Six concept captures from the complete current browser run",
+  "staticCaptureMotion": "Reduced motion for stable settled compositions; normal/reduced effects separately exercised",
+  "widths": [
+    360,
+    390,
+    768,
+    1280,
+    1920
+  ],
+  "captures": [
+    "docs/evidence/phase-0.6/concepts/cozy-home.png",
+    "docs/evidence/phase-0.6/concepts/cozy-host-question.png",
+    "docs/evidence/phase-0.6/concepts/pop-home.png",
+    "docs/evidence/phase-0.6/concepts/pop-host-question.png",
+    "docs/evidence/phase-0.6/concepts/club-home.png",
+    "docs/evidence/phase-0.6/concepts/club-host-question.png"
+  ],
+  "checks": [
+    "actual local Chrome rendering",
+    "images decoded, font loaded, no horizontal overflow",
+    "no external requests or failed assets",
+    "Vietnamese fixture and live HTML",
+    "join validation, search/filter and empty state",
+    "3/30 player roster, lock state and avatar selection",
+    "selection distinct from acceptance, choice lock after receipt",
+    "no active-screen reveal/creator fixture request",
+    "wrong/correct reveal states after close",
+    "creator validation, correct-answer radio and native modal",
+    "keyboard answer-select/submit, reachability and focus preservation",
+    "all ten normal motion samples and all ten reduced-motion overrides",
+    "refined asset gallery groups, search, size and theme",
+    "measured local resource payload"
+  ],
+  "errors": [],
+  "badResponses": [],
+  "external": [],
+  "limitations": [
+    "Visual judgment requires viewing captures; capture success alone is not a visual pass",
+    "No real users, screen reader, Safari/Firefox, projector hardware or WAN",
+    "Prototype fixtures are public demo content, not a production security boundary"
+  ],
+  "sourceHashes": {
+    "tools/asset-gallery/experience/index.html": "1594be6052dd0e2caa05884c4d8bfbd216aff54633da688c111e540088a70587",
+    "tools/asset-gallery/experience/app.js": "8bcbe814e0f81dba3d834763aa4799d6f7b8477a730f1d467a969a378b68f182",
+    "tools/asset-gallery/experience/style.css": "15e7e69635ca9dcbbe7ec657cdf930f81a5671c1a0170bcae14c3595c51d081f",
+    "tools/asset-gallery/experience/assets.html": "3624d765d810a188d4b879ee5ef650ff9bbe402bef4efb570b4ecb65bada4f03",
+    "tools/asset-gallery/experience/assets.js": "a137a7d03784525509206b29f8fbda2d0b4fbe1e9bcefaed4cd66dcdf1cdff96",
+    "tools/asset-gallery/experience/assets.css": "fbbb5d41609a4ed4d03a5589b4a70c3c02bcc33f088abaf67b62e49fce82060d",
+    "tools/asset-gallery/experience/fixtures/active.json": "ecd85e7a7a392dde3106c0af7568fa0c3e3965049fed1c449dad4eb671ebc9f6",
+    "tools/asset-gallery/experience/fixtures/reveal.json": "8e7d66343b889db3cb497ceb2fe73f8684137eaf02aa012a4b4ce511e1191540",
+    "tools/asset-gallery/experience/fixtures/creator.json": "a214cc018a611d70c205202193c98eaf8a41bc218afd4633c7f4ad2f88d3228f",
+    "assets/source/phase-0.6/catalog.json": "e625af183ceb9d6483bfdf90872ede2083eb950c0b0b890bded60c4f90685939"
+  },
+  "sourceHashNormalization": "UTF-8 text; CRLF normalized to LF for Git checkout portability"
+}

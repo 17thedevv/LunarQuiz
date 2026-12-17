@@ -8,6 +8,18 @@ This repository contains **Phase 0 specifications and a disposable local realtim
 
 Phase 0.5 adds the original **Orbit & Spark** visual identity, Nomi mascot and reusable asset collection. See [visual report](docs/evidence/phase-0.5/FINAL_REPORT.md), [asset guidelines](docs/ASSET_GUIDELINES.md) and [manifest](assets/manifest.json). Owner visual approval remains separate from technical validation.
 
+Phase 0.6 proposes **Cozy Cosmic Arcade**: a painted crescent Nomi, 84 selected exports and ten interactive local review screens. Start with the [art direction](docs/design/phase-0.6/ART_DIRECTION.md), [review report](docs/evidence/phase-0.6/FINAL_REPORT.md) and [before/after sheet](docs/evidence/phase-0.6/contact-sheets/before-after.png). This is a visual proposal awaiting owner approval.
+
+```powershell
+# Separate terminal, repository root; keep this server running for browser checks.
+$env:ASSET_PORT='4176'
+node scripts/assets/serve.mjs
+```
+
+Open [Phase 0.6 experience](http://127.0.0.1:4176/tools/asset-gallery/experience/index.html) or [selected asset review](http://127.0.0.1:4176/tools/asset-gallery/experience/assets.html). The screen selector covers all ten experiences; the motion dialog demonstrates ten finite effects. Fixtures are fictional and session-only. Discovery and publishing are labelled P1 research. The preserved Phase 0.5 gallery remains available for comparison.
+
+Phase 0.6 WebP validation requires Pillow. Use the reviewed **13.0.0 isolated decoder** and commands in [toolchain review](docs/evidence/phase-0.6/TOOLCHAIN_REVIEW.md); do not silently replace the recorded generation environment. Browser checks use `pnpm experience:test` with the local 4176 server running. `pnpm experience:validate` verifies committed evidence against current UI inputs, with CRLF normalized to LF for Git checkout portability.
+
 ## Review the actual assets
 
 ```powershell

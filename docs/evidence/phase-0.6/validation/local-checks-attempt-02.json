@@ -1,0 +1,80 @@
+{
+  "startedAtUtc": "2026-12-17T10:54:58.430889+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "status": "FAIL",
+  "commands": [
+    {
+      "command": "pnpm assets:test",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/validator-tests.txt"
+    },
+    {
+      "command": "pnpm assets:validate",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/assets.txt"
+    },
+    {
+      "command": "python scripts/assets/contrast.py",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/contrast.txt"
+    },
+    {
+      "command": "node scripts/assets/gallery-test.mjs --phase06",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/legacy-gallery.txt"
+    },
+    {
+      "command": "pnpm typecheck",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/typecheck.txt"
+    },
+    {
+      "command": "pnpm test",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/unit-tests.txt"
+    },
+    {
+      "command": "pnpm costs",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/costs.txt"
+    },
+    {
+      "command": "\"assets\\.render-cache\\validation-env\\Scripts\\python.exe\" scripts/assets/validate.py",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/patched-assets.txt"
+    },
+    {
+      "command": "\"assets\\.render-cache\\validation-env\\Scripts\\python.exe\" scripts/assets/experience-validate.py",
+      "status": "FAIL",
+      "exitCode": 1,
+      "output": "commands/patched-experience.txt"
+    },
+    {
+      "command": "pnpm check:docs",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/docs.txt"
+    },
+    {
+      "command": "git diff --check",
+      "status": "PASS",
+      "exitCode": 0,
+      "output": "commands/diff.txt"
+    }
+  ],
+  "limitations": [
+    "Local environment only; actual remote CI recorded separately",
+    "Realtime PoC load harness not rerun because realtime inputs unchanged",
+    "Existing generation Pillow 11.2.1 retained; isolated validation uses Pillow 13.0.0"
+  ],
+  "retryOf": "local-checks-attempt-01.json",
+  "finishedAtUtc": "2026-12-17T10:56:07.040371+00:00"
+}

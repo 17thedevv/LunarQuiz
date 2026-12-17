@@ -1,0 +1,2 @@
+$ node scripts/check-docs.mjs
+PASS: 22 required documents; 49 Markdown files; local links; six architecture diagrams; credential patterns across 692 proposed artifacts. Pattern scan is not exhaustive; manual review still required.

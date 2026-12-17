@@ -21,7 +21,11 @@
     "assets:test": "python scripts/assets/test_validate.py",
     "assets:sheets": "node scripts/assets/sheets.mjs",
     "assets:gallery": "node scripts/assets/serve.mjs",
-    "assets:gallery:test": "node scripts/assets/gallery-test.mjs"
+    "assets:gallery:test": "node scripts/assets/gallery-test.mjs",
+    "assets:refine": "python scripts/assets/refine.py && node scripts/assets/refine-raster.mjs && python scripts/assets/optimize.py --refined",
+    "experience:test": "node scripts/assets/experience-test.mjs",
+    "experience:validate": "python scripts/assets/experience-validate.py",
+    "experience:sheets": "python scripts/assets/experience-sheets.py"
   },
   "devDependencies": {
     "@playwright/test": "1.66.0",

@@ -1,0 +1,18 @@
+{
+  "status": "REVIEW",
+  "coreCapturesCompared": 70,
+  "changedCore": [
+    "docs/evidence/phase-0.6/screenshots/host-lobby-360-dark.png",
+    "docs/evidence/phase-0.6/screenshots/host-lobby-390-dark.png",
+    "docs/evidence/phase-0.6/screenshots/discover-768-dark.png",
+    "docs/evidence/phase-0.6/screenshots/player-lobby-1280-dark.png",
+    "docs/evidence/phase-0.6/screenshots/home-1920-dark.png",
+    "docs/evidence/phase-0.6/screenshots/player-lobby-1920-dark.png",
+    "docs/evidence/phase-0.6/screenshots/player-lobby-390-light.png",
+    "docs/evidence/phase-0.6/screenshots/player-lobby-1280-light.png"
+  ],
+  "otherChanged": [
+    "docs/evidence/phase-0.6/screenshots/reveal-incorrect-1280-dark.png"
+  ],
+  "scope": "PNG SHA256 comparison after LF-only SVG correction and actual full Chrome rerun; identical PNG bytes preserve previously inspected visual output"
+}

@@ -1,5 +1,7 @@
 # Asset pipeline and usage guidelines
 
+This document preserves Phase 0.5 creation/usage details. Current Phase 0.6 raster exports and interactive prototypes are specified in docs/design/phase-0.6/ASSET_CATALOG.md and DESIGN_SYSTEM.md in that directory. The common manifest now tags editions; the original 206 files remain unchanged for explicit legacy comparison. The common build regenerates both editions, reusing committed original AI source images rather than requesting regeneration from a paid API.
+
 Date: 2026-12-16. This phase produces reusable artwork and a local review tool, not production web routes, authentication, database or multiplayer behavior.
 
 ## Reproduce

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "commands": [
+    {
+      "command": "git diff --cached --check",
+      "output": "empty; exit 0"
+    },
+    {
+      "command": "git diff 07dd389 --check",
+      "output": "empty; exit 0"
+    },
+    {
+      "command": "pnpm check:docs",
+      "output": "PASS: 22 required documents; 49 Markdown files; local links; six architecture diagrams; credential patterns across 693 proposed artifacts."
+    }
+  ],
+  "scope": "After documented Windows transcript normalization; meaningful command output preserved, historical raw captured files remain at 869d45d"
+}

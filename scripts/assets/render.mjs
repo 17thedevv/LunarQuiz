@@ -11,7 +11,7 @@ for(const entry of spec.assets.filter(a=>a.format==='png')){
 }
 await mkdir('docs/evidence/phase-0.5/directions',{recursive:true});
 for(const dir of await readdir('design/explorations')){
-  const source=await readFile(`design/explorations/${dir}/moodboard.svg`);
+  let source;try{source=await readFile(`design/explorations/${dir}/moodboard.svg`);}catch(error){if(error.code==='ENOENT')continue;throw error;}
   await writeFile(`docs/evidence/phase-0.5/directions/${dir}.png`,new Resvg(source,{font:{loadSystemFonts:false}}).render().asPng());
 }
 const optional=['assets/.render-cache/audio-spec.json','assets/.render-cache/effects-spec.json'];

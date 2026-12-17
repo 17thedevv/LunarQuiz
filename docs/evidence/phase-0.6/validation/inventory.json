@@ -1,0 +1,39 @@
+{
+  "runAtUtc": "2026-12-17T11:06:56.605849+00:00",
+  "baseline": "07dd389c02697c865f795a39fd31807384de6897",
+  "selectedFiles": 84,
+  "selectedBytes": 651800,
+  "selectedCategories": {
+    "avatars": 16,
+    "backgrounds": 8,
+    "brand": 11,
+    "categories": 12,
+    "gameplay": 10,
+    "mascot": 13,
+    "rewards": 6,
+    "states": 8
+  },
+  "selectedFormats": {
+    "png": 4,
+    "svg": 67,
+    "webp": 13
+  },
+  "allFiles": 290,
+  "allBytes": 2044018,
+  "imageGenerationCalls": 18,
+  "python": "3.13.3",
+  "pythonPackages": {
+    "Pillow": "11.2.1",
+    "fonttools": "4.58.1",
+    "numpy": "2.2.6",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "excludedFromProductionCount": [
+    "original AI PNG sources",
+    "alternate and rejected concepts",
+    "review evidence PNGs",
+    "font masters",
+    "render cache"
+  ],
+  "scope": "Physical files listed by production manifest, not conceptual variants or generated source boards"
+}
