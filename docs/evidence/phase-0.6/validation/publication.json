@@ -1,7 +1,18 @@
 {
-  "status": "NOT RUN",
+  "status": "PARTIALLY VERIFIED",
   "branch": "phase-0.6/art-direction-refinement",
   "base": "phase-0.5/visual-assets",
   "baseline": "07dd389c02697c865f795a39fd31807384de6897",
-  "note": "Placeholder before submission. Replace only with actually observed push, pull request and CI evidence."
+  "artifactCommit": "b7096ad26cd6f1fee91f57f4babec50338e35d48",
+  "firstPublishedHead": "025b78734d6946244bf6ef67c82f4447ea425b11",
+  "pullRequest": {
+    "url": "https://github.com/17thedevv/LunarQuiz/pull/3",
+    "number": 3,
+    "draft": true,
+    "state": "open",
+    "merged": false
+  },
+  "initialCiFailure": "ci-initial-failure.json",
+  "remoteCi": "Awaiting actual rerun after YAML parse correction",
+  "scope": "Local validations passed; owner art approval remains NOT RUN. Final live branch HEAD is reported separately from this self-referential evidence commit."
 }

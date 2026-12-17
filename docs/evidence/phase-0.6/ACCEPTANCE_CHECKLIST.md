@@ -23,6 +23,6 @@ Date: 2026-12-17. PASS means the scoped artifact or check was produced/observed 
 | A06-17 Before/after screenshots | PASS | Eight matched-width pairs, sixteen PNGs and compact comparison sheet |
 | A06-18 Applicable Phase 0/0.5 checks | PASS | local-checks.json; typecheck, tests, docs, costs, assets and legacy gallery. Realtime load harness NOT RUN because inputs unchanged |
 | A06-19 No unauthorized paid service | PASS | Zero purchases/activations; integrated image tool only, no API key/cloud/billing change; no provider billing receipt claimed |
-| A06-20 Reviewable PR created | NOT RUN | Pending remote publication; will be updated only after PR creation |
+| A06-20 Reviewable PR created | PASS | Draft PR #3: https://github.com/17thedevv/LunarQuiz/pull/3; stacked on open/unmerged PR #2 |
 
 No gate is promoted merely because an image file exists. Rendering/interaction checks and authored visual observations support different claims. Initial failures and their corrections remain listed in VISUAL_REVIEW.md. The final publication record is authoritative for PR state, immutable tested SHA and remote checks.

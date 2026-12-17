@@ -1,0 +1,16 @@
+{
+  "status": "FAILED",
+  "head": "025b78734d6946244bf6ef67c82f4447ea425b11",
+  "runId": 50040065728,
+  "url": "https://github.com/17thedevv/LunarQuiz/actions/runs/50040065728",
+  "jobs": [],
+  "localDiagnosis": {
+    "tool": "Existing PyYAML 6.0.3",
+    "error": "mapping values are not allowed here",
+    "file": ".github/workflows/assets.yml",
+    "line": 21,
+    "column": 54
+  },
+  "correction": "Use a YAML block scalar for the pip command containing --only-binary=:all:",
+  "afterCorrection": "Local YAML parse PASS; new remote run required"
+}
