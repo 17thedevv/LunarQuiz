@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "method": "Only the output root in each harness was redirected through an ignored test-results copy; same local gallery, assertions and Chrome executable. Historical Phase 0.5 and 0.6 evidence untouched.",
+  "commands": [
+    "node test-results/phase-1-legacy-gallery.mjs",
+    "node test-results/phase-1-legacy-experience.mjs"
+  ],
+  "phase05": {
+    "browser": "159.0.8154.107",
+    "captureCount": 15,
+    "checks": [
+      "five static scenes in dark desktop, dark mobile and light desktop",
+      "no horizontal overflow",
+      "no external network requests",
+      "no browser errors or failed resource responses",
+      "16 avatars and ID/path search",
+      "PNG export toggle",
+      "theme and surface toggles",
+      "32px control",
+      "10 muted, non-autoplay audio cues and browser playback decode",
+      "reduced-motion CSS disables effect",
+      "five composition links and three art direction boards"
+    ],
+    "errors": []
+  },
+  "phase06": {
+    "browser": "159.0.8154.107",
+    "captureCount": 82,
+    "checks": [
+      "actual local Chrome rendering",
+      "images decoded, font loaded, no horizontal overflow",
+      "no external requests or failed assets",
+      "Vietnamese fixture and live HTML",
+      "join validation, search/filter and empty state",
+      "3/30 player roster, lock state and avatar selection",
+      "selection distinct from acceptance, choice lock after receipt",
+      "no active-screen reveal/creator fixture request",
+      "wrong/correct reveal states after close",
+      "creator validation, correct-answer radio and native modal",
+      "keyboard answer-select/submit, reachability and focus preservation",
+      "all ten normal motion samples and all ten reduced-motion overrides",
+      "refined asset gallery groups, search, size and theme",
+      "measured local resource payload"
+    ],
+    "errors": [],
+    "sourceHashes": {
+      "tools/asset-gallery/experience/index.html": "1594be6052dd0e2caa05884c4d8bfbd216aff54633da688c111e540088a70587",
+      "tools/asset-gallery/experience/app.js": "8bcbe814e0f81dba3d834763aa4799d6f7b8477a730f1d467a969a378b68f182",
+      "tools/asset-gallery/experience/style.css": "15e7e69635ca9dcbbe7ec657cdf930f81a5671c1a0170bcae14c3595c51d081f",
+      "tools/asset-gallery/experience/assets.html": "3624d765d810a188d4b879ee5ef650ff9bbe402bef4efb570b4ecb65bada4f03",
+      "tools/asset-gallery/experience/assets.js": "a137a7d03784525509206b29f8fbda2d0b4fbe1e9bcefaed4cd66dcdf1cdff96",
+      "tools/asset-gallery/experience/assets.css": "fbbb5d41609a4ed4d03a5589b4a70c3c02bcc33f088abaf67b62e49fce82060d",
+      "tools/asset-gallery/experience/fixtures/active.json": "ecd85e7a7a392dde3106c0af7568fa0c3e3965049fed1c449dad4eb671ebc9f6",
+      "tools/asset-gallery/experience/fixtures/reveal.json": "8e7d66343b889db3cb497ceb2fe73f8684137eaf02aa012a4b4ce511e1191540",
+      "tools/asset-gallery/experience/fixtures/creator.json": "a214cc018a611d70c205202193c98eaf8a41bc218afd4633c7f4ad2f88d3228f",
+      "assets/source/phase-0.6/catalog.json": "e625af183ceb9d6483bfdf90872ede2083eb950c0b0b890bded60c4f90685939"
+    }
+  }
+}

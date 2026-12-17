@@ -1,0 +1,46 @@
+{
+  "runtime": "Wrangler 4.173.1 local workerd D1 on fresh isolated disk persistence",
+  "status": "FAIL",
+  "events": [
+    {
+      "name": "liveness works while readiness awaits schema",
+      "status": "PASS"
+    },
+    {
+      "name": "fresh D1 migration and repeated migration",
+      "status": "PASS"
+    },
+    {
+      "name": "D1 rejects foreign-key, duplicate issuer/subject and invalid timestamp",
+      "status": "PASS"
+    },
+    {
+      "name": "contract validation rejects unauthorized, cross-origin, CSRF, MIME, malformed and oversized input",
+      "status": "PASS"
+    },
+    {
+      "name": "callback rejects wrong state, nonce, audience, expiry, signature and browser binding",
+      "status": "FAIL"
+    },
+    {
+      "name": "provider rejects a code exchange using the wrong PKCE verifier",
+      "status": "PASS"
+    },
+    {
+      "name": "account isolation, stable issuer+subject and session rotation",
+      "status": "PASS"
+    },
+    {
+      "name": "persisted account and session survive Worker restart",
+      "status": "PASS"
+    },
+    {
+      "name": "rejected cross-account CSRF, logout revocation and expired-session denial",
+      "status": "PASS"
+    },
+    {
+      "name": "production entry denies development identity even with explicit local variables",
+      "status": "PASS"
+    }
+  ]
+}

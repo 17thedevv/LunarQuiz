@@ -4,7 +4,20 @@ Play. Create. Connect.
 
 A Vietnamese-first social quiz gaming platform. Host and Create lead the commercial scope; guests join without accounts. Target: v0.1.0.
 
-This repository contains **Phase 0 specifications and a disposable local realtime experiment**. It is not a deployable production application. Review [the final report](docs/evidence/phase-0/FINAL_REPORT.md) and [acceptance evidence](docs/evidence/phase-0/EVIDENCE_INDEX.md) before authorizing Phase 1.
+**Phase 1 runs locally** as a Vietnamese-first React application with a Hono Worker, D1 account storage and an isolated development OIDC provider. Review the [Phase 1 report](docs/evidence/phase-1/FINAL_REPORT.md).
+
+From the repository root with Node 24.20.0 and pnpm 11.24.0:
+
+~~~powershell
+pnpm install --frozen-lockfile --ignore-scripts
+pnpm dev
+~~~
+
+Open [LunarQuiz on loopback](http://127.0.0.1:8788/). The command builds the frontend, applies pending local D1 migrations, and starts the Worker and the loopback OIDC provider. Select **Tài khoản → Đăng nhập thử trên máy → Mây Thử Nghiệm** for a local test account. Settings store language and theme preferences on the browser. Use Ctrl+C to stop the processes. Rerun the dev command after frontend source changes to rebuild the served bundle.
+
+Run **pnpm build**, **pnpm typecheck**, **pnpm lint**, **pnpm test** and **pnpm check:docs**. With the dev server stopped, run **pnpm test:integration** for a fresh, isolated D1 and OIDC lifecycle check. For browser tests, use **pnpm exec playwright install chromium firefox**, set the PowerShell variable **$env:LQ_FIREFOX='1'**, and run **pnpm test:e2e**. **pnpm db:migrate** applies pending migrations independently. The [deployment runbook](docs/evidence/phase-1/DEPLOYMENT_READINESS.md) documents production setup and rollback.
+
+Phase 0 specifications and the disposable realtime experiment remain available in their [original evidence](docs/evidence/phase-0/EVIDENCE_INDEX.md).
 
 Phase 0.5 adds the original **Orbit & Spark** visual identity, Nomi mascot and reusable asset collection. See [visual report](docs/evidence/phase-0.5/FINAL_REPORT.md), [asset guidelines](docs/ASSET_GUIDELINES.md) and [manifest](assets/manifest.json). Owner visual approval remains separate from technical validation.
 

@@ -1,0 +1,8 @@
+{
+  "status": "NOT RUN",
+  "branch": "phase-1/application-foundation",
+  "base": "phase-0.6/art-direction-refinement",
+  "baseline": "652e875e2f7daad8e058e2ca689f16c506f9f3ac",
+  "priorPrs": [1, 2, 3],
+  "priorPrState": "All open and unmerged at baseline verification"
+}
