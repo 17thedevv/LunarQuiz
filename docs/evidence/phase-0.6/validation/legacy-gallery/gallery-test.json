@@ -1,0 +1,42 @@
+{
+  "status": "VERIFIED",
+  "date": "2026-12-17",
+  "browserVersion": "159.0.8154.107",
+  "viewportWidths": [
+    390,
+    1440
+  ],
+  "captures": [
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/home-desktop.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/lobby-desktop.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/question-desktop.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/leaderboard-desktop.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/results-desktop.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/home-mobile.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/lobby-mobile.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/question-mobile.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/leaderboard-mobile.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/results-mobile.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/home-light.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/lobby-light.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/question-light.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/leaderboard-light.png",
+    "docs/evidence/phase-0.6/validation/legacy-gallery/compositions/results-light.png"
+  ],
+  "checks": [
+    "five static scenes in dark desktop, dark mobile and light desktop",
+    "no horizontal overflow",
+    "no external network requests",
+    "no browser errors or failed resource responses",
+    "16 avatars and ID/path search",
+    "PNG export toggle",
+    "theme and surface toggles",
+    "32px control",
+    "10 muted, non-autoplay audio cues and browser playback decode",
+    "reduced-motion CSS disables effect",
+    "five composition links and three art direction boards"
+  ],
+  "errors": [],
+  "badResponses": [],
+  "outside": []
+}

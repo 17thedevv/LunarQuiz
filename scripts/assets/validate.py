@@ -106,9 +106,9 @@ def main(visual=False):
                 from PIL import Image
                 import io
                 with Image.open(io.BytesIO(data),formats=['WEBP']) as im:
+                    if not(0<im.width<=4096 and 0<im.height<=4096):raise ValueError('Oversized WebP')
                     im.load()
                     if im.format!='WEBP' or im.size!=(a['width'],a['height']) or getattr(im,'n_frames',1)!=1:raise ValueError('Corrupt or unexpected WebP')
-                    if not(0<im.width<=4096 and 0<im.height<=4096):raise ValueError('Oversized WebP')
                     alpha=im.convert('RGBA').getchannel('A').getextrema()[0]<255
                     if alpha!=a['transparentBackground']:raise ValueError('WebP alpha mismatch')
             if a['format']=='ogg':

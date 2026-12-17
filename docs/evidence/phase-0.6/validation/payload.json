@@ -1,0 +1,7 @@
+{
+  "resourceCount": 20,
+  "allResourceBodyBytes": 475080,
+  "imageBodyBytes": 47472,
+  "fontBodyBytes": 269684,
+  "scope": "Observed local page resource body sizes, no HTTP compression; not production telemetry"
+}

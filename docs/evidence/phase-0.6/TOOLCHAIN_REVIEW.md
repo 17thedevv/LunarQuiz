@@ -1,0 +1,14 @@
+# Toolchain and dependency review
+
+Read-only official research and actual local verification, 2026-12-17. Node 24.20.0, pnpm 11.24.0, Playwright 1.66.0 and resvg 2.6.2 remain the existing exact pins. No Node dependencies or lockfile were changed. Browser actually observed: Chrome 159.0.8154.107. Rendering used existing Python 3.13.3, Pillow 11.2.1, fontTools 4.58.1, NumPy 2.2.6 and imageio-ffmpeg 0.6.0; generation versions are recorded rather than silently upgraded. Built-in image generation was used for 18 jobs; no API key, image-generation CLI or separately purchased credits were used.
+
+## New CI decoder pin
+
+Adding actual WebP and screenshot decoding to CI warrants a current dependency review. The existing local Pillow 11.2.1 has known advisories; it is not described as security-clean. CI therefore pins **Pillow 13.0.0**, installed with `--only-binary=:all: --no-deps`, after inspecting official compatibility, licensing and security evidence. Local verification uses an isolated ignored environment at assets/.render-cache/validation-env; the user's global Python packages and the recorded generation environment are preserved.
+
+- [PyPI 13.0.0 metadata](https://pypi.org/project/pillow/13.0.0/) records MIT-CMU licensing, Python >=3.11 and CPython 3.13/Windows wheels. CI's Ubuntu Python must meet that floor; the actual CI result is recorded separately.
+- [Official 13.0.0 release notes](https://pillow.readthedocs.io/en/stable/releasenotes/13.0.0.html) describe the security release. This is evidence for the selected pin, not a guarantee against all future vulnerabilities.
+- [OpenJPEG advisory GHSA-78g4-xqwv-q3g8](https://github.com/python-pillow/Pillow/security/advisories/GHSA-78g4-xqwv-q3g8) lists 11.1.0–12.3.0 affected and 13.0.0 patched. Explicit `formats=['WEBP']` / `['PNG']` in the new validation paths prevents content sniffing from invoking unrelated codecs.
+- [Arrow advisory GHSA-654x-cwwv-5j9c](https://github.com/python-pillow/Pillow/security/advisories/GHSA-654x-cwwv-5j9c) and [TIFF/EXIF advisory GHSA-wqgw-9xfh-qf2g](https://github.com/python-pillow/Pillow/security/advisories/GHSA-wqgw-9xfh-qf2g) also list 13.0.0 as patched. No Arrow, DDS or TIFF operation is part of this prototype.
+
+Installation actually executed: `python -m venv assets/.render-cache/validation-env`, then `assets/.render-cache/validation-env/Scripts/python.exe -m pip install --only-binary=:all: --no-deps Pillow==13.0.0`. Output reported successful installation. Patched-decoder validation commands and exit codes are in validation/local-checks.json. No source install scripts, global pip upgrade or account/billing configuration was performed. Existing generation versions explain the archived bitwise repeat-build evidence; future regeneration should review and isolate the patched imaging toolchain and repeat the hash comparison before replacing exports.

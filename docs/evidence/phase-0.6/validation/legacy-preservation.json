@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "baseline": "07dd389c02697c865f795a39fd31807384de6897",
+  "filesChecked": 206,
+  "changed": [],
+  "scope": "Actual exported file bytes compared with reviewed Phase 0.5 manifest; metadata may gain edition tags"
+}

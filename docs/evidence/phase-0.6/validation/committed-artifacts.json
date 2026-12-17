@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "revision": "b7096ad26cd6f1fee91f57f4babec50338e35d48",
+  "filesChecked": 290,
+  "mismatches": [],
+  "scope": "Actual committed Git blobs compared with committed manifest byte sizes and SHA256, independent of working-copy line endings"
+}

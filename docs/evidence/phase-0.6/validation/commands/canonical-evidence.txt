@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "checks": [
+    "18 contrast role pairs from actual CSS tokens",
+    "finite CSS and reduced-motion override",
+    "public active fixture excludes correctness/explanation/points",
+    "50 required dark-width core captures plus optional light captures decode",
+    "nine required contact sheets",
+    "eight design documents",
+    "actual browser report",
+    "AI generation prompt/source hash provenance"
+  ],
+  "contrast": [
+    {
+      "theme": "dark",
+      "foreground": "ink",
+      "background": "canvas",
+      "ratio": 16.628,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "foreground": "ink",
+      "background": "surface",
+      "ratio": 14.502,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "background": "canvas",
+      "ratio": 9.438,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "background": "surface",
+      "ratio": 8.231,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "foreground": "brand",
+      "background": "canvas",
+      "ratio": 8.115,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "foreground": "action",
+      "background": "on-action",
+      "ratio": 12.297,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "foreground": "coral",
+      "background": "canvas",
+      "ratio": 8.14,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "foreground": "line",
+      "background": "surface",
+      "ratio": 3.439,
+      "threshold": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "dark",
+      "foreground": "focus",
+      "background": "canvas",
+      "ratio": 13.584,
+      "threshold": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "ink",
+      "background": "canvas",
+      "ratio": 14.742,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "ink",
+      "background": "surface",
+      "ratio": 15.442,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "background": "canvas",
+      "ratio": 6.368,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "background": "surface",
+      "ratio": 6.671,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "brand",
+      "background": "canvas",
+      "ratio": 6.707,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "action",
+      "background": "on-action",
+      "ratio": 9.26,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "coral",
+      "background": "canvas",
+      "ratio": 5.653,
+      "threshold": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "line",
+      "background": "surface",
+      "ratio": 3.755,
+      "threshold": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "light",
+      "foreground": "focus",
+      "background": "canvas",
+      "ratio": 6.707,
+      "threshold": 3,
+      "status": "PASS"
+    }
+  ],
+  "currentAssetFiles": 84,
+  "currentAssetBytes": 651867,
+  "legacyAssetFiles": 206,
+  "reviewCaptureCount": 76,
+  "errors": [],
+  "limitations": [
+    "Role-pair contrast is not a full WCAG audit; manual screen-reader/color-vision/user testing remains NOT RUN",
+    "Original AI outputs require owner preference and rights review, not independent quality certification"
+  ]
+}

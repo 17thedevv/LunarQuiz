@@ -1,0 +1,7 @@
+{
+  "status": "NOT RUN",
+  "branch": "phase-0.6/art-direction-refinement",
+  "base": "phase-0.5/visual-assets",
+  "baseline": "07dd389c02697c865f795a39fd31807384de6897",
+  "note": "Placeholder before submission. Replace only with actually observed push, pull request and CI evidence."
+}
