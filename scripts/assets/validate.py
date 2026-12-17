@@ -1,5 +1,6 @@
-"""Asset trust-boundary checks. Mandatory validation uses Python standard library only."""
+"""Asset trust-boundary checks. WebP validation also requires pinned Pillow."""
 from pathlib import Path
+from datetime import datetime,timezone
 import json,re,struct,zlib,hashlib,itertools,argparse,xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
@@ -83,7 +84,7 @@ def main(visual=False):
             if a['id'] in ids or a['path'] in paths:raise ValueError('Duplicate ID or file path')
             ids.add(a['id']);paths.add(a['path']);p=Path(a['path'])
             if '..' in p.parts or p.is_absolute() or p.parts[0]!='assets':raise ValueError('Path escapes assets')
-            if p.suffix!='.'+a['format'] or a['format'] not in ['svg','png','ogg','css']:raise ValueError('Unexpected extension')
+            if p.suffix!='.'+a['format'] or a['format'] not in ['svg','png','webp','ogg','css']:raise ValueError('Unexpected extension')
             if not Path(a['licensePath']).is_file() or not Path(a['source'].split('::')[0]).is_file():raise ValueError('Missing provenance/license file')
             data=p.read_bytes()
             if len(data)!=a['fileSizeBytes'] or hashlib.sha256(data).hexdigest()!=a['sha256']:raise ValueError('Size or SHA256 mismatch')
@@ -101,6 +102,15 @@ def main(visual=False):
             if a['format']=='png':
                 w,h,alpha=png_info(data)
                 if (w,h)!=(a['width'],a['height']) or alpha!=a['transparentBackground']:raise ValueError('PNG dimensions/transparency mismatch')
+            if a['format']=='webp':
+                from PIL import Image
+                import io
+                with Image.open(io.BytesIO(data),formats=['WEBP']) as im:
+                    im.load()
+                    if im.format!='WEBP' or im.size!=(a['width'],a['height']) or getattr(im,'n_frames',1)!=1:raise ValueError('Corrupt or unexpected WebP')
+                    if not(0<im.width<=4096 and 0<im.height<=4096):raise ValueError('Oversized WebP')
+                    alpha=im.convert('RGBA').getchannel('A').getextrema()[0]<255
+                    if alpha!=a['transparentBackground']:raise ValueError('WebP alpha mismatch')
             if a['format']=='ogg':
                 duration=ogg_info(data)
                 if not .04<=duration<=1 or abs(duration-a['durationSeconds'])>.04:raise ValueError('Audio duration mismatch')
@@ -111,7 +121,21 @@ def main(visual=False):
     if actual!=paths:errors.append('Unmanifested/missing production files: '+str(actual^paths))
     counts={c:sum(a['category']==c for a in assets) for c in sorted({a['category'] for a in assets})}
     minimum={'brand':22,'mascot':25,'categories':48,'modes':10,'avatars':16,'gameplay':33,'rewards':13,'backgrounds':6,'states':11,'audio':10,'marketing':12}
-    if counts!=minimum:errors.append('Unexpected inventory: '+str(counts))
+    legacy=[a for a in assets if a.get('edition')!='phase-0.6']
+    legacy_counts={c:sum(a['category']==c for a in legacy) for c in minimum}
+    if legacy_counts!=minimum:errors.append('Unexpected legacy inventory: '+str(legacy_counts))
+    if manifest.get('selectedEdition')=='phase-0.6':
+        poses=['neutral','happy','excited','thinking','confused','surprised','correct','incorrect','victory','defeat','waiting','friends']
+        for pose in poses:
+            if 'mascot.nomi-v2-'+pose not in ids:errors.append('Missing refined pose '+pose)
+        for category,count in {'brand':10,'avatars':16,'categories':12,'gameplay':10,'rewards':6,'states':8,'backgrounds':8}.items():
+            if sum(a['category']==category and a.get('edition')=='phase-0.6'for a in assets)<count:errors.append('Incomplete refined '+category)
+        prompts=Path('assets/source/phase-0.6/prompts.json')
+        if not prompts.is_file():errors.append('Missing image-generation prompt provenance')
+        else:
+            jobs=json.loads(prompts.read_text(encoding='utf8'))
+            for a in [x for x in assets if x['format']=='webp']:
+                if not any(x['path']==a['source'] for x in jobs):errors.append('No generation prompt for '+a['id'])
     for scene,mapping in manifest['backgroundSceneMap'].items():
         if set(mapping)!=set(['dark','light']) or not all(value in ids for value in mapping.values()):errors.append('Missing scene coverage '+scene)
     if len(manifest['backgroundSceneMap'])!=9:errors.append('Nine scenes must map to reusable backgrounds')
@@ -128,15 +152,17 @@ def main(visual=False):
     if visual:
         from PIL import Image
         fingerprints={}
-        for a in [x for x in assets if x['category']=='avatars']:
-            im=Image.open(f"assets/.render-cache/contact/{a['id']}.png").convert('L').resize((17,16));values=list(im.getdata());bits=[values[y*17+x]>values[y*17+x+1] for y in range(16) for x in range(16)];fingerprints[a['id']]=bits
+        for a in [x for x in legacy if x['category']=='avatars']:
+            im=Image.open(f"assets/.render-cache/contact/{a['id']}.png",formats=['PNG']).convert('L').resize((17,16));values=list(im.getdata());bits=[values[y*17+x]>values[y*17+x+1] for y in range(16) for x in range(16)];fingerprints[a['id']]=bits
         comparisons=[(sum(x!=y for x,y in zip(fingerprints[a],fingerprints[b])),a,b) for a,b in itertools.combinations(fingerprints,2)]
         closest=min(comparisons);near={'status':'VERIFIED','method':'256-bit grayscale dHash, all 120 avatar pairs','closestHammingDistance':closest[0],'closestPair':closest[1:],'limitation':'Heuristic, not semantic uniqueness or IP clearance'}
         if closest[0]<=8:errors.append('Near-identical avatars require visual review: '+str(closest))
     selected=['brand.logo-horizontal-dark','mascot.nomi-waving','backgrounds.orbital-dark','categories.gaming-square','categories.space-square','categories.food-square']
     above=sum(a['fileSizeBytes'] for a in assets if a['id'] in selected)
-    report={'status':'FAILED' if errors else 'VERIFIED','date':'2026-12-16','assetCount':len(assets),'counts':counts,'totalProductionBytes':manifest['totalProductionBytes'],'largestAsset':max(assets,key=lambda a:a['fileSizeBytes'])['id'],'largestBytes':max(a['fileSizeBytes'] for a in assets),'exampleAboveFoldImageBytes':above,'aboveFoldBudgetBytes':500000,'intentionalGeometryReuse':intentional,'nearDuplicateCheck':near,'checks':['manifest fields, unique IDs/paths, complete inventory','file existence, extension, byte size and SHA256','strict parsed SVG allowlist; no script, external resource, text/font or executable attribute','PNG CRC, pixel inflate/unfilter, dimensions and actual alpha','OGG headers, packet/page shape and measured duration/levels','size budgets, original provenance and license notice','nine-scene dark/light background mapping','gallery static refs and rendered contact/composition presence'],'errors':errors}
-    Path('docs/evidence/phase-0.5/asset-validation'+('-visual' if visual else '')+'.json').write_text(json.dumps(report,indent=2)+'\n')
+    report={'status':'FAILED' if errors else 'VERIFIED','date':datetime.now(timezone.utc).date().isoformat(),'assetCount':len(assets),'counts':counts,'totalProductionBytes':manifest['totalProductionBytes'],'largestAsset':max(assets,key=lambda a:a['fileSizeBytes'])['id'],'largestBytes':max(a['fileSizeBytes'] for a in assets),'exampleAboveFoldImageBytes':above,'aboveFoldBudgetBytes':500000,'intentionalGeometryReuse':intentional,'nearDuplicateCheck':near,'checks':['manifest fields, unique IDs/paths, complete inventory','file existence, extension, byte size and SHA256','strict parsed SVG allowlist; no script, external resource, text/font or executable attribute','PNG CRC, pixel inflate/unfilter, dimensions and actual alpha','OGG headers, packet/page shape and measured duration/levels','size budgets, original provenance and license notice','nine-scene dark/light background mapping','gallery static refs and rendered contact/composition presence'],'errors':errors}
+    destination=Path('docs/evidence/phase-0.6/validation') if manifest.get('selectedEdition')=='phase-0.6' else Path('docs/evidence/phase-0.5')
+    destination.mkdir(parents=True,exist_ok=True)
+    (destination/('asset-validation'+('-visual' if visual else '')+'.json')).write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps(report,indent=2));return 1 if errors else 0
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--visual',action='store_true');args=parser.parse_args();raise SystemExit(main(args.visual))

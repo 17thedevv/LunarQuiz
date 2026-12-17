@@ -9,6 +9,8 @@ Phase 0 contains docs/, scripts/, and disposable experiments/realtime-poc/. Futu
 Phase 0.5 adds assets/, original generators in scripts/assets/, rejected concepts in design/explorations/, and a review-only tools/asset-gallery/. Read ART_DIRECTION.md and ASSET_GUIDELINES.md before changing artwork. Generated exports must be changed through their source, rebuilt, visually inspected and validated; all production files need manifest/provenance/license entries. No external SVG resources, scripts or font-dependent text. Do not implement deferred modes or production frontend behavior in the gallery.
 
 ## Code and dependencies
+Phase 0.6 is a visual review proposal under docs/design/phase-0.6 and tools/asset-gallery/experience. Preserve the 206 Phase 0.5 exports. New selected exports use edition phase-0.6 and documented AI source prompts or original vector generators. Do not regenerate AI sources in builds. Run experience:test against the local 4176 review server, inspect actual captures, then experience:validate; keep screenshots and source hashes current. Owner art approval remains distinct from technical checks. Do not start production frontend, multiplayer, authentication, discovery or publishing from prototype fixtures.
+
 Use English identifiers and technical documentation; TypeScript strict mode, pnpm workspace, exact direct dependency versions and committed lockfile. Validate untrusted boundaries with schemas, bound inputs, use parameterized SQL. Prefer simple modules over frameworks or speculative generalization. Verify official compatibility, license and security evidence before adding dependencies. Do not silently update the toolchain or execute unreviewed install scripts.
 
 ## Git workflow
